@@ -1,0 +1,216 @@
+======================================================================
+       RELATÓRIO ESTRATÉGICO DE COMMANDER (ANÁLISE AVANÇADA)       
+======================================================================
+Arquivo de Origem: counter-intelligence-precon-upgraded-20251208-040241.txt
+Comandante       : Inspirit, Flagship Vessel {U}{R}{W} (Legendary Artifact — Spacecraft)
+Total no Deck    : 100/100 cartas (Terrenos: 37 | Mágicas: 63)
+Validação Regra  : [OK] Lista completa de 100 cartas do formato Commander.
+
+======================================================================
+   CLASSIFICAÇÃO DE NÍVEL DE PODER: BRACKET 1 - CASUAL TEMÁTICO / BATTLECRUISER
+======================================================================
+ • Curva de mana elevada (CMC Médio: 3.16), típica de jogos longos e mesas lentas.
+ • Janela Projetada de Fechamento: Turnos 7 a 9+.
+ • Foco primordial em jogadas temáticas e permanentes de alto impacto no Late Game.
+
+======================================================================
+   LINHAS DE VITÓRIA & FECHAMENTO DO JOGO (WIN CONDITIONS)
+======================================================================
+ ★ [DANO / BURN DIRETO EM MASSA] Alibou, Ancient Witness
+ ★ [ALPHA STRIKE / OVERRUN EM MASSA] Cyberdrive Awakener
+ ★ [CONDIÇÃO DE VITÓRIA ALTERNATIVA] Darksteel Reactor
+ ★ [FINALIZADOR VOLTRON / BEATER INBLOQUEÁVEL] Kappa Cannoneer
+ ★ [LOCK DE DESTRUIÇÃO PERMANENTE] Lux Cannon
+ ★ [LOOP DE TURNOS EXTRAS] Magistrate's Scepter
+ ★ [REANIMAÇÃO EM MASSA COM HASTE] Wake the Past
+
+======================================================================
+   SEQUENCIAMENTO TURNO A TURNO (GAME PHASES & TEMPO CURVE)
+======================================================================
+
+[FASE 1: TURNOS 1 E 2 - SETUP E FUNDAÇÃO]
+ • Densidade de Abertura : 26 mágicas de CMC <= 2 (41.3% das mágicas | 26.0% do deck)
+ • Distribuição Inicial  : CMC 0: 3 | CMC 1: 6 | CMC 2: 17
+ • Consistência na Mão Inicial (7 cartas):
+    - Probabilidade de ter 2+ Terrenos     :  80.8%
+    - Probabilidade de jogada no Turno 1   :  36.1%
+    - Probabilidade de 2+ jogadas T1/T2    :  58.7%
+ • Aceleração / Rampa Inicial : 6 cartas (Arcane Signet, Enthusiastic Mechanaut, Everflowing Chalice, Mind Stone, Pentad Prism...)
+ • Combustível / Motores Iniciais: 9 cartas (Astral Cornucopia, Chimeric Mass, Coretapper, Energy Chamber, Everflowing Chalice...)
+
+[FASE 2: TURNOS 3 A 5 - DESENVOLVIMENTO DO MOTOR & COMANDANTE]
+ • Papel no Tempo do Comandante    : Payoff de Contadores & Blindagem de Frota (Station Payoff)
+ • Janela de Entrada Recomendada    : Turno 3 (com alvo de carga prévio) a Turno 4
+ • Status de Prontidão da Mesa      : [LENTA] Pode faltar combustível para ativação imediata.
+ • Curva de Médio Alcance (CMC 3-5) : 29 cartas (CMC 3: 19 | CMC 4-5: 10)
+
+[FASE 3: TURNOS 6+ - FECHAMENTO, ATRIÇÃO E RESILIÊNCIA]
+ • Resiliência contra Remoção / Wipes: 2 peças de recursão/retorno do cemitério
+   Peças-chave: Scour for Scrap, Wake the Past
+
+======================================================================
+   MATRIZ DE SINERGIA COM O COMANDANTE: Inspirit, Flagship Vessel
+======================================================================
+Arquétipo Central: Station de Contadores de Carga, Blindagem de Frota e Alpha Strike de Artefatos
+
+ • Artefatos Totais no Baralho                     : 45 cartas (Adaptive Training Post, Aetheric Amplifier, Alibou, Ancient Witness, Ancient Den...)
+ • Motores de Contadores de Carga                  : 19 cartas (Adaptive Training Post, Astral Cornucopia, Chimeric Mass, Coretapper...)
+ • Motores de Proliferação                         :  6 cartas (Contentious Plan, Experimental Augury, Kilo, Apogee Mind, Ripples of Potential...)
+ • Criaturas Aptas para Tripular (Station)         : 12 cartas (Coretapper, Crystalline Crawler, Enthusiastic Mechanaut, Iron Spider, Stark Upgrade...)
+
+[DIAGNÓSTICO ESTRATÉGICO DE SINERGIA]
+ ★ Crescimento Exponencial de Contadores: Inspirit injeta 2 charge counters no início de cada combate em outro artefato alvo. Isso transforma artefatos como Astral Cornucopia, Magistrate's Scepter, Lux Cannon e Darksteel Reactor em ameaças avassaladoras em tempo recorde.
+ ★ Blindagem Absoluta com 8+ Contadores: Ao atingir o limiar de Station 8+, Inspirit se torna uma criatura 8/8 Voadora e concede Hexproof + Indestrutível a TODOS os outros artefatos que você controla, travando as respostas dos oponentes.
+
+[MANUAL DE PILOTAGEM]
+ ➔ Turnos 1 e 2 (Preparação do Hangar): Estabeleça fontes de carga baratas (Surge Node, Coretapper, Energy Chamber) ou pedras de mana (Sol Ring, Arcane Signet, Chalice).
+ ➔ Turno 3 (Lançamento da Nave Capitânia): Convoque Inspirit ({U}{R}{W}). Na fase de combate do mesmo turno, deposite 2 charge counters no artefato mais valioso.
+ ➔ Turnos 4 e 5 (Stationing & Blindagem): Vire suas criaturas para carregar o Inspirit até 8 contadores. Uma vez no limiar 8+, sua mesa inteira de artefatos ganha Hexproof e Indestrutível.
+ ➔ Turnos 6+ (Execução das Linhas de Vitória): Vença com turnos extras infinitos (Magistrate's Scepter), 20 contadores no Darksteel Reactor, ou um Alpha Strike aéreo com Cyberdrive Awakener / Alibou.
+
+======================================================================
+   DESCONSTRUÇÃO TÁTICA E ECONOMIA DE RECURSOS
+======================================================================
+ • Aceleração Total no Deck       : 9 fontes ativas
+   - Ramp Tradicional (Pedras)    :  8
+   - Ramp de Sinergia (Tesouros)  :  0
+   - Mana de Sacrifício & Rituais :  0
+   - Redução de Custo / Fixação   :  1
+
+======================================================================
+   CURVA DE MANA & DISTRIBUIÇÃO ESTATÍSTICA
+======================================================================
+CMC Médio (sem terrenos): 3.16
+ CMC 0  |  3 | #####
+ CMC 1  |  6 | ##########
+ CMC 2  | 17 | ############################
+ CMC 3  | 19 | ################################
+ CMC 4  |  7 | ###########
+ CMC 5  |  3 | #####
+ CMC 6  |  2 | ###
+ CMC 7+ |  6 | ##########
+
+--- COMPOSIÇÃO POR TIPOS ---
+ Artefatos             : 45 (45.0%)
+ Terrenos              : 37 (37.0%)
+ Criaturas             : 17 (17.0%)
+ Feitiços              : 13 (13.0%)
+ Mágicas Instantâneas  : 12 (12.0%)
+======================================================================
+
+
+======================================================================
+   CONSULTORIA ESTRATÉGICA & OTIMIZAÇÃO VIA IA (MODELO: gemini-3.8-flash)
+======================================================================
+
+Esta é uma análise técnica e estratégica avançada da lista liderada por **Inspirit, Flagship Vessel**, avaliada segundo o ecossistema de Commander (EDH) e as diretrizes do sistema oficial de Brackets de Poder (1 a 4).
+
+---
+
+### 1. ANÁLISE DE TIMING E SEQUENCIAMENTO DE CURVA
+
+O maior erro em decks de artefatos sinérgicos em Jeskai é a confusão entre o papel de peças de desenvolvimento proativo e peças de resposta reativa nos três primeiros turnos.
+
+```
+Turno 1: Terreno Artefato / Drop-1 Proativo (ex: Chimeric Mass X=0 para metalcraft)
+Turno 2: Motor de Carga / Rampa (Everflowing Chalice, Energy Chamber, Coretapper)
+Turno 3: Inspirit, Flagship Vessel (Comandante entra com alvo de carga em mesa)
+Turno 4: Criatura com Poder Alto / Station imediato (Alcançar 8+ contadores)
+```
+
+* **Turnos 1 a 3 (Desenvolvimento Proativo Mandatório):** Cartas como *Everflowing Chalice*, *Energy Chamber*, *Coretapper*, *Enthusiastic Mechanaut* e pedras de mana de CMC 2 devem ser conjuradas na curva exata. Você **não deve** guardar mana para reações reativas nesses turnos. O deck precisa de pelo menos um outro artefato na mesa antes do comandante entrar para aproveitar imediatamente o gatilho de combate de Inspirit.
+* **Janela Ideal do Comandante:** **Turno 3**. Conjurá-lo sem alvos de artefato na mesa anula o gatilho da primeira habilidade. A sequência perfeita envolve: T2 *Energy Chamber* ou *Everflowing Chalice* $\rightarrow$ T3 *Inspirit, Flagship Vessel* $\rightarrow$ Gatilho de combate coloca 2 marcadores no artefato de T2.
+* **Timing de Respostas Reativas:** Mágicas como *Defabricate*, *Jwari Disruption* e *Dawn's Truce* não devem ser priorizadas em detrimento do sequenciamento de mesa até que você tenha montado o motor. *Dispatch* só é funcional com *Metalcraft* ativo (raramente antes do Turno 3). A mana deve ficar aberta para respostas a partir do Turno 4, momento em que o Comandante começa a atrair remoções pontuais.
+
+---
+
+### 2. CONEXÃO DAS PEÇAS E LINHAS DE VITÓRIA (WIN CONDITIONS)
+
+O deck opera sob um arquétipo híbrido de **Engine de Marcadores de Carga** e **Overrun de Artefatos**, possuindo quatro linhas centrais de finalização:
+
+1. **Loop de Turnos Extras (Magistrate's Scepter):**
+   * *Mecânica:* *Magistrate's Scepter* exige 3 marcadores de carga para conceder um turno extra ao ser virado.
+   * *Execução:* Com *Inspirit* em campo (adicionando 2 marcadores no início do combate) somado a uma fonte de proliferação (*Experimental Augury*, *Contentious Plan*) ou um motor direto (*Coretapper* virando para colocar 1 marcador ou *Energy Chamber* no início da manutenção), você atinge a taxa necessária de 3 marcadores por turno. Uma vez iniciado o loop com mana suficiente para ativar o Cetro a cada turno extra, o jogo se encerra sem que os oponentes voltem a desvirar.
+2. **Lock de Destruição Absoluta (Lux Cannon):**
+   * *Mecânica:* Similar ao Cetro, *Lux Cannon* precisa de 3 marcadores de carga para destruir qualquer permanente.
+   * *Execução:* O gatilho de Inspirit (2 marcadores) reduz o tempo de disparo do canhão para uma ativação a cada 1-2 turnos. Caso o comandante atinja 8 marcadores, tanto o *Lux Cannon* quanto o resto da frota ganham Resistência a Magia (*Hexproof*) e Indestrutível, criando um tabuleiro inamovível enquanto você desmantela as bases de mana e comandantes inimigos.
+3. **Condição de Vitória Inevitável (Darksteel Reactor):**
+   * *Mecânica:* *Darksteel Reactor* é indestrutível por natureza e vence o jogo na manutenção ao atingir 20 marcadores.
+   * *Execução:* Inspirit acelera essa corrida adicionando 2 marcadores por combate. *Coretapper* pode ser sacrificado para adicionar outros 2. Mágicas com proliferação duplicam o crescimento. Essa é a linha de escape primária contra decks de controle pesado ou *stax*.
+4. **Alpha Strike Evasivo (Cyberdrive Awakener / Alibou):**
+   * *Mecânica:* Transformar a massa utilitária de artefatos em dano letal direto ou de combate.
+   * *Execução:* *Cyberdrive Awakener* transforma todos os seus artefatos não-criatura em criaturas 4/4 voadoras. Se Inspirit estiver no patamar 8+, todos esses artefatos 4/4 ganham voar, indestrutível e hexproof, permitindo um ataque letal sem medo de bloqueios ou remoções globais. Paralelamente, *Alibou, Ancient Witness* converte o ato de virar seus artefatos em rajadas maciças de dano direto a qualquer alvo e seleção de compra profunda via Vidência (*Scry*).
+
+---
+
+### 3. AUDITORIA PEÇA POR PEÇA & SISTEMA DE RECOMENDAÇÕES
+
+```
+                [AVALIAÇÃO DE CARTAS DO DECK]
+                             │
+     ┌───────────────────────┼───────────────────────┐
+     ▼                       ▼                       ▼
+[A) Cartas Core]      [B) Subótimas]        [C) Dead Weight]
+  Indispensáveis        Cumprem papel,        Sem sinergia /
+  + Redundância         mas são lentas         Cortes diretos
+```
+
+#### A) CARTAS CORE (MAIOR IMPORTÂNCIA)
+* **Coretapper:** A melhor criatura de suporte do deck. Fornece marcadores sem custo de mana de forma repetível ou em rajada no sacrifício.
+* **Magistrate's Scepter:** A condição de vitória de maior teto técnico do deck, totalmente sinérgica com o comandante.
+* **Everflowing Chalice & Astral Cornucopia:** Não apenas aceleram o jogo exponencialmente quando carregadas por Inspirit, mas servem como o alvo perfeito de Drop no Turno 2.
+* **Cyberdrive Awakener:** Finalizador assimétrico indispensável para decks de fichas/pedras de artefato.
+
+> **RECOMENDAÇÕES DE REDUNDÂNCIA (Adicionar à lista):**
+> * **Unwinding Clock:** Permite virar peças como *Lux Cannon* e *Magistrate's Scepter* nos turnos dos oponentes, além de gerar mana infinita virtual com suas pedras de artefato.
+> * **Power Conduit:** Permite transmutar marcadores +1/+1 ou marcadores indesejados em marcadores de carga em velocidade instantânea, além de contornar a restrição de feitiço do *Station*.
+> * **Throne of Geth:** Artefato de 2 manas que sacrifica terrenos-artefato ou peças obsoletas para proliferar marcadores em todos os seus motores simultaneamente.
+
+#### B) CARTAS IMPORTANTES, MAS SUBÓTIMAS
+* **Geistflame Reservoir:**
+  * *Diagnóstico:* Cobra 3 manas para entrar e exige conjuração de mágicas instantâneas e feitiços para acumular carga. O deck roda majoritariamente artefatos (63 mágicas totais com alta densidade de permanentes), tornando o acúmulo lento.
+  * *Substituto Superior:* **Mirrodin Besieged** (Gera fichas de Myr a cada artefato conjurado — servindo para tripular o Station — e atua como condição de vitória alternativa no modo Phyrexiano) ou **Reckless Fireweaver**.
+* **Golem Foundry:**
+  * *Diagnóstico:* Exige a conjuração de três mágicas de artefato para gerar um único Golem 3/3 sem evasão. Extremamente ineficiente na taxa de conversão.
+  * *Substituto Superior:* **Sai, Master Thopterist** ou **Third Path Iconoclast**. Ambos geram fichas a cada artefato individual, criam corpos com evasão (Tópteros) e Sai ainda oferece um motor de sacrifício para comprar cartas.
+* **Fumigate:**
+  * *Diagnóstico:* Uma remoção global de 5 manas a velocidade de feitiço que destrói suas próprias criaturas que alimentam a mecânica de Station do comandante.
+  * *Substituto Superior:* **Organic Extinction** (Custa frequentemente apenas 2 manas devido ao *Improvise* e destrói apenas criaturas que não sejam artefatos, preservando seu exército e ativando o Station de Inspirit).
+
+#### C) CARTAS DE IMPORTÂNCIA MÍNIMA OU PREJUDICIAIS (CORTES SUGERIDOS)
+* **Depthshaker Titan (Corte Imediato):** 7 manas por uma criatura que exige sacrifício de terras para bater e não oferece nenhuma sinergia direta com marcadores de carga ou Station. É puro peso morto oriundo da estrutura pré-construída de Battlecruiser.
+* **Adaptive Training Post:** Distribuição lenta e ineficiente de marcadores mediante ativações custosas de mana. O deck possui ferramentas muito superiores de proliferação.
+* **Contentious Plan:** Feitiço de CMC 2 que apenas prolifera uma vez e compra uma carta. Deve ser trocado por motores repetíveis de proliferação de baixo custo (ex: *Contagion Clasp* ou o próprio *Throne of Geth*).
+
+---
+
+### 4. UPGRADES ESTRATÉGICOS POR BRACKET & ORÇAMENTO
+
+#### Transição para BRACKET 3 (High-Power Otimizado)
+*O objetivo aqui é consolidar a consistência, proteger o motor sem perder turnos e fechar partidas de forma letal entre os Turnos 6 e 7.*
+* **Motores de Vantagem / Tutores de Artefato:** Adicionar **Whir of Invention**, **Fabricate** e **Trophy Mage** (busca *Magistrate's Scepter*, *Lux Cannon*, *Basalt Monolith*).
+* **Peças de Alto Desempenho:**
+  * **Urza, Lord High Artificer:** Transforma qualquer ficha ou artefato estático (inclusive com enjoo de invocação) em gerador de mana azul imediata.
+  * **Tekuthal, Inquiry Dominus:** Torna-se indestrutível facilmente e duplica todas as instâncias de proliferação no deck.
+  * **Talisman of Progress / Talisman of Conviction / Talisman of Creativity:** Substituir pedras lentas para descer o comandante garantidamente no Turno 2 ou 3.
+
+#### Transição para BRACKET 4 (cEDH / Potência Máxima)
+*No Bracket 4, Inspirit atua na zona de comando essencialmente como uma peça de valor utilitário ou outlet de mana infinita. O deck precisa operar para vencer entre o Turno 2 e o Turno 3 com proteção absoluta.*
+* **Fast Mana Absoluta (Aceleração de Turno 1):** *Mox Opal*, *Chrome Mox*, *Mana Crypt*, *Mana Vault*, *Lotus Petal*, *Sol Ring*, *Mox Diamond*.
+* **Interação Livre de Mana (Free Interaction):** O deck deve defender suas vitórias e anular vitórias alheias com mana virada.
+  * Adicionar: **Force of Will**, **Force of Negation**, **Pact of Negation**, **Fierce Guardianship**, **Deflecting Swat**, **Mindbreak Trap** e **Silence**.
+* **Pacote de Vitória cEDH (Win Conditions Rápidas):**
+  * **Underworld Breach + Brain Freeze + Lion's Eye Diamond (LED):** A principal condição de vitória em Jeskai.
+  * Alternativa via Artefatos: **Sensei's Divining Top + The Reality Chip / Mystic Forge + Etherium Sculptor / Helm of Awakening** (Compra o deck inteiro e gera tempestade para vencer com *Aetherflux Reservoir* ou *Thassa's Oracle*).
+* **Tutores Universais Incondicionais:** *Gamble*, *Enlightened Tutor*, *Mystical Tutor*, *Imperial Recruiter*, *Urza's Saga*.
+
+#### SUGESTÕES DE ALTO CUSTO-BENEFÍCIO (BUDGET-FRIENDLY)
+Se o orçamento for limitado, as seguintes cartas entregam 90% da eficiência de cartas caras sem comprometer sua carteira:
+
+| Carta Sugerida | Papel no Deck | Por que usar? (Custo-Benefício) |
+| :--- | :--- | :--- |
+| **Throne of Geth** | Proliferação em Massa | Custa centavos de dólar. Permite sacrificar artefatos dispensáveis ou terrenos artefato redundantes para proliferar em velocidade instantânea. |
+| **Surge Node** | Injeção de Carga T1 | Custa 1 mana. Entra com 6 marcadores e transfere para *Astral Cornucopia* ou *Everflowing Chalice* por apenas {1}. |
+| **Organic Extinction** | Remoção Assimétrica | Carta bulk de alta eficiência. O *Improvise* permite que seus artefatos paguem a mana, limpando os oponentes e deixando sua mesa intacta. |
+| **Third Path Iconoclast** | Gerador de Fichas | Custa centavos. Cada mágica que não seja criatura gera um Soldado-Artefato 1/1, criando combustível constante para Station e defesa terrestre. |
+| **Mirrodin Besieged** | Wincon Alternativa | Excelente opção orçamentária para finalizar jogos longos se você tiver 15 ou mais artefatos no cemitério, além de gerar criaturas no early game. |

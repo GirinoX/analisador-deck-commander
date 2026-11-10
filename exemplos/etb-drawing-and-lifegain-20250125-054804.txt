@@ -1,0 +1,90 @@
+1 Abdel Adrian, Gorion's Ward
+1 Acrobatic Maneuver
+1 Ajani's Welcome
+1 Anguished Unmaking
+1 Animate Dead
+1 Arcane Signet
+1 Ash Barrens
+1 Baleful Mastery
+1 Banishing Light
+1 Beckon Apparition
+1 Bloodthirsty Conqueror
+1 Boggart Trawler
+1 Bojuka Bog
+1 Carnival of Souls
+1 Charming Prince
+1 Circuit Mender
+1 Clattering Augur
+1 Cloudshift
+1 Coffin Purge
+1 Command Tower
+1 Cremate
+1 Damnation
+1 Dazzling Angel
+1 Deadly Rollick
+1 Despark
+1 Dewdrop Cure
+1 Dusk Legion Zealot
+1 Eerie Interlude
+1 Enduring Innocence
+1 Ephemerate
+1 Erase
+1 Eternal Scourge
+1 Fell the Profane
+1 Fellwar Stone
+1 Fiend Hunter
+1 Final Vengeance
+1 Flicker of Fate
+1 Ghost Vacuum
+1 Glass Casket
+1 Helpful Hunter
+1 Hinterland Sanctifier
+1 Idol of Endurance
+1 Inquisitive Puppet
+1 Inspiring Overseer
+1 Isolated Chapel
+1 Jack-o'-Lantern
+1 Journey to Nowhere
+1 Justiciar's Portal
+1 Kaya's Ghostform
+1 Lae'zel's Acrobatics
+1 Lunarch Veteran
+1 Lurrus of the Dream-Den
+1 Marauding Blight-Priest
+1 Offalsnout
+1 Order of Midnight
+1 Path to Exile
+10 Plains
+1 Prayer of Binding
+1 Pull from Eternity
+1 Purify the Grave
+1 Raise the Past
+1 Reliquary Tower
+1 Restoration Angel
+1 Rite of Oblivion
+1 Scrabbling Claws
+1 Shadowfeed
+1 Shineshadow Snarl
+1 Skeletal Scrying
+1 Skyclave Cleric
+1 Sol Ring
+1 Soul Warden
+1 Soul's Attendant
+1 Spirited Companion
+1 Starscape Cleric
+6 Swamp
+1 Tainted Field
+1 Teleportation Circle
+1 Temporary Lockdown
+1 Their Number Is Legion
+1 Thought Vessel
+1 Unearth
+1 Utter End
+1 Vampire Spawn
+1 Wall of Omens
+1 Wayfarer's Bauble
+
+SIDEBOARD:
+1 Bishop's Soldier
+
+1 Ketramose, the New Dawn

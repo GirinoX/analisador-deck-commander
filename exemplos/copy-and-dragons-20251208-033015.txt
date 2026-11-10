@@ -1,0 +1,80 @@
+1 Abandon Attachments
+1 Abrade
+1 Ancestral Vision
+1 Arcane Proxy
+1 Arcane Signet
+1 Archmage Emeritus
+1 Ash Barrens
+1 Baral's Expertise
+1 Brainsurge
+1 Caldera Pyremaw
+1 Carnelian Orb of Dragonkind
+1 Cascade Bluffs
+1 Command Tower
+1 Compulsive Research
+1 Consider
+1 Consult the Star Charts
+1 Crimson Wisps
+1 Cyber Conversion
+1 Deep Analysis
+1 Dragonfly Swarm
+1 Electrodominance
+1 Exotic Orchard
+1 Expansion/Explosion
+1 Expressive Iteration
+1 Fellwar Stone
+1 Ferrous Lake
+1 Fire Prophecy
+1 Firebending Student
+1 Firespitter Whelp
+1 Fists of Flame
+1 Fleeting Distraction
+1 Frantic Search
+1 Goblin Electromancer
+1 Haughty Djinn
+1 Inspiration from Beyond
+11 Island
+1 Izzet Signet
+1 Kiln Fiend
+1 Lier, Disciple of the Drowned
+1 Magma Opus
+1 Mana Geyser
+1 Manaform Hellkite
+12 Mountain
+1 Narset's Reversal
+1 Omniscience
+1 Opt
+1 Pinnacle Monk
+1 Pit of Offerings
+1 Ponder
+1 Preordain
+1 Prismari Command
+1 Professor Zei, Anthropologist
+1 Quick Study
+1 Rapacious Dragon
+1 Reliquary Tower
+1 Renegade Tactics
+1 Roiling Dragonstorm
+1 Scholar of Combustion
+1 Self-Reflection
+1 Shivan Reef
+1 Sol Ring
+1 Spellgorger Weird
+1 Stormscale Scion
+1 Stormshriek Feral
+1 Sublime Epiphany
+1 Sulfur Falls
+1 Temple of Epiphany
+1 Terror of Mount Velus
+1 Think Twice
+1 Third Path Iconoclast
+1 Thousand-Year Storm
+1 Transforming Flourish
+1 Treasure Cruise
+1 Veyran, Voice of Duality
+1 Voracious Bibliophile
+1 Waterbending Lesson
+1 Windfall
+1 Young Pyromancer
+
+1 Baral and Kari Zev

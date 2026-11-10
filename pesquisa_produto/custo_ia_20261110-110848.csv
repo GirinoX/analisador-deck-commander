@@ -1,0 +1,10 @@
+deck,etapa,provedor,modelo,tokens_entrada,tokens_saida,tokens_raciocinio,tokens_total,latencia_s,custo_usd,custo_brl
+copy-and-dragons-20251208-033015,dossie,groq_gpt_oss_120b,openai/gpt-oss-120b,2732,3072,0,5804,10.9,0.013569,0.0746
+counter-intelligence-precon-upgraded-20251208-040241,dossie,groq_qwen_3_8_27b,qwen/qwen3.8-27b,2990,2048,0,5038,4.84,0.009923,0.0546
+cycle-of-shadows-endless-nightfall---commander-500-v12--20260930-220212,dossie,groq_gpt_oss_120b,openai/gpt-oss-120b,2619,3072,0,5691,6.94,0.013484,0.0742
+deck_exemplo_ob_nixilis,dossie,openrouter_free_router,openrouter/free,2986,7401,0,10387,70.78,0.029993,0.165
+etb-drawing-and-lifegain-20250125-054804,dossie,groq_gpt_oss_120b,openai/gpt-oss-120b,2851,3072,0,5923,7.08,0.013658,0.0751
+goblin-blight-20260223-205212,dossie,groq_qwen_3_8_27b,qwen/qwen3.8-27b,3035,2048,0,5083,5.06,0.009956,0.0548
+henzie_the_kid_and_her_gang_of_evildoers_EDdcfl6r,dossie,openrouter_free_router,openrouter/free,3452,7294,0,10746,129.32,0.029941,0.1647
+surge_mardu_upgraded_duplicated_from_ghrino_qY95pPPl,dossie,groq_gpt_oss_120b,openai/gpt-oss-120b,2903,3072,0,5975,7.07,0.013697,0.0753
+winota_snowball_stax_j-0aJlxu,dossie,groq_qwen_3_8_27b,qwen/qwen3.8-27b,3078,2048,0,5126,4.79,0.009989,0.0549

@@ -1,0 +1,192 @@
+======================================================================
+       RELATÓRIO ESTRATÉGICO DE COMMANDER (ANÁLISE AVANÇADA)       
+======================================================================
+Arquivo de Origem: copy-and-dragons-20251208-033015.txt
+Comandante       : Baral and Kari Zev {1}{U}{R} (Legendary Creature — Human)
+Total no Deck    : 100/100 cartas (Terrenos: 34 | Mágicas: 66)
+Validação Regra  : [OK] Lista completa de 100 cartas do formato Commander.
+
+======================================================================
+   CLASSIFICAÇÃO DE NÍVEL DE PODER: BRACKET 1 - CASUAL TEMÁTICO / BATTLECRUISER
+======================================================================
+ • Curva de mana elevada (CMC Médio: 3.29), típica de jogos longos e mesas lentas.
+ • Janela Projetada de Fechamento: Turnos 7 a 9+.
+ • Foco primordial em jogadas temáticas e permanentes de alto impacto no Late Game.
+
+======================================================================
+   LINHAS DE VITÓRIA & FECHAMENTO DO JOGO (WIN CONDITIONS)
+======================================================================
+ ★ [DANO / BURN DIRETO EM MASSA] Electrodominance
+
+======================================================================
+   SEQUENCIAMENTO TURNO A TURNO (GAME PHASES & TEMPO CURVE)
+======================================================================
+
+[FASE 1: TURNOS 1 E 2 - SETUP E FUNDAÇÃO]
+ • Densidade de Abertura : 29 mágicas de CMC <= 2 (43.9% das mágicas | 29.0% do deck)
+ • Distribuição Inicial  : CMC 0: 1 | CMC 1: 8 | CMC 2: 20
+ • Consistência na Mão Inicial (7 cartas):
+    - Probabilidade de ter 2+ Terrenos     :  75.8%
+    - Probabilidade de jogada no Turno 1   :  45.3%
+    - Probabilidade de 2+ jogadas T1/T2    :  65.7%
+ • Aceleração / Rampa Inicial : 5 cartas (Arcane Signet, Fellwar Stone, Goblin Electromancer, Izzet Signet, Sol Ring...)
+ • Combustível / Motores Iniciais: 1 cartas (Think Twice...)
+
+[FASE 2: TURNOS 3 A 5 - DESENVOLVIMENTO DO MOTOR & COMANDANTE]
+ • Papel no Tempo do Comandante    : Desenvolvimento de Motor / Payoff
+ • Janela de Entrada Recomendada    : Turno 3
+ • Status de Prontidão da Mesa      : [LENTA] Pode faltar combustível para ativação imediata.
+ • Curva de Médio Alcance (CMC 3-5) : 27 cartas (CMC 3: 15 | CMC 4-5: 12)
+
+[FASE 3: TURNOS 6+ - FECHAMENTO, ATRIÇÃO E RESILIÊNCIA]
+ • Resiliência contra Remoção / Wipes: 5 peças de recursão/retorno do cemitério
+   Peças-chave: Deep Analysis, Inspiration from Beyond, Professor Zei, Anthropologist, Self-Reflection, Think Twice
+
+======================================================================
+   MATRIZ DE SINERGIA COM O COMANDANTE: Baral and Kari Zev
+======================================================================
+Arquétipo Central: Comandante Geral / Arquétipo Temático
+
+ • Cartas com Palavras-Chave Compartilhadas        : 45 cartas (Abrade, Ancestral Vision, Arcane Proxy, Archmage Emeritus...)
+
+======================================================================
+   DESCONSTRUÇÃO TÁTICA E ECONOMIA DE RECURSOS
+======================================================================
+ • Aceleração Total no Deck       : 11 fontes ativas
+   - Ramp Tradicional (Pedras)    :  6
+   - Ramp de Sinergia (Tesouros)  :  2
+   - Mana de Sacrifício & Rituais :  1
+   - Redução de Custo / Fixação   :  2
+
+======================================================================
+   CURVA DE MANA & DISTRIBUIÇÃO ESTATÍSTICA
+======================================================================
+CMC Médio (sem terrenos): 3.29
+ CMC 0  |  1 | #
+ CMC 1  |  8 | ############
+ CMC 2  | 20 | ################################
+ CMC 3  | 15 | ########################
+ CMC 4  |  6 | #########
+ CMC 5  |  6 | #########
+ CMC 6  |  5 | ########
+ CMC 7+ |  5 | ########
+
+--- COMPOSIÇÃO POR TIPOS ---
+ Terrenos              : 34 (34.0%)
+ Criaturas             : 24 (24.0%)
+ Mágicas Instantâneas  : 21 (21.0%)
+ Feitiços              : 15 (15.0%)
+ Artefatos             :  6 ( 6.0%)
+ Encantamentos         :  3 ( 3.0%)
+======================================================================
+
+
+======================================================================
+   CONSULTORIA ESTRATÉGICA & OTIMIZAÇÃO VIA IA (MODELO: gemini-3.6-flash)
+======================================================================
+
+Aqui está a sua consultoria estratégica avançada de **Magic: The Gathering (Commander/EDH)**, formatada rigorosamente conforme o protocolo de análise e a árvore de decisão para a comandante **Baral and Kari Zev**.
+
+---
+
+### 1. ANÁLISE DE TIMING E SEQUENCIAMENTO PRÁTICO
+
+A comandante **Baral and Kari Zev (B&KZ)** exige um entendimento apurado de cadência (*timing*). Sua habilidade dispara na **primeira mágica instantânea ou feitiço** jogada em **CADA** turno, permitindo conjurar de graça uma mágica da mão de tipo compartilhado e menor custo de mana (ou criar a ficha *First Mate Ragavan* 2/1).
+
+*   **Turnos 1 e 2 (Desenvolvimento Proativo do Motor):**
+    *   **Ação:** Priorize ramp de artefatos de custo 2 (*Arcane Signet*, *Fellwar Stone*, *Izzet Signet*) ou aceleradores.
+    *   **Aviso Prático de Timing:** **Não gaste cantrips** de custo 1 (*Consider*, *Crimson Wisps*) nos turnos 1 e 2 a menos que esteja desesperado por terrenos. Guarde-os na mão! Eles serão usados como "gatilhos ativadores" mais tarde para conjurar mágicas de custo 0 da mão (como *Ancestral Vision*) ou para gerar a ficha *Ragavan* sem custo extra.
+*   **Turno 3 (Entrada da Comandante - Janela Ideal):**
+    *   Conjure **Baral and Kari Zev** no Turno 3 (ou Turno 2 com rampa). Não tente protegê-la com mana aberta neste turno no Bracket 1 a 2; o foco é colocá-la em campo rapidamente para iniciar a bola de neve de valor no turno 4.
+*   **Turnos 4+ (A Execução em Cadeia e Janela Reativa):**
+    *   **No seu turno (Proativo):** Jogue feitiços ou mágicas instantâneas de alto Custo de Mana Convertido (CMC) — como *Baral's Expertise* (CMC 5) ou *Deep Analysis* (CMC 4) — para que a habilidade de B&KZ ative e jogue **de graça** uma mágica de CMC menor da sua mão.
+    *   **No turno dos oponentes (Reativo & Oportunista):** Como a habilidade diz *"em cada turno"*, segurar mágicas instantâneas de controle/remoção (*Abrade*, *Cyber Conversion*) ou mágicas de compra/cantrip instantâneas no turno do oponente gera valor **duplo**: você responde a uma ameaça / compra cartas E ainda ganha uma mágica grátis menor ou um *Ragavan 2/1* com ímpeto para o seu próximo turno.
+
+---
+
+### 2. CONEXÃO DAS PEÇAS E LINHAS DE VITÓRIA (WIN CONDITIONS)
+
+O deck atua no estilo **Spellslinger TEMPO / Burn**, gerando vantagens cumulativas de mana e mágicas "2-em-1". A estratégia para fechar o jogo se conecta da seguinte forma:
+
+1.  **A Trapaça dos Feitiços de Custo 0 (Mecanismo de Valor Absurdo):**
+    *   Mágicas com Suspend sem custo de mana (ex: *Ancestral Vision*) possuem **CMC 0**.
+    *   *Sequência:* Se você conjurar **qualquer** Feitiço de CMC 1 ou maior com a B&KZ em campo, o gatilho permite conjurar *Ancestral Vision* **direto da mão sem pagar o mana**, ignorando a necessidade de esperar os marcadores de Suspend.
+2.  **O Combo Explosivo de Mana e DanoDireto (Win Line Principal):**
+    *   **Peça A:** *Mana Geyser* (Gera quantidades gigantescas de mana vermelha no mid/late game com base nos terrenos virados dos oponentes).
+    *   **Peça B (Financiador):** *Electrodominance* ou *Expansion // Explosion*.
+    *   *Sequência Letal:* Gerar 10-15+ manas com *Mana Geyser* $\rightarrow$ Lançar *Electrodominance* para $X = 10+$ direcionado ao rosto de um oponente $\rightarrow$ O *Electrodominance* permite jogar OUTRA mágica de graça da mão $\rightarrow$ Se tiver *Expansion // Explosion*, você pode copiar o feitiço ou finalizar outro oponente com dano/overmill.
+3.  **A Linha de Pressão/Beatdown Spellslinger:**
+    *   Cartas como *Haughty Djinn*, *Kiln Fiend* e *Manaform Hellkite* crescem ou geram fichas voadoras conforme você conjura 2 a 4 mágicas por rodada (graças aos gatilhos duplos da comandante), criando uma vitória agressiva por dano de combate massivo.
+
+---
+
+### 3. AUDITORIA PEÇA POR PEÇA & SISTEMA DE RECOMENDAÇÕES
+
+#### A) CARTAS CORE (PILARES INDISPENSÁVEIS)
+*   **Ancestral Vision:** A melhor carta do deck com a comandante. Virar um feitiço de custo 1 em compra de 3 cartas imediatamente é quebrar a paridade do jogo.
+*   **Baral's Expertise:** Dá um duplo gatilho de "graça": devolve 3 permanentes, joga uma carta de custo 4 ou menos do texto dela, e **ainda ativa o gatilho da B&KZ** para jogar outra carta.
+*   **Lier, Disciple of the Drowned:** Permite que todo o cemitério ganhe *Flashback*, dobrando o combustível para disparar B&KZ em todos os turnos.
+*   **Mana Geyser:** A única fonte real do deck para gerar mana massiva necessária para fechar o jogo via mágicas X.
+
+> **RECOMENDAÇÃO DE REDUNDÂNCIA (Fora da Lista):**
+> *   **Wheel of Fate** e **Inevitable Betrayal**: Mágicas de CMC 0 (Suspend). Da mesma forma que a *Ancestral Vision*, qualquer feitiço de CMC 1+ acionará B&KZ para conjurar essas cartas direto da mão de graça.
+
+---
+
+#### B) CARTAS IMPORTANTES, MAS SUBÓTIMAS
+*   **Dragonfly Swarm (CMC 3):** Cumpre o papel de dar compras/corpo, mas é lenta e ineficiente para a estratégia principal de mágicas.
+    *   *Motivo de estar no deck:* Tentativa de ter defesa voadora e compra de cartas.
+    *   *Substituto Otimizado:* **Murmuring Mystic** ou **Talrand, Sky Summoner** (Cria fichas voadoras a cada instantânea/feitiço que você joga).
+*   **Compulsive Research (CMC 3 - Feitiço):** Comprar 3 e descartar em velocidade de Feitiço por 3 manas é pesado para este deck.
+    *   *Substituto Otimizado:* **Frantic Search** (já no deck) ou **Fact or Fiction** / **Chart a Course** (melhor eficiência de mana e velocidade).
+*   **Caldera Pyremaw / Firespitter Whelp:** Criaturas pesadas que tentam aplicar dano secundário, mas não escalam bem.
+    *   *Substituto Otimizado:* **Storm-Kiln Artist** (Essencial: cria uma ficha de Tesouro *toda vez* que você conjurar OU copiar uma instantânea/feitiço, dando mana infinita virtual com a comandante).
+
+---
+
+#### C) CARTAS DE IMPORTÂNCIA MÍNIMA (SUGESTÕES DE CORTE / DEAD WEIGHT)
+*   **Abandon Attachments:** Muito cara para o efeito de compra residual que entrega.
+*   **Fists of Flame:** Carta voltada para estratégias de *Voltron* (dano de comandante) ou decks focados em trastejar com combate, fraca na proposta global deste deck.
+*   **Fleeting Distraction:** Efeito irrisório de -1/-0 que apenas recicla a carta. Não adiciona pressão suficiente ao jogo.
+
+> **CORTES SUGERIDOS:** Retirar *Abandon Attachments*, *Fists of Flame* e *Fleeting Distraction*.
+> **INCLUSÕES IMEDIATAS:** Inserir **Storm-Kiln Artist**, **Guttersnipe** e **Ponder**.
+
+---
+
+### 4. UPGRADES ESTRATÉGICOS POR BRACKET & ORÇAMENTO
+
+#### 🚀 MUDANÇA PARA O BRACKET 3 (High-Power Otimizado)
+*Para solidificar o deck no Bracket 3, a média do CMC precisa cair de **3.29 para ~2.50**, e o deck precisa de peças de multiplicador de gatilhos e valor constante:*
+
+*   **Veyran, Voice of Duality:** Dobra TODOS os gatilhos disparados por instantâneas e feitiços, fazendo B&KZ disparar efeitos em cadeia ou criar o dobro de valor.
+*   **Jeska's Will:** Rampa de mana vermelha explosiva e vantagem de cartas instantânea.
+*   **Cyclonic Rift:** Remoção global assimétrica indispensável no formato.
+*   **Guttersnipe / Electrostatic Field:** Para transformar qualquer feitiço/instantânea jogado de graça em dano direto em TODOS os oponentes simultaneamente.
+*   **Archmage Emeritus** (Manter e reforçar compras): Garante que a mão nunca fique vazia ao jogar a segunda mágica grátis.
+
+---
+
+#### 👑 MUDANÇA PARA O BRACKET 4 (cEDH / Máxima Potência)
+*O cEDH exige vitórias entre os turnos 2 e 4, velocidade máxima via Fast Mana e respostas de custo zero para proteger a vitória:*
+
+1.  **Fast Mana Incondicional:**
+    *   Entrada de *Chrome Mox*, *Mox Diamond*, *Mox Opal*, *Lotus Petal* e *Mana Vault* para colocar B&KZ no campo no Turno 1.
+2.  **Interação Grátis (Free Spells de Proteção):**
+    *   *Fierce Guardianship* e *Deflecting Swat* (como você tem a comandante em campo rápido, ambas saem por 0 mana).
+    *   *Force of Will*, *Force of Negation*, *Pact of Negation*.
+3.  **Tutores Eficientes:**
+    *   *Mystical Tutor*, *Personal Tutor*, *Gamble*.
+4.  **Linha de Vitória cEDH (Win Condition Dedicada):**
+    *   **Combo Underworld Breach:** *Underworld Breach* + *Brain Freeze* + *Lotus Petal* / *LED*. Permite millar todo o seu deck e vencer com *Thassa's Oracle* ou *Grapeshot* no mesmo turno.
+
+---
+
+#### 💡 SUGESTÕES ORÇAMENTÁRIAS (BUDGET UPGRADES)
+*Se você deseja alta eficiência com baixo custo financeiro:*
+
+*   **Storm-Kiln Artist** (~R$ 5,00): A melhor carta que este deck pode ter.
+*   **Guttersnipe** / **Kessig Flamebreather** (~R$ 1,50 cada): Mão de obra barata que causa dano a cada feitiço/instantânea.
+*   **Wheel of Fate** (~R$ 10,00): Permite renovar a mão inteira descartando a mão do oponente, conjurada de graça via B&KZ.
+*   **Solve the Equation** (~R$ 8,00): Tutor de feitiço/instantânea extremamente barato em dinheiro.
+*   **Ponder / Preordain / Gitaxian Probe** (Poucos Reais): Reduzem a curva do deck e deixam a sua estratégia incrivelmente fluida.

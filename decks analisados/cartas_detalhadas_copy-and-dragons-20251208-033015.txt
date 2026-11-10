@@ -1,0 +1,855 @@
+================================================================================
+ARQUIVO DETALHADO DE TODAS AS CARTAS DO DECK: copy-and-dragons-20251208-033015.txt
+================================================================================
+Comandante: Baral and Kari Zev ({1}{U}{R})
+Tipo      : Legendary Creature — Human
+Total     : 100 cartas
+================================================================================
+
+[001] ABANDON ATTACHMENTS
+ • Quantidade    : 1
+ • Custo de Mana : {1}{U/R} (CMC: 2.0)
+ • Linha de Tipo : Instant — Lesson
+ • Palavras-Chave: Compra-Cartas, Instantânea, Drop-T2
+ • Papéis Táticos: Compra de Cartas Tradicional
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 2)
+ • Texto Oracle  :
+   You may discard a card. If you do, draw two cards.
+--------------------------------------------------------------------------------
+[002] ABRADE
+ • Quantidade    : 1
+ • Custo de Mana : {1}{R} (CMC: 2.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Remoção, Instantânea, Drop-T2
+ • Papéis Táticos: Remoção Pontual
+ • Timing de Jogo: Interação Reativa Situacional (Turnos 2 a 6+) - NÃO é jogada on-curve no T1/T2 sem alvos críticos; deve guardar mana aberta para responder a ameaças dos oponentes.
+ • Texto Oracle  :
+   Choose one —
+   • Abrade deals 3 damage to target creature.
+   • Destroy target artifact.
+--------------------------------------------------------------------------------
+[003] ANCESTRAL VISION
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Remoção, Compra-Cartas, Feitiço, Drop-T1
+ • Papéis Táticos: Compra de Cartas Tradicional
+ • Timing de Jogo: Desenvolvimento Proativo Inicial (Turnos 1 a 2) - Quer ser jogada antes do Comandante para acelerar sua chegada.
+ • Texto Oracle  :
+   Suspend 4—{U} (Rather than cast this card from your hand, pay {U} and exile it with four time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, you may cast it without paying its mana cost.)
+   Target player draws three cards.
+--------------------------------------------------------------------------------
+[004] ARCANE PROXY
+ • Quantidade    : 1
+ • Custo de Mana : {7} (CMC: 7.0)
+ • Linha de Tipo : Artifact Creature — Wizard
+ • Palavras-Chave: Recursão, Remoção, Criatura, Bomba-LateGame
+ • Papéis Táticos: Remoção Pontual
+ • Timing de Jogo: Interação Reativa Situacional (Turnos 2 a 6+) - NÃO é jogada on-curve no T1/T2 sem alvos críticos; deve guardar mana aberta para responder a ameaças dos oponentes.
+ • Texto Oracle  :
+   Prototype {1}{U}{U} — 2/1 (You may cast this spell with different mana cost, color, and size. It keeps its abilities and types.)
+   When this creature enters, if you cast it, exile target instant or sorcery card with mana value less than or equal to this creature's power from your graveyard. Copy that card. You may cast the copy without paying its mana cost.
+--------------------------------------------------------------------------------
+[005] ARCANE SIGNET
+ • Quantidade    : 1
+ • Custo de Mana : {2} (CMC: 2.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Rampa-Mana, Artefato, Drop-T2
+ • Papéis Táticos: Ramp Tradicional
+ • Timing de Jogo: Desenvolvimento Proativo Inicial (Turnos 1 a 2) - Quer ser jogada antes do Comandante para acelerar sua chegada.
+ • Texto Oracle  :
+   {T}: Add one mana of any color in your commander's color identity.
+--------------------------------------------------------------------------------
+[006] ARCHMAGE EMERITUS
+ • Quantidade    : 1
+ • Custo de Mana : {2}{U}{U} (CMC: 4.0)
+ • Linha de Tipo : Creature — Human Wizard
+ • Palavras-Chave: Compra-Cartas, Criatura
+ • Papéis Táticos: Compra de Cartas Tradicional
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Magecraft — Whenever you cast or copy an instant or sorcery spell, draw a card.
+--------------------------------------------------------------------------------
+[007] ASH BARRENS
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno, Terreno Utilitário / Rampa
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   {T}: Add {C}.
+   Basic landcycling {1} ({1}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)
+--------------------------------------------------------------------------------
+[008] BARAL'S EXPERTISE
+ • Quantidade    : 1
+ • Custo de Mana : {3}{U}{U} (CMC: 5.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Feitiço
+ • Papéis Táticos: 
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Return up to three target artifacts and/or creatures to their owners' hands.
+   You may cast a spell with mana value 4 or less from your hand without paying its mana cost.
+--------------------------------------------------------------------------------
+[009] BRAINSURGE
+ • Quantidade    : 1
+ • Custo de Mana : {2}{U} (CMC: 3.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Compra-Cartas, Instantânea
+ • Papéis Táticos: 
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Draw four cards, then put two cards from your hand on top of your library in any order.
+--------------------------------------------------------------------------------
+[010] CALDERA PYREMAW
+ • Quantidade    : 1
+ • Custo de Mana : {3}{R}{R} (CMC: 5.0)
+ • Linha de Tipo : Creature — Dragon
+ • Palavras-Chave: Evasão, Criatura
+ • Papéis Táticos: 
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Flying
+   Whenever you cast an instant or sorcery spell, put a +1/+1 counter on this creature. Then this creature deals damage equal to its power to target opponent.
+--------------------------------------------------------------------------------
+[011] CARNELIAN ORB OF DRAGONKIND
+ • Quantidade    : 1
+ • Custo de Mana : {2}{R} (CMC: 3.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Rampa-Mana, Artefato
+ • Papéis Táticos: Ramp Tradicional
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   {T}: Add {R}. If that mana is spent on a Dragon creature spell, it gains haste until end of turn.
+--------------------------------------------------------------------------------
+[012] CASCADE BLUFFS
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno, Terreno Utilitário / Rampa
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   {T}: Add {C}.
+   {U/R}, {T}: Add {U}{U}, {U}{R}, or {R}{R}.
+--------------------------------------------------------------------------------
+[013] COMMAND TOWER
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno, Terreno Utilitário / Rampa
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   {T}: Add one mana of any color in your commander's color identity.
+--------------------------------------------------------------------------------
+[014] COMPULSIVE RESEARCH
+ • Quantidade    : 1
+ • Custo de Mana : {2}{U} (CMC: 3.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Compra-Cartas, Feitiço
+ • Papéis Táticos: Compra de Cartas Tradicional
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Target player draws three cards. Then that player discards two cards unless they discard a land card.
+--------------------------------------------------------------------------------
+[015] CONSIDER
+ • Quantidade    : 1
+ • Custo de Mana : {U} (CMC: 1.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Compra-Cartas, Instantânea, Drop-T1
+ • Papéis Táticos: Tutor / Seleção de Topo, Compra de Cartas Tradicional
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 1)
+ • Texto Oracle  :
+   Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+   Draw a card.
+--------------------------------------------------------------------------------
+[016] CONSULT THE STAR CHARTS
+ • Quantidade    : 1
+ • Custo de Mana : {1}{U} (CMC: 2.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Burn-Direto, Instantânea, Drop-T2
+ • Papéis Táticos: 
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 2)
+ • Texto Oracle  :
+   Kicker {1}{U} (You may pay an additional {1}{U} as you cast this spell.)
+   Look at the top X cards of your library, where X is the number of lands you control. Put one of those cards into your hand. If this spell was kicked, put two of those cards into your hand instead. Put the rest on the bottom of your library in a random order.
+--------------------------------------------------------------------------------
+[017] CRIMSON WISPS
+ • Quantidade    : 1
+ • Custo de Mana : {R} (CMC: 1.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Compra-Cartas, Instantânea, Drop-T1
+ • Papéis Táticos: Compra de Cartas Tradicional
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 1)
+ • Texto Oracle  :
+   Target creature becomes red and gains haste until end of turn. (It can attack and {T} this turn.)
+   Draw a card.
+--------------------------------------------------------------------------------
+[018] CYBER CONVERSION
+ • Quantidade    : 1
+ • Custo de Mana : {U}{U} (CMC: 2.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Instantânea, Drop-T2
+ • Papéis Táticos: 
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 2)
+ • Texto Oracle  :
+   Turn target creature face down. It's a 2/2 Cyberman artifact creature.
+--------------------------------------------------------------------------------
+[019] DEEP ANALYSIS
+ • Quantidade    : 1
+ • Custo de Mana : {3}{U} (CMC: 4.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Recursão, Remoção, Compra-Cartas, Feitiço
+ • Papéis Táticos: Fodder Recorrente (Cemitério), Compra de Cartas Tradicional
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Target player draws two cards.
+   Flashback—{1}{U}, Pay 3 life. (You may cast this card from your graveyard for its flashback cost. Then exile it.)
+--------------------------------------------------------------------------------
+[020] DRAGONFLY SWARM
+ • Quantidade    : 1
+ • Custo de Mana : {1}{U}{R} (CMC: 3.0)
+ • Linha de Tipo : Creature — Dragon Insect
+ • Palavras-Chave: Alpha-Strike, Death-Trigger, Compra-Cartas, Proteção, Evasão
+ • Papéis Táticos: Compra por Sacrifício / Gatilho, Proteção / Anulação
+ • Timing de Jogo: Proteção de Janela Crítica (Turnos 3+) - Mantida na mão com mana aberta para blindar o Comandante ou salvar peças de combo.
+ • Texto Oracle  :
+   Flying, ward {1} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {1}.)
+   This creature's power is equal to the number of noncreature, nonland cards in your graveyard.
+   When this creature dies, if there's a Lesson card in your graveyard, draw a card.
+--------------------------------------------------------------------------------
+[021] ELECTRODOMINANCE
+ • Quantidade    : 1
+ • Custo de Mana : {X}{R}{R} (CMC: 2.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Burn-Direto, Instantânea, Drop-T2
+ • Papéis Táticos: Wincon: Dano / Burn Direto em Massa
+ • Timing de Jogo: Desenvolvimento Proativo Inicial (Turnos 1 a 2) - Quer ser jogada antes do Comandante para acelerar sua chegada.
+ • Texto Oracle  :
+   Electrodominance deals X damage to any target. You may cast a spell with mana value X or less from your hand without paying its mana cost.
+--------------------------------------------------------------------------------
+[022] EXOTIC ORCHARD
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno, Terreno Utilitário / Rampa
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   {T}: Add one mana of any color that a land an opponent controls could produce.
+--------------------------------------------------------------------------------
+[023] EXPANSION // EXPLOSION
+ • Quantidade    : 1
+ • Custo de Mana : {U/R}{U/R} // {X}{U}{U}{R}{R} (CMC: 6.0)
+ • Linha de Tipo : Instant // Instant
+ • Palavras-Chave: Instantânea, Bomba-LateGame
+ • Papéis Táticos: 
+ • Timing de Jogo: Fechamento / Linha de Vitória (Turnos 5 a 7+) - Executada quando a mesa estiver estabilizada ou protegida para selar a partida.
+ • Texto Oracle  :
+   
+--------------------------------------------------------------------------------
+[024] EXPRESSIVE ITERATION
+ • Quantidade    : 1
+ • Custo de Mana : {U}{R} (CMC: 2.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Remoção, Feitiço, Drop-T2
+ • Papéis Táticos: 
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 2)
+ • Texto Oracle  :
+   Look at the top three cards of your library. Put one of them into your hand, put one of them on the bottom of your library, and exile one of them. You may play the exiled card this turn.
+--------------------------------------------------------------------------------
+[025] FELLWAR STONE
+ • Quantidade    : 1
+ • Custo de Mana : {2} (CMC: 2.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Rampa-Mana, Artefato, Drop-T2
+ • Papéis Táticos: Ramp Tradicional
+ • Timing de Jogo: Desenvolvimento Proativo Inicial (Turnos 1 a 2) - Quer ser jogada antes do Comandante para acelerar sua chegada.
+ • Texto Oracle  :
+   {T}: Add one mana of any color that a land an opponent controls could produce.
+--------------------------------------------------------------------------------
+[026] FERROUS LAKE
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno, Terreno Utilitário / Rampa
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   {1}, {T}: Add {U}{R}.
+--------------------------------------------------------------------------------
+[027] FIRE PROPHECY
+ • Quantidade    : 1
+ • Custo de Mana : {1}{R} (CMC: 2.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Compra-Cartas, Instantânea, Drop-T2
+ • Papéis Táticos: Remoção Pontual, Compra de Cartas Tradicional
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 2)
+ • Texto Oracle  :
+   Fire Prophecy deals 3 damage to target creature. You may put a card from your hand on the bottom of your library. If you do, draw a card.
+--------------------------------------------------------------------------------
+[028] FIREBENDING STUDENT
+ • Quantidade    : 1
+ • Custo de Mana : {1}{R} (CMC: 2.0)
+ • Linha de Tipo : Creature — Human Monk
+ • Palavras-Chave: Rampa-Mana, Criatura, Drop-T2
+ • Papéis Táticos: 
+ • Timing de Jogo: Desenvolvimento Proativo Inicial (Turnos 1 a 2) - Quer ser jogada antes do Comandante para acelerar sua chegada.
+ • Texto Oracle  :
+   Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)
+   Firebending X, where X is this creature's power. (Whenever this creature attacks, add X {R}. This mana lasts until end of combat.)
+--------------------------------------------------------------------------------
+[029] FIRESPITTER WHELP
+ • Quantidade    : 1
+ • Custo de Mana : {2}{R} (CMC: 3.0)
+ • Linha de Tipo : Creature — Dragon
+ • Palavras-Chave: Evasão, Criatura
+ • Papéis Táticos: 
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Flying
+   Whenever you cast a noncreature or Dragon spell, this creature deals 1 damage to each opponent.
+--------------------------------------------------------------------------------
+[030] FISTS OF FLAME
+ • Quantidade    : 1
+ • Custo de Mana : {1}{R} (CMC: 2.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Compra-Cartas, Instantânea, Drop-T2
+ • Papéis Táticos: Compra de Cartas Tradicional
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 2)
+ • Texto Oracle  :
+   Draw a card. Until end of turn, target creature gains trample and gets +1/+0 for each card you've drawn this turn. (A creature with trample can deal excess combat damage to the player or planeswalker it's attacking.)
+--------------------------------------------------------------------------------
+[031] FLEETING DISTRACTION
+ • Quantidade    : 1
+ • Custo de Mana : {U} (CMC: 1.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Compra-Cartas, Instantânea, Drop-T1
+ • Papéis Táticos: Remoção Pontual, Compra de Cartas Tradicional
+ • Timing de Jogo: Interação Reativa Situacional (Turnos 2 a 6+) - NÃO é jogada on-curve no T1/T2 sem alvos críticos; deve guardar mana aberta para responder a ameaças dos oponentes.
+ • Texto Oracle  :
+   Target creature gets -1/-0 until end of turn.
+   Draw a card.
+--------------------------------------------------------------------------------
+[032] FRANTIC SEARCH
+ • Quantidade    : 1
+ • Custo de Mana : {2}{U} (CMC: 3.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Compra-Cartas, Instantânea
+ • Papéis Táticos: Compra de Cartas Tradicional
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Draw two cards, then discard two cards. Untap up to three lands.
+--------------------------------------------------------------------------------
+[033] GOBLIN ELECTROMANCER
+ • Quantidade    : 1
+ • Custo de Mana : {U}{R} (CMC: 2.0)
+ • Linha de Tipo : Creature — Goblin Wizard
+ • Palavras-Chave: Criatura, Drop-T2
+ • Papéis Táticos: Redução de Custo de Mana
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 2)
+ • Texto Oracle  :
+   Instant and sorcery spells you cast cost {1} less to cast.
+--------------------------------------------------------------------------------
+[034] HAUGHTY DJINN
+ • Quantidade    : 1
+ • Custo de Mana : {1}{U}{U} (CMC: 3.0)
+ • Linha de Tipo : Creature — Djinn
+ • Palavras-Chave: Evasão, Criatura
+ • Papéis Táticos: Redução de Custo de Mana
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Flying
+   Haughty Djinn's power is equal to the number of instant and sorcery cards in your graveyard.
+   Instant and sorcery spells you cast cost {1} less to cast.
+--------------------------------------------------------------------------------
+[035] INSPIRATION FROM BEYOND
+ • Quantidade    : 1
+ • Custo de Mana : {2}{U} (CMC: 3.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Recursão, Remoção, Feitiço
+ • Papéis Táticos: Fodder Recorrente (Cemitério)
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Mill three cards, then return an instant or sorcery card from your graveyard to your hand.
+   Flashback {5}{U}{U} (You may cast this card from your graveyard for its flashback cost. Then exile it.)
+--------------------------------------------------------------------------------
+[036] ISLAND
+ • Quantidade    : 11
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Basic Land — Island
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno, Terreno Utilitário / Rampa
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   ({T}: Add {U}.)
+--------------------------------------------------------------------------------
+[037] IZZET SIGNET
+ • Quantidade    : 1
+ • Custo de Mana : {2} (CMC: 2.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Rampa-Mana, Artefato, Drop-T2
+ • Papéis Táticos: Ramp Tradicional
+ • Timing de Jogo: Desenvolvimento Proativo Inicial (Turnos 1 a 2) - Quer ser jogada antes do Comandante para acelerar sua chegada.
+ • Texto Oracle  :
+   {1}, {T}: Add {U}{R}.
+--------------------------------------------------------------------------------
+[038] KILN FIEND
+ • Quantidade    : 1
+ • Custo de Mana : {1}{R} (CMC: 2.0)
+ • Linha de Tipo : Creature — Elemental Beast
+ • Palavras-Chave: Criatura, Drop-T2
+ • Papéis Táticos: 
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 2)
+ • Texto Oracle  :
+   Whenever you cast an instant or sorcery spell, this creature gets +3/+0 until end of turn.
+--------------------------------------------------------------------------------
+[039] LIER, DISCIPLE OF THE DROWNED
+ • Quantidade    : 1
+ • Custo de Mana : {3}{U}{U} (CMC: 5.0)
+ • Linha de Tipo : Legendary Creature — Human Wizard
+ • Palavras-Chave: Criatura
+ • Papéis Táticos: 
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Spells can't be countered.
+   Each instant and sorcery card in your graveyard has flashback. The flashback cost is equal to that card's mana cost.
+--------------------------------------------------------------------------------
+[040] MAGMA OPUS
+ • Quantidade    : 1
+ • Custo de Mana : {6}{U}{R} (CMC: 8.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Tesouro, Compra-Cartas, Instantânea, Bomba-LateGame
+ • Papéis Táticos: Ramp de Sinergia (Tesouro), Compra de Cartas Tradicional
+ • Timing de Jogo: Fechamento / Linha de Vitória (Turnos 5 a 7+) - Executada quando a mesa estiver estabilizada ou protegida para selar a partida.
+ • Texto Oracle  :
+   Magma Opus deals 4 damage divided as you choose among any number of targets. Tap two target permanents. Create a 4/4 blue and red Elemental creature token. Draw two cards.
+   {U/R}{U/R}, Discard this card: Create a Treasure token.
+--------------------------------------------------------------------------------
+[041] MANA GEYSER
+ • Quantidade    : 1
+ • Custo de Mana : {3}{R}{R} (CMC: 5.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Rampa-Mana, Feitiço
+ • Papéis Táticos: Ramp Tradicional
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Add {R} for each tapped land your opponents control.
+--------------------------------------------------------------------------------
+[042] MANAFORM HELLKITE
+ • Quantidade    : 1
+ • Custo de Mana : {2}{R}{R} (CMC: 4.0)
+ • Linha de Tipo : Creature — Dragon
+ • Palavras-Chave: Remoção, Evasão, Criatura
+ • Papéis Táticos: 
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Flying
+   Whenever you cast a noncreature spell, create an X/X red Dragon Illusion creature token with flying and haste, where X is the amount of mana spent to cast that spell. Exile that token at the beginning of the next end step.
+--------------------------------------------------------------------------------
+[043] MOUNTAIN
+ • Quantidade    : 12
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Basic Land — Mountain
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno, Terreno Utilitário / Rampa
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   ({T}: Add {R}.)
+--------------------------------------------------------------------------------
+[044] NARSET'S REVERSAL
+ • Quantidade    : 1
+ • Custo de Mana : {U}{U} (CMC: 2.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Instantânea, Drop-T2
+ • Papéis Táticos: 
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 2)
+ • Texto Oracle  :
+   Copy target instant or sorcery spell, then return it to its owner's hand. You may choose new targets for the copy.
+--------------------------------------------------------------------------------
+[045] OMNISCIENCE
+ • Quantidade    : 1
+ • Custo de Mana : {7}{U}{U}{U} (CMC: 10.0)
+ • Linha de Tipo : Enchantment
+ • Palavras-Chave: Encantamento, Bomba-LateGame
+ • Papéis Táticos: 
+ • Timing de Jogo: Fechamento / Linha de Vitória (Turnos 5 a 7+) - Executada quando a mesa estiver estabilizada ou protegida para selar a partida.
+ • Texto Oracle  :
+   You may cast spells from your hand without paying their mana costs.
+--------------------------------------------------------------------------------
+[046] OPT
+ • Quantidade    : 1
+ • Custo de Mana : {U} (CMC: 1.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Compra-Cartas, Instantânea, Drop-T1
+ • Papéis Táticos: Tutor / Seleção de Topo, Compra de Cartas Tradicional
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 1)
+ • Texto Oracle  :
+   Scry 1. (Look at the top card of your library. You may put that card on the bottom.)
+   Draw a card.
+--------------------------------------------------------------------------------
+[047] PINNACLE MONK // MYSTIC PEAK
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 5.0)
+ • Linha de Tipo : Creature — Djinn Monk // Land
+ • Palavras-Chave: Criatura
+ • Papéis Táticos: Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   
+--------------------------------------------------------------------------------
+[048] PIT OF OFFERINGS
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land — Cave
+ • Palavras-Chave: Rampa-Mana, Remoção, Terreno
+ • Papéis Táticos: Terreno, Terreno Utilitário / Rampa
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   This land enters tapped.
+   When this land enters, exile up to three target cards from graveyards.
+   {T}: Add {C}.
+   {T}: Add one mana of any of the exiled cards' colors.
+--------------------------------------------------------------------------------
+[049] PONDER
+ • Quantidade    : 1
+ • Custo de Mana : {U} (CMC: 1.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Compra-Cartas, Feitiço, Drop-T1
+ • Papéis Táticos: Compra de Cartas Tradicional
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 1)
+ • Texto Oracle  :
+   Look at the top three cards of your library, then put them back in any order. You may shuffle.
+   Draw a card.
+--------------------------------------------------------------------------------
+[050] PREORDAIN
+ • Quantidade    : 1
+ • Custo de Mana : {U} (CMC: 1.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Compra-Cartas, Feitiço, Drop-T1
+ • Papéis Táticos: Tutor / Seleção de Topo, Compra de Cartas Tradicional
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 1)
+ • Texto Oracle  :
+   Scry 2, then draw a card. (To scry 2, look at the top two cards of your library, then put any number of them on the bottom and the rest on top in any order.)
+--------------------------------------------------------------------------------
+[051] PRISMARI COMMAND
+ • Quantidade    : 1
+ • Custo de Mana : {1}{U}{R} (CMC: 3.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Tesouro, Remoção, Compra-Cartas, Instantânea
+ • Papéis Táticos: Remoção Pontual, Compra de Cartas Tradicional
+ • Timing de Jogo: Interação Reativa Situacional (Turnos 2 a 6+) - NÃO é jogada on-curve no T1/T2 sem alvos críticos; deve guardar mana aberta para responder a ameaças dos oponentes.
+ • Texto Oracle  :
+   Choose two —
+   • Prismari Command deals 2 damage to any target.
+   • Target player draws two cards, then discards two cards.
+   • Target player creates a Treasure token.
+   • Destroy target artifact.
+--------------------------------------------------------------------------------
+[052] PROFESSOR ZEI, ANTHROPOLOGIST
+ • Quantidade    : 1
+ • Custo de Mana : {U/R}{U/R} (CMC: 2.0)
+ • Linha de Tipo : Legendary Creature — Human Advisor Ally
+ • Palavras-Chave: Sacrifício, Recursão, Compra-Cartas, Criatura, Drop-T2
+ • Papéis Táticos: Compra por Sacrifício / Gatilho, Recursão de Cemitério
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 2)
+ • Texto Oracle  :
+   {T}, Discard a card: Draw a card.
+   {1}, {T}, Sacrifice Professor Zei: Return target instant or sorcery card from your graveyard to your hand. Activate only during your turn.
+--------------------------------------------------------------------------------
+[053] QUICK STUDY
+ • Quantidade    : 1
+ • Custo de Mana : {2}{U} (CMC: 3.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Compra-Cartas, Instantânea
+ • Papéis Táticos: Compra de Cartas Tradicional
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Draw two cards.
+--------------------------------------------------------------------------------
+[054] RAPACIOUS DRAGON
+ • Quantidade    : 1
+ • Custo de Mana : {4}{R} (CMC: 5.0)
+ • Linha de Tipo : Creature — Dragon
+ • Palavras-Chave: Tesouro, Sacrifício, Rampa-Mana, Evasão, Criatura
+ • Papéis Táticos: Mana de Sacrifício / Ritual, Ramp de Sinergia (Tesouro)
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Flying
+   When this creature enters, create two Treasure tokens. (They're artifacts with "{T}, Sacrifice this token: Add one mana of any color.")
+--------------------------------------------------------------------------------
+[055] RELIQUARY TOWER
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno, Terreno Utilitário / Rampa
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   You have no maximum hand size.
+   {T}: Add {C}.
+--------------------------------------------------------------------------------
+[056] RENEGADE TACTICS
+ • Quantidade    : 1
+ • Custo de Mana : {R} (CMC: 1.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Compra-Cartas, Feitiço, Drop-T1
+ • Papéis Táticos: Compra de Cartas Tradicional
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 1)
+ • Texto Oracle  :
+   Target creature can't block this turn.
+   Draw a card.
+--------------------------------------------------------------------------------
+[057] ROILING DRAGONSTORM
+ • Quantidade    : 1
+ • Custo de Mana : {1}{U} (CMC: 2.0)
+ • Linha de Tipo : Enchantment
+ • Palavras-Chave: Compra-Cartas, Encantamento, Drop-T2
+ • Papéis Táticos: Compra de Cartas Tradicional
+ • Timing de Jogo: Fundação & Setup Proativo (Turnos 1 a 2) - Deve estar em campo antes do Comandante descer para fornecer combustível imediato.
+ • Texto Oracle  :
+   When this enchantment enters, draw two cards, then discard a card.
+   When a Dragon you control enters, return this enchantment to its owner's hand.
+--------------------------------------------------------------------------------
+[058] SCHOLAR OF COMBUSTION
+ • Quantidade    : 1
+ • Custo de Mana : {3}{R} (CMC: 4.0)
+ • Linha de Tipo : Creature — Human Wizard
+ • Palavras-Chave: Recursão, Remoção, Criatura
+ • Papéis Táticos: 
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   When this creature enters, exile up to one target instant or sorcery card from your graveyard. You may cast that card until the end of your next turn. (You still pay its costs. Timing rules still apply.)
+--------------------------------------------------------------------------------
+[059] SELF-REFLECTION
+ • Quantidade    : 1
+ • Custo de Mana : {4}{U}{U} (CMC: 6.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Recursão, Remoção, Feitiço, Bomba-LateGame
+ • Papéis Táticos: Fodder Recorrente (Cemitério)
+ • Timing de Jogo: Fechamento / Linha de Vitória (Turnos 5 a 7+) - Executada quando a mesa estiver estabilizada ou protegida para selar a partida.
+ • Texto Oracle  :
+   Create a token that's a copy of target creature you control.
+   Flashback {3}{U} (You may cast this card from your graveyard for its flashback cost. Then exile it.)
+--------------------------------------------------------------------------------
+[060] SHIVAN REEF
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno, Terreno Utilitário / Rampa
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   {T}: Add {C}.
+   {T}: Add {U} or {R}. This land deals 1 damage to you.
+--------------------------------------------------------------------------------
+[061] SOL RING
+ • Quantidade    : 1
+ • Custo de Mana : {1} (CMC: 1.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Rampa-Mana, Artefato, Drop-T1
+ • Papéis Táticos: Ramp Tradicional
+ • Timing de Jogo: Desenvolvimento Proativo Inicial (Turnos 1 a 2) - Quer ser jogada antes do Comandante para acelerar sua chegada.
+ • Texto Oracle  :
+   {T}: Add {C}{C}.
+--------------------------------------------------------------------------------
+[062] SPELLGORGER WEIRD
+ • Quantidade    : 1
+ • Custo de Mana : {2}{R} (CMC: 3.0)
+ • Linha de Tipo : Creature — Weird
+ • Palavras-Chave: Criatura
+ • Papéis Táticos: 
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Whenever you cast a noncreature spell, put a +1/+1 counter on this creature.
+--------------------------------------------------------------------------------
+[063] STORMSCALE SCION
+ • Quantidade    : 1
+ • Custo de Mana : {4}{R}{R} (CMC: 6.0)
+ • Linha de Tipo : Creature — Dragon
+ • Palavras-Chave: Alpha-Strike, Evasão, Criatura, Bomba-LateGame
+ • Papéis Táticos: 
+ • Timing de Jogo: Fechamento / Linha de Vitória (Turnos 5 a 7+) - Executada quando a mesa estiver estabilizada ou protegida para selar a partida.
+ • Texto Oracle  :
+   Flying
+   Other Dragons you control get +1/+1.
+   Storm (When you cast this spell, copy it for each spell cast before it this turn. Copies become tokens.)
+--------------------------------------------------------------------------------
+[064] STORMSHRIEK FERAL // FLUSH OUT
+ • Quantidade    : 1
+ • Custo de Mana : {4}{R} // {1}{R} (CMC: 5.0)
+ • Linha de Tipo : Creature — Dragon // Sorcery — Omen
+ • Palavras-Chave: Criatura
+ • Papéis Táticos: 
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   
+--------------------------------------------------------------------------------
+[065] SUBLIME EPIPHANY
+ • Quantidade    : 1
+ • Custo de Mana : {4}{U}{U} (CMC: 6.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Anulação, Compra-Cartas, Instantânea, Bomba-LateGame
+ • Papéis Táticos: Proteção / Anulação, Compra de Cartas Tradicional
+ • Timing de Jogo: Interação Reativa Situacional (Turnos 2 a 6+) - NÃO é jogada on-curve no T1/T2 sem alvos críticos; deve guardar mana aberta para responder a ameaças dos oponentes.
+ • Texto Oracle  :
+   Choose one or more —
+   • Counter target spell.
+   • Counter target activated or triggered ability.
+   • Return target nonland permanent to its owner's hand.
+   • Create a token that's a copy of target creature you control.
+   • Target player draws a card.
+--------------------------------------------------------------------------------
+[066] SULFUR FALLS
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno, Terreno Utilitário / Rampa
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   This land enters tapped unless you control an Island or a Mountain.
+   {T}: Add {U} or {R}.
+--------------------------------------------------------------------------------
+[067] TEMPLE OF EPIPHANY
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno, Terreno Utilitário / Rampa
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   This land enters tapped.
+   When this land enters, scry 1. (Look at the top card of your library. You may put that card on the bottom.)
+   {T}: Add {U} or {R}.
+--------------------------------------------------------------------------------
+[068] TERROR OF MOUNT VELUS
+ • Quantidade    : 1
+ • Custo de Mana : {5}{R}{R} (CMC: 7.0)
+ • Linha de Tipo : Creature — Dragon
+ • Palavras-Chave: Evasão, Criatura, Bomba-LateGame
+ • Papéis Táticos: 
+ • Timing de Jogo: Fechamento / Linha de Vitória (Turnos 5 a 7+) - Executada quando a mesa estiver estabilizada ou protegida para selar a partida.
+ • Texto Oracle  :
+   Flying
+   Double strike (This creature deals both first-strike and regular combat damage.)
+   When this creature enters, creatures you control gain double strike until end of turn.
+--------------------------------------------------------------------------------
+[069] THINK TWICE
+ • Quantidade    : 1
+ • Custo de Mana : {1}{U} (CMC: 2.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Recursão, Remoção, Compra-Cartas, Instantânea, Drop-T2
+ • Papéis Táticos: Fodder Recorrente (Cemitério), Compra de Cartas Tradicional
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 2)
+ • Texto Oracle  :
+   Draw a card.
+   Flashback {2}{U} (You may cast this card from your graveyard for its flashback cost. Then exile it.)
+--------------------------------------------------------------------------------
+[070] THIRD PATH ICONOCLAST
+ • Quantidade    : 1
+ • Custo de Mana : {U}{R} (CMC: 2.0)
+ • Linha de Tipo : Creature — Human Monk
+ • Palavras-Chave: Criatura, Drop-T2
+ • Papéis Táticos: 
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 2)
+ • Texto Oracle  :
+   Whenever you cast a noncreature spell, create a 1/1 colorless Soldier artifact creature token.
+--------------------------------------------------------------------------------
+[071] THOUSAND-YEAR STORM
+ • Quantidade    : 1
+ • Custo de Mana : {4}{U}{R} (CMC: 6.0)
+ • Linha de Tipo : Enchantment
+ • Palavras-Chave: Encantamento, Bomba-LateGame
+ • Papéis Táticos: 
+ • Timing de Jogo: Fechamento / Linha de Vitória (Turnos 5 a 7+) - Executada quando a mesa estiver estabilizada ou protegida para selar a partida.
+ • Texto Oracle  :
+   Whenever you cast an instant or sorcery spell, copy it for each other instant and sorcery spell you've cast before it this turn. You may choose new targets for the copies.
+--------------------------------------------------------------------------------
+[072] TRANSFORMING FLOURISH
+ • Quantidade    : 1
+ • Custo de Mana : {2}{R} (CMC: 3.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Remoção, Instantânea
+ • Papéis Táticos: Remoção Pontual
+ • Timing de Jogo: Interação Reativa Situacional (Turnos 2 a 6+) - NÃO é jogada on-curve no T1/T2 sem alvos críticos; deve guardar mana aberta para responder a ameaças dos oponentes.
+ • Texto Oracle  :
+   Demonstrate (When you cast this spell, you may copy it. If you do, choose an opponent to also copy it. Players may choose new targets for their copies.)
+   Destroy target artifact or creature you don't control. If that permanent is destroyed this way, its controller exiles cards from the top of their library until they exile a nonland card, then they may cast that card without paying its mana cost.
+--------------------------------------------------------------------------------
+[073] TREASURE CRUISE
+ • Quantidade    : 1
+ • Custo de Mana : {7}{U} (CMC: 8.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Recursão, Remoção, Compra-Cartas, Feitiço, Bomba-LateGame
+ • Papéis Táticos: Compra de Cartas Tradicional
+ • Timing de Jogo: Fechamento / Linha de Vitória (Turnos 5 a 7+) - Executada quando a mesa estiver estabilizada ou protegida para selar a partida.
+ • Texto Oracle  :
+   Delve (Each card you exile from your graveyard while casting this spell pays for {1}.)
+   Draw three cards.
+--------------------------------------------------------------------------------
+[074] VEYRAN, VOICE OF DUALITY
+ • Quantidade    : 1
+ • Custo de Mana : {1}{U}{R} (CMC: 3.0)
+ • Linha de Tipo : Legendary Creature — Efreet Wizard
+ • Palavras-Chave: Criatura
+ • Papéis Táticos: 
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Magecraft — Whenever you cast or copy an instant or sorcery spell, Veyran gets +1/+1 until end of turn.
+   If you casting or copying an instant or sorcery spell causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.
+--------------------------------------------------------------------------------
+[075] VORACIOUS BIBLIOPHILE
+ • Quantidade    : 1
+ • Custo de Mana : {3}{U} (CMC: 4.0)
+ • Linha de Tipo : Creature — Dragon
+ • Palavras-Chave: Compra-Cartas, Evasão, Criatura
+ • Papéis Táticos: 
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Flying, vigilance
+   Whenever you cast a spell with one or more targets, draw that many cards.
+--------------------------------------------------------------------------------
+[076] WATERBENDING LESSON
+ • Quantidade    : 1
+ • Custo de Mana : {3}{U} (CMC: 4.0)
+ • Linha de Tipo : Sorcery — Lesson
+ • Palavras-Chave: Compra-Cartas, Feitiço
+ • Papéis Táticos: Compra de Cartas Tradicional
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Draw three cards. Then discard a card unless you waterbend {2}. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)
+--------------------------------------------------------------------------------
+[077] WINDFALL
+ • Quantidade    : 1
+ • Custo de Mana : {2}{U} (CMC: 3.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Compra-Cartas, Feitiço
+ • Papéis Táticos: 
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Each player discards their hand, then draws cards equal to the greatest number of cards a player discarded this way.
+--------------------------------------------------------------------------------
+[078] YOUNG PYROMANCER
+ • Quantidade    : 1
+ • Custo de Mana : {1}{R} (CMC: 2.0)
+ • Linha de Tipo : Creature — Human Shaman
+ • Palavras-Chave: Criatura, Drop-T2
+ • Papéis Táticos: 
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 2)
+ • Texto Oracle  :
+   Whenever you cast an instant or sorcery spell, create a 1/1 red Elemental creature token.
+--------------------------------------------------------------------------------
+[079] BARAL AND KARI ZEV
+ • Quantidade    : 1
+ • Custo de Mana : {1}{U}{R} (CMC: 3.0)
+ • Linha de Tipo : Legendary Creature — Human
+ • Palavras-Chave: Criatura
+ • Papéis Táticos: 
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   First strike, menace
+   Whenever you cast your first instant or sorcery spell each turn, you may cast a spell with lesser mana value that shares a card type with it from your hand without paying its mana cost. If you don't, create First Mate Ragavan, a legendary 2/1 red Monkey Pirate creature token. It gains haste until end of turn.
+--------------------------------------------------------------------------------

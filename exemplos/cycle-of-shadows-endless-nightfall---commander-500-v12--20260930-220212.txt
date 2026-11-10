@@ -1,0 +1,87 @@
+1 Accursed Marauder
+1 Ayara, First of Locthwain
+1 Bastion of Remembrance
+1 Beamsaw Prospector
+1 Blood Artist
+1 Blood Pet
+1 Bloodghast
+1 Bolas's Citadel
+1 Bontu's Monument
+1 Butcher of Malakir
+1 Cabal Stronghold
+1 Carrier Thrall
+1 Case of the Stashed Skeleton
+1 Clattering Augur
+1 Cult Conscript
+1 Dark Ritual
+1 Deadly Dispute
+1 Deathgreeter
+1 Demonic Counsel
+1 Dictate of Erebos
+1 Dire Fleet Hoarder
+1 Dockside Chef
+1 Doomed Dissenter
+1 Emergency Weld
+1 Faerie Dreamthief
+1 Fake Your Own Death
+1 Falkenrath Noble
+1 Feed the Swarm
+1 Fountainport Bell
+1 Ghoulish Procession
+1 Gleaming Barrier
+1 Grave Pact
+1 Gravecrawler
+1 Gray Merchant of Asphodel
+1 Greedy Freebooter
+1 Hour of Victory
+1 Ichor Wellspring
+1 Infestation Sage
+1 Kaya's Ghostform
+1 Marionette Apprentice
+1 Mephitic Draught
+1 Midgar, City of Mako
+1 Mishra's Bauble
+1 Momentum Breaker
+1 Mycosynth Wellspring
+1 Nightmare Shepherd
+1 Novice Occultist
+1 Pawn of Ulamog
+1 Priest of Forgotten Gods
+1 Prized Statue
+1 Reassembling Skeleton
+1 Scrounge for Eternity
+1 Shambling Ghast
+1 Sothera, the Supervoid
+1 Stirge
+1 Susurian Voidborn
+28 Swamp
+1 The Creation of Avacyn
+1 Traveler's Amulet
+1 Umbral Collar Zealot
+1 Undercity Dire Rat
+1 Unearth
+1 Valgavoth's Faithful
+1 Vat of Rebirth
+1 Vengeful Bloodwitch
+1 Victimize
+1 Village Rites
+1 Viscera Seer
+1 Warren Soultrader
+1 Withering Torment
+1 World Map
+1 Zulaport Cutthroat
+
+SIDEBOARD:
+1 Boggart Trawler
+1 Bojuka Bog
+1 Dusk Legion Zealot
+1 Embrace Oblivion
+1 Fell the Profane
+1 Malakir Rebirth
+1 Myr Sire
+1 Nadier's Nightblade
+1 Nezumi Linkbreaker
+1 Sol Ring
+1 Yahenni, Undying Partisan
+
+1 Braids, Arisen Nightmare

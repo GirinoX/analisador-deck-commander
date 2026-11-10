@@ -1,0 +1,1059 @@
+================================================================================
+ARQUIVO DETALHADO DE TODAS AS CARTAS DO DECK: counter-intelligence-precon-upgraded-20251208-040241.txt
+================================================================================
+Comandante: Inspirit, Flagship Vessel ({U}{R}{W})
+Tipo      : Legendary Artifact — Spacecraft
+Total     : 100 cartas
+================================================================================
+
+[001] ADAPTIVE TRAINING POST
+ • Quantidade    : 1
+ • Custo de Mana : {2}{U} (CMC: 3.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Charge-Counters, Artefato
+ • Papéis Táticos: Motor de Contadores de Carga (Charge Counters)
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Whenever you cast an instant or sorcery spell, if this artifact has fewer than three charge counters on it, put a charge counter on it.
+   Remove three charge counters from this artifact: When you next cast an instant or sorcery spell this turn, copy it and you may choose new targets for the copy.
+--------------------------------------------------------------------------------
+[002] ADARKAR WASTES
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   {T}: Add {C}.
+   {T}: Add {W} or {U}. This land deals 1 damage to you.
+--------------------------------------------------------------------------------
+[003] AETHERIC AMPLIFIER
+ • Quantidade    : 1
+ • Custo de Mana : {3} (CMC: 3.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Rampa-Mana, Artefato
+ • Papéis Táticos: Ramp Tradicional
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   {T}: Add one mana of any color.
+   {4}, {T}: Choose one. Activate only as a sorcery.
+   • Double the number of each kind of counter on target permanent.
+   • Double the number of each kind of counter you have.
+--------------------------------------------------------------------------------
+[004] ALIBOU, ANCIENT WITNESS
+ • Quantidade    : 1
+ • Custo de Mana : {3}{R}{W} (CMC: 5.0)
+ • Linha de Tipo : Legendary Artifact Creature — Golem
+ • Palavras-Chave: Burn-Direto, Criatura
+ • Papéis Táticos: Wincon: Dano / Burn Direto em Massa
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Other artifact creatures you control have haste.
+   Whenever one or more artifact creatures you control attack, Alibou deals X damage to any target and you scry X, where X is the number of tapped artifacts you control.
+--------------------------------------------------------------------------------
+[005] ANCIENT DEN
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Artifact Land
+ • Palavras-Chave: Rampa-Mana, Artefato
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   {T}: Add {W}.
+--------------------------------------------------------------------------------
+[006] ARCANE SIGNET
+ • Quantidade    : 1
+ • Custo de Mana : {2} (CMC: 2.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Rampa-Mana, Artefato, Drop-T2
+ • Papéis Táticos: Ramp Tradicional
+ • Timing de Jogo: Desenvolvimento Proativo Inicial (Turnos 1 a 2) - Quer ser jogada antes do Comandante para acelerar sua chegada.
+ • Texto Oracle  :
+   {T}: Add one mana of any color in your commander's color identity.
+--------------------------------------------------------------------------------
+[007] ASH BARRENS
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   {T}: Add {C}.
+   Basic landcycling {1} ({1}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)
+--------------------------------------------------------------------------------
+[008] ASTRAL CORNUCOPIA
+ • Quantidade    : 1
+ • Custo de Mana : {X}{X}{X} (CMC: 0.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Charge-Counters, Rampa-Mana, Artefato, Drop-T1
+ • Papéis Táticos: Motor de Contadores de Carga (Charge Counters)
+ • Timing de Jogo: Desenvolvimento Proativo Inicial (Turnos 1 a 2) - Quer ser jogada antes do Comandante para acelerar sua chegada.
+ • Texto Oracle  :
+   This artifact enters with X charge counters on it.
+   {T}: Choose a color. Add one mana of that color for each charge counter on this artifact.
+--------------------------------------------------------------------------------
+[009] BATTLEFIELD FORGE
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   {T}: Add {C}.
+   {T}: Add {R} or {W}. This land deals 1 damage to you.
+--------------------------------------------------------------------------------
+[010] BLASPHEMOUS ACT
+ • Quantidade    : 1
+ • Custo de Mana : {8}{R} (CMC: 9.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Feitiço, Bomba-LateGame
+ • Papéis Táticos: 
+ • Timing de Jogo: Fechamento / Linha de Vitória (Turnos 5 a 7+) - Executada quando a mesa estiver estabilizada ou protegida para selar a partida.
+ • Texto Oracle  :
+   This spell costs {1} less to cast for each creature on the battlefield.
+   Blasphemous Act deals 13 damage to each creature.
+--------------------------------------------------------------------------------
+[011] CASCADE BLUFFS
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   {T}: Add {C}.
+   {U/R}, {T}: Add {U}{U}, {U}{R}, or {R}{R}.
+--------------------------------------------------------------------------------
+[012] CHIMERIC MASS
+ • Quantidade    : 1
+ • Custo de Mana : {X} (CMC: 0.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Charge-Counters, Artefato, Drop-T1
+ • Papéis Táticos: Motor de Contadores de Carga (Charge Counters)
+ • Timing de Jogo: Fundação & Setup Proativo (Turnos 1 a 2) - Deve estar em campo antes do Comandante descer para fornecer combustível imediato.
+ • Texto Oracle  :
+   This artifact enters with X charge counters on it.
+   {1}: Until end of turn, this artifact becomes a Construct artifact creature with "This creature's power and toughness are each equal to the number of charge counters on it."
+--------------------------------------------------------------------------------
+[013] CLIFFTOP RETREAT
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   This land enters tapped unless you control a Mountain or a Plains.
+   {T}: Add {R} or {W}.
+--------------------------------------------------------------------------------
+[014] COMMAND TOWER
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   {T}: Add one mana of any color in your commander's color identity.
+--------------------------------------------------------------------------------
+[015] CONTENTIOUS PLAN
+ • Quantidade    : 1
+ • Custo de Mana : {1}{U} (CMC: 2.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Proliferação, Compra-Cartas, Feitiço, Drop-T2
+ • Papéis Táticos: Motor de Proliferação, Compra de Cartas Tradicional
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 2)
+ • Texto Oracle  :
+   Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)
+   Draw a card.
+--------------------------------------------------------------------------------
+[016] CORETAPPER
+ • Quantidade    : 1
+ • Custo de Mana : {2} (CMC: 2.0)
+ • Linha de Tipo : Artifact Creature — Myr
+ • Palavras-Chave: Charge-Counters, Sacrifício, Criatura, Drop-T2
+ • Papéis Táticos: Motor de Contadores de Carga (Charge Counters)
+ • Timing de Jogo: Fundação & Setup Proativo (Turnos 1 a 2) - Deve estar em campo antes do Comandante descer para fornecer combustível imediato.
+ • Texto Oracle  :
+   {T}: Put a charge counter on target artifact.
+   Sacrifice this creature: Put two charge counters on target artifact.
+--------------------------------------------------------------------------------
+[017] CRYSTALLINE CRAWLER
+ • Quantidade    : 1
+ • Custo de Mana : {4} (CMC: 4.0)
+ • Linha de Tipo : Artifact Creature — Construct
+ • Palavras-Chave: Rampa-Mana, Criatura
+ • Papéis Táticos: Ramp Tradicional
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Converge — This creature enters with a +1/+1 counter on it for each color of mana spent to cast it.
+   Remove a +1/+1 counter from this creature: Add one mana of any color.
+   {T}: Put a +1/+1 counter on this creature.
+--------------------------------------------------------------------------------
+[018] CYBERDRIVE AWAKENER
+ • Quantidade    : 1
+ • Custo de Mana : {5}{U} (CMC: 6.0)
+ • Linha de Tipo : Artifact Creature — Construct
+ • Palavras-Chave: Alpha-Strike, Evasão, Criatura, Bomba-LateGame
+ • Papéis Táticos: Wincon: Alpha Strike / Overrun em Massa
+ • Timing de Jogo: Fechamento / Linha de Vitória (Turnos 5 a 7+) - Executada quando a mesa estiver estabilizada ou protegida para selar a partida.
+ • Texto Oracle  :
+   Flying
+   Other artifact creatures you control have flying.
+   When this creature enters, each noncreature artifact you control becomes a 4/4 artifact creature until end of turn.
+--------------------------------------------------------------------------------
+[019] DARKSTEEL REACTOR
+ • Quantidade    : 1
+ • Custo de Mana : {4} (CMC: 4.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Wincon-Alternativa, Charge-Counters, Remoção, Proteção, Artefato
+ • Papéis Táticos: Wincon: Condição de Vitória Alternativa, Motor de Contadores de Carga (Charge Counters), Proteção / Anulação
+ • Timing de Jogo: Proteção de Janela Crítica (Turnos 3+) - Mantida na mão com mana aberta para blindar o Comandante ou salvar peças de combo.
+ • Texto Oracle  :
+   Indestructible (Effects that say "destroy" don't destroy this artifact.)
+   At the beginning of your upkeep, you may put a charge counter on this artifact.
+   When this artifact has twenty or more charge counters on it, you win the game.
+--------------------------------------------------------------------------------
+[020] DAWN'S TRUCE
+ • Quantidade    : 1
+ • Custo de Mana : {1}{W} (CMC: 2.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Compra-Cartas, Proteção, Instantânea, Drop-T2
+ • Papéis Táticos: Compra de Cartas Tradicional, Proteção / Anulação
+ • Timing de Jogo: Proteção de Janela Crítica (Turnos 3+) - Mantida na mão com mana aberta para blindar o Comandante ou salvar peças de combo.
+ • Texto Oracle  :
+   Gift a card (You may promise an opponent a gift as you cast this spell. If you do, they draw a card before its other effects.)
+   You and permanents you control gain hexproof until end of turn. If the gift was promised, permanents you control also gain indestructible until end of turn.
+--------------------------------------------------------------------------------
+[021] DEAFENING CLARION
+ • Quantidade    : 1
+ • Custo de Mana : {1}{R}{W} (CMC: 3.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Feitiço
+ • Papéis Táticos: 
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Choose one or both —
+   • Deafening Clarion deals 3 damage to each creature.
+   • Creatures you control gain lifelink until end of turn.
+--------------------------------------------------------------------------------
+[022] DEFABRICATE
+ • Quantidade    : 1
+ • Custo de Mana : {1}{U} (CMC: 2.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Remoção, Anulação, Instantânea, Drop-T2
+ • Papéis Táticos: Proteção / Anulação
+ • Timing de Jogo: Interação Reativa Situacional (Turnos 2 a 6+) - NÃO é jogada on-curve no T1/T2 sem alvos críticos; deve guardar mana aberta para responder a ameaças dos oponentes.
+ • Texto Oracle  :
+   Choose one —
+   • Counter target artifact or enchantment spell. If that spell is countered this way, exile it instead of putting it into its owner's graveyard.
+   • Counter target activated or triggered ability.
+--------------------------------------------------------------------------------
+[023] DEPTHSHAKER TITAN
+ • Quantidade    : 1
+ • Custo de Mana : {5}{R}{R} (CMC: 7.0)
+ • Linha de Tipo : Artifact Creature — Robot
+ • Palavras-Chave: Sacrifício, Criatura, Bomba-LateGame
+ • Papéis Táticos: 
+ • Timing de Jogo: Fechamento / Linha de Vitória (Turnos 5 a 7+) - Executada quando a mesa estiver estabilizada ou protegida para selar a partida.
+ • Texto Oracle  :
+   When this creature enters, any number of target noncreature artifacts you control become 3/3 artifact creatures. Sacrifice them at the beginning of the next end step.
+   Each artifact creature you control has melee, trample, and haste. (Whenever a creature with melee attacks, it gets +1/+1 until end of turn for each opponent you attacked this combat.)
+--------------------------------------------------------------------------------
+[024] DISMANTLING WAVE
+ • Quantidade    : 1
+ • Custo de Mana : {2}{W} (CMC: 3.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Remoção, Compra-Cartas, Feitiço
+ • Papéis Táticos: Compra de Cartas Tradicional, Remoção Global (Board Wipe)
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   For each opponent, destroy up to one target artifact or enchantment that player controls.
+   Cycling {6}{W}{W} ({6}{W}{W}, Discard this card: Draw a card.)
+   When you cycle this card, destroy all artifacts and enchantments.
+--------------------------------------------------------------------------------
+[025] DISPATCH
+ • Quantidade    : 1
+ • Custo de Mana : {W} (CMC: 1.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Remoção, Instantânea, Drop-T1
+ • Papéis Táticos: 
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 1)
+ • Texto Oracle  :
+   Tap target creature.
+   Metalcraft — If you control three or more artifacts, exile that creature.
+--------------------------------------------------------------------------------
+[026] ENERGY CHAMBER
+ • Quantidade    : 1
+ • Custo de Mana : {2} (CMC: 2.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Charge-Counters, Artefato, Drop-T2
+ • Papéis Táticos: Motor de Contadores de Carga (Charge Counters)
+ • Timing de Jogo: Fundação & Setup Proativo (Turnos 1 a 2) - Deve estar em campo antes do Comandante descer para fornecer combustível imediato.
+ • Texto Oracle  :
+   At the beginning of your upkeep, choose one —
+   • Put a +1/+1 counter on target artifact creature.
+   • Put a charge counter on target noncreature artifact.
+--------------------------------------------------------------------------------
+[027] ENTHUSIASTIC MECHANAUT
+ • Quantidade    : 1
+ • Custo de Mana : {U}{R} (CMC: 2.0)
+ • Linha de Tipo : Artifact Creature — Goblin Artificer
+ • Palavras-Chave: Evasão, Criatura, Drop-T2
+ • Papéis Táticos: Redução de Custo de Mana
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 2)
+ • Texto Oracle  :
+   Flying
+   Artifact spells you cast cost {1} less to cast.
+--------------------------------------------------------------------------------
+[028] EVERFLOWING CHALICE
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Charge-Counters, Rampa-Mana, Artefato, Drop-T1
+ • Papéis Táticos: Ramp Tradicional, Motor de Contadores de Carga (Charge Counters)
+ • Timing de Jogo: Desenvolvimento Proativo Inicial (Turnos 1 a 2) - Quer ser jogada antes do Comandante para acelerar sua chegada.
+ • Texto Oracle  :
+   Multikicker {2} (You may pay an additional {2} any number of times as you cast this spell.)
+   This artifact enters with a charge counter on it for each time it was kicked.
+   {T}: Add {C} for each charge counter on this artifact.
+--------------------------------------------------------------------------------
+[029] EXOTIC ORCHARD
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   {T}: Add one mana of any color that a land an opponent controls could produce.
+--------------------------------------------------------------------------------
+[030] EXPERIMENTAL AUGURY
+ • Quantidade    : 1
+ • Custo de Mana : {1}{U} (CMC: 2.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Proliferação, Instantânea, Drop-T2
+ • Papéis Táticos: Motor de Proliferação
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 2)
+ • Texto Oracle  :
+   Look at the top three cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order. Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)
+--------------------------------------------------------------------------------
+[031] IRON SPIDER, STARK UPGRADE
+ • Quantidade    : 1
+ • Custo de Mana : {3} (CMC: 3.0)
+ • Linha de Tipo : Legendary Artifact Creature — Spider Hero
+ • Palavras-Chave: Compra-Cartas, Criatura
+ • Papéis Táticos: Compra de Cartas Tradicional
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Vigilance
+   {T}: Put a +1/+1 counter on each artifact creature and/or Vehicle you control.
+   {2}, Remove two +1/+1 counters from among artifacts you control: Draw a card.
+--------------------------------------------------------------------------------
+[032] FUMIGATE
+ • Quantidade    : 1
+ • Custo de Mana : {3}{W}{W} (CMC: 5.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Remoção, Feitiço
+ • Papéis Táticos: Remoção Global (Board Wipe)
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Destroy all creatures. You gain 1 life for each creature destroyed this way.
+--------------------------------------------------------------------------------
+[033] GAVEL OF THE RIGHTEOUS
+ • Quantidade    : 1
+ • Custo de Mana : {2} (CMC: 2.0)
+ • Linha de Tipo : Artifact — Equipment
+ • Palavras-Chave: Charge-Counters, Artefato, Drop-T2
+ • Papéis Táticos: Motor de Contadores de Carga (Charge Counters)
+ • Timing de Jogo: Fundação & Setup Proativo (Turnos 1 a 2) - Deve estar em campo antes do Comandante descer para fornecer combustível imediato.
+ • Texto Oracle  :
+   At the beginning of combat on your turn, put a charge counter on this Equipment.
+   Equipped creature gets +1/+1 for each counter on this Equipment.
+   As long as this Equipment has four or more counters on it, equipped creature has double strike.
+   Equip—Pay {3} or remove a counter from this Equipment.
+--------------------------------------------------------------------------------
+[034] GEISTFLAME RESERVOIR
+ • Quantidade    : 1
+ • Custo de Mana : {2}{R} (CMC: 3.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Charge-Counters, Remoção, Artefato
+ • Papéis Táticos: Motor de Contadores de Carga (Charge Counters)
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Whenever you cast an instant or sorcery spell, put a charge counter on this artifact.
+   {1}{R}, {T}, Remove any number of charge counters from this artifact: It deals that much damage to any target.
+   {1}{R}, {T}: Exile the top card of your library. You may play that card this turn.
+--------------------------------------------------------------------------------
+[035] GLACIAL FORTRESS
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   This land enters tapped unless you control a Plains or an Island.
+   {T}: Add {W} or {U}.
+--------------------------------------------------------------------------------
+[036] GLIMMERVOID
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Sacrifício, Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   At the beginning of the end step, if you control no artifacts, sacrifice this land.
+   {T}: Add one mana of any color.
+--------------------------------------------------------------------------------
+[037] GLITTERING MASSIF
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land — Mountain Plains
+ • Palavras-Chave: Rampa-Mana, Compra-Cartas, Terreno
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   ({T}: Add {R} or {W}.)
+   This land enters tapped.
+   Cycling {2} ({2}, Discard this card: Draw a card.)
+--------------------------------------------------------------------------------
+[038] GOLEM FOUNDRY
+ • Quantidade    : 1
+ • Custo de Mana : {3} (CMC: 3.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Charge-Counters, Artefato
+ • Papéis Táticos: Motor de Contadores de Carga (Charge Counters)
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Whenever you cast an artifact spell, you may put a charge counter on this artifact.
+   Remove three charge counters from this artifact: Create a 3/3 colorless Golem artifact creature token.
+--------------------------------------------------------------------------------
+[039] GREAT FURNACE
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Artifact Land
+ • Palavras-Chave: Rampa-Mana, Artefato
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   {T}: Add {R}.
+--------------------------------------------------------------------------------
+[040] INSIGHT ENGINE
+ • Quantidade    : 1
+ • Custo de Mana : {2}{U} (CMC: 3.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Charge-Counters, Compra-Cartas, Artefato
+ • Papéis Táticos: Compra de Cartas Tradicional, Motor de Contadores de Carga (Charge Counters)
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   {2}, {T}: Put a charge counter on this artifact, then draw a card for each charge counter on it.
+--------------------------------------------------------------------------------
+[041] IRRIGATED FARMLAND
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land — Plains Island
+ • Palavras-Chave: Rampa-Mana, Compra-Cartas, Terreno
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   ({T}: Add {W} or {U}.)
+   This land enters tapped.
+   Cycling {2} ({2}, Discard this card: Draw a card.)
+--------------------------------------------------------------------------------
+[042] ISLAND
+ • Quantidade    : 4
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Basic Land — Island
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   ({T}: Add {U}.)
+--------------------------------------------------------------------------------
+[043] JHOIRA, WEATHERLIGHT CAPTAIN
+ • Quantidade    : 1
+ • Custo de Mana : {2}{U}{R} (CMC: 4.0)
+ • Linha de Tipo : Legendary Creature — Human Artificer
+ • Palavras-Chave: Compra-Cartas, Criatura
+ • Papéis Táticos: Compra de Cartas Tradicional
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Whenever you cast a historic spell, draw a card. (Artifacts, legendaries, and Sagas are historic.)
+--------------------------------------------------------------------------------
+[044] JWARI DISRUPTION // JWARI RUINS
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 2.0)
+ • Linha de Tipo : Instant // Land
+ • Palavras-Chave: Instantânea
+ • Papéis Táticos: Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   
+--------------------------------------------------------------------------------
+[045] KAPPA CANNONEER
+ • Quantidade    : 1
+ • Custo de Mana : {5}{U} (CMC: 6.0)
+ • Linha de Tipo : Artifact Creature — Turtle Warrior
+ • Palavras-Chave: Proteção, Evasão, Criatura, Bomba-LateGame
+ • Papéis Táticos: Wincon: Finalizador Voltron / Beater Inbloqueável, Proteção / Anulação
+ • Timing de Jogo: Proteção de Janela Crítica (Turnos 3+) - Mantida na mão com mana aberta para blindar o Comandante ou salvar peças de combo.
+ • Texto Oracle  :
+   Improvise (Your artifacts can help cast this spell. Each artifact you tap after you're done activating mana abilities pays for {1}.)
+   Ward {4}
+   Whenever this creature or another artifact you control enters, put a +1/+1 counter on this creature. It can't be blocked this turn.
+--------------------------------------------------------------------------------
+[046] KARN'S BASTION
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Proliferação, Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   {T}: Add {C}.
+   {4}, {T}: Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)
+--------------------------------------------------------------------------------
+[047] KATARA, BENDING PRODIGY
+ • Quantidade    : 1
+ • Custo de Mana : {2}{U} (CMC: 3.0)
+ • Linha de Tipo : Legendary Creature — Human Warrior Ally
+ • Palavras-Chave: Compra-Cartas, Criatura
+ • Papéis Táticos: Compra de Cartas Tradicional
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   At the beginning of your end step, if Katara is tapped, put a +1/+1 counter on her.
+   Waterbend {6}: Draw a card. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)
+--------------------------------------------------------------------------------
+[048] KILO, APOGEE MIND
+ • Quantidade    : 1
+ • Custo de Mana : {U}{R}{W} (CMC: 3.0)
+ • Linha de Tipo : Legendary Artifact Creature — Robot Artificer
+ • Palavras-Chave: Proliferação, Criatura
+ • Papéis Táticos: Motor de Proliferação
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Haste
+   Whenever Kilo becomes tapped, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)
+--------------------------------------------------------------------------------
+[049] LUX CANNON
+ • Quantidade    : 1
+ • Custo de Mana : {4} (CMC: 4.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Charge-Counters, Remoção, Artefato
+ • Papéis Táticos: Remoção Pontual, Motor de Contadores de Carga (Charge Counters), Wincon: Lock de Destruição Permanente
+ • Timing de Jogo: Interação Reativa Situacional (Turnos 2 a 6+) - NÃO é jogada on-curve no T1/T2 sem alvos críticos; deve guardar mana aberta para responder a ameaças dos oponentes.
+ • Texto Oracle  :
+   {T}: Put a charge counter on this artifact.
+   {T}, Remove three charge counters from this artifact: Destroy target permanent.
+--------------------------------------------------------------------------------
+[050] MAGISTRATE'S SCEPTER
+ • Quantidade    : 1
+ • Custo de Mana : {3} (CMC: 3.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Turnos-Extras, Charge-Counters, Artefato
+ • Papéis Táticos: Motor de Contadores de Carga (Charge Counters), Wincon: Loop de Turnos Extras
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   {4}, {T}: Put a charge counter on this artifact.
+   {T}, Remove three charge counters from this artifact: Take an extra turn after this one.
+--------------------------------------------------------------------------------
+[051] MENDICANT CORE, GUIDELIGHT
+ • Quantidade    : 1
+ • Custo de Mana : {W}{U} (CMC: 2.0)
+ • Linha de Tipo : Legendary Artifact Creature — Robot
+ • Palavras-Chave: Criatura, Drop-T2
+ • Papéis Táticos: 
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 2)
+ • Texto Oracle  :
+   Mendicant Core's power is equal to the number of artifacts you control.
+   Start your engines! (If you have no speed, it starts at 1. It increases once on each of your turns when an opponent loses life. Max speed is 4.)
+   Max speed — Whenever you cast an artifact spell, you may pay {1}. If you do, copy it. (The copy becomes a token.)
+--------------------------------------------------------------------------------
+[052] MIND STONE
+ • Quantidade    : 1
+ • Custo de Mana : {2} (CMC: 2.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Sacrifício, Rampa-Mana, Compra-Cartas, Artefato, Drop-T2
+ • Papéis Táticos: Ramp Tradicional, Compra por Sacrifício / Gatilho
+ • Timing de Jogo: Desenvolvimento Proativo Inicial (Turnos 1 a 2) - Quer ser jogada antes do Comandante para acelerar sua chegada.
+ • Texto Oracle  :
+   {T}: Add {C}.
+   {1}, {T}, Sacrifice this artifact: Draw a card.
+--------------------------------------------------------------------------------
+[053] MOUNTAIN
+ • Quantidade    : 2
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Basic Land — Mountain
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   ({T}: Add {R}.)
+--------------------------------------------------------------------------------
+[054] MOXITE REFINERY
+ • Quantidade    : 1
+ • Custo de Mana : {2} (CMC: 2.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Charge-Counters, Artefato, Drop-T2
+ • Papéis Táticos: Motor de Contadores de Carga (Charge Counters)
+ • Timing de Jogo: Fundação & Setup Proativo (Turnos 1 a 2) - Deve estar em campo antes do Comandante descer para fornecer combustível imediato.
+ • Texto Oracle  :
+   {2}, {T}, Remove X counters from an artifact or creature you control: Choose one. Activate only as a sorcery.
+   • Put X charge counters on target artifact.
+   • Put X +1/+1 counters on target creature.
+--------------------------------------------------------------------------------
+[055] MYSTIC MONASTERY
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   This land enters tapped.
+   {T}: Add {U}, {R}, or {W}.
+--------------------------------------------------------------------------------
+[056] ORGANIC EXTINCTION
+ • Quantidade    : 1
+ • Custo de Mana : {8}{W}{W} (CMC: 10.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Remoção, Feitiço, Bomba-LateGame
+ • Papéis Táticos: Remoção Global (Board Wipe)
+ • Timing de Jogo: Fechamento / Linha de Vitória (Turnos 5 a 7+) - Executada quando a mesa estiver estabilizada ou protegida para selar a partida.
+ • Texto Oracle  :
+   Improvise (Your artifacts can help cast this spell. Each artifact you tap after you're done activating mana abilities pays for {1}.)
+   Destroy all nonartifact creatures.
+--------------------------------------------------------------------------------
+[057] PENTAD PRISM
+ • Quantidade    : 1
+ • Custo de Mana : {2} (CMC: 2.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Charge-Counters, Rampa-Mana, Artefato, Drop-T2
+ • Papéis Táticos: Ramp Tradicional, Motor de Contadores de Carga (Charge Counters)
+ • Timing de Jogo: Desenvolvimento Proativo Inicial (Turnos 1 a 2) - Quer ser jogada antes do Comandante para acelerar sua chegada.
+ • Texto Oracle  :
+   Sunburst (This artifact enters with a charge counter on it for each color of mana spent to cast it.)
+   Remove a charge counter from this artifact: Add one mana of any color.
+--------------------------------------------------------------------------------
+[058] PERILOUS LANDSCAPE
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Sacrifício, Rampa-Mana, Compra-Cartas, Terreno
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   {T}: Add {C}.
+   {T}, Sacrifice this land: Search your library for a basic Island, Mountain, or Plains card, put it onto the battlefield tapped, then shuffle.
+   Cycling {U}{R}{W} ({U}{R}{W}, Discard this card: Draw a card.)
+--------------------------------------------------------------------------------
+[059] PLAINS
+ • Quantidade    : 2
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Basic Land — Plains
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   ({T}: Add {W}.)
+--------------------------------------------------------------------------------
+[060] POWER DEPOT
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Artifact Land
+ • Palavras-Chave: Rampa-Mana, Artefato
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   This land enters tapped.
+   {T}: Add {C}.
+   {T}: Add one mana of any color. Spend this mana only to cast artifact spells or activate abilities of artifacts.
+   Modular 1
+--------------------------------------------------------------------------------
+[061] PULL FROM TOMORROW
+ • Quantidade    : 1
+ • Custo de Mana : {X}{U}{U} (CMC: 2.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Compra-Cartas, Instantânea, Drop-T2
+ • Papéis Táticos: Compra de Cartas Tradicional
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 2)
+ • Texto Oracle  :
+   Draw X cards, then discard a card.
+--------------------------------------------------------------------------------
+[062] RADIANT SUMMIT
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land — Mountain Plains
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   ({T}: Add {R} or {W}.)
+   This land enters tapped unless you control two or more basic lands.
+--------------------------------------------------------------------------------
+[063] RAZORTIDE BRIDGE
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Artifact Land
+ • Palavras-Chave: Rampa-Mana, Proteção, Artefato
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   This land enters tapped.
+   Indestructible
+   {T}: Add {W} or {U}.
+--------------------------------------------------------------------------------
+[064] RIPPLES OF POTENTIAL
+ • Quantidade    : 1
+ • Custo de Mana : {1}{U} (CMC: 2.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Proliferação, Instantânea, Drop-T2
+ • Papéis Táticos: Motor de Proliferação
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 2)
+ • Texto Oracle  :
+   Proliferate, then choose any number of permanents you control that had a counter put on them this way. Those permanents phase out. (To proliferate, choose any number of permanents and/or players, then give each another counter of each kind already there. Treat phased-out permanents and anything attached to them as though they don't exist until their controller's next turn.)
+--------------------------------------------------------------------------------
+[065] RUGGED PRAIRIE
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   {T}: Add {C}.
+   {R/W}, {T}: Add {R}{R}, {R}{W}, or {W}{W}.
+--------------------------------------------------------------------------------
+[066] RUSTVALE BRIDGE
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Artifact Land
+ • Palavras-Chave: Rampa-Mana, Proteção, Artefato
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   This land enters tapped.
+   Indestructible
+   {T}: Add {R} or {W}.
+--------------------------------------------------------------------------------
+[067] SCOUR FOR SCRAP
+ • Quantidade    : 1
+ • Custo de Mana : {3}{U} (CMC: 4.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Recursão, Instantânea
+ • Papéis Táticos: Recursão de Cemitério
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Choose one or both —
+   • Search your library for an artifact card, reveal it, put it into your hand, then shuffle.
+   • Return target artifact card from your graveyard to your hand.
+--------------------------------------------------------------------------------
+[068] SEAT OF THE SYNOD
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Artifact Land
+ • Palavras-Chave: Rampa-Mana, Artefato
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   {T}: Add {U}.
+--------------------------------------------------------------------------------
+[069] SEJIRI SHELTER // SEJIRI GLACIER
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 2.0)
+ • Linha de Tipo : Instant // Land
+ • Palavras-Chave: Instantânea
+ • Papéis Táticos: Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   
+--------------------------------------------------------------------------------
+[070] SHIMMER MYR
+ • Quantidade    : 1
+ • Custo de Mana : {3} (CMC: 3.0)
+ • Linha de Tipo : Artifact Creature — Myr
+ • Palavras-Chave: Criatura
+ • Papéis Táticos: 
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Flash
+   You may cast artifact spells as though they had flash.
+--------------------------------------------------------------------------------
+[071] SHIVAN REEF
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   {T}: Add {C}.
+   {T}: Add {U} or {R}. This land deals 1 damage to you.
+--------------------------------------------------------------------------------
+[072] SILVERBLUFF BRIDGE
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Artifact Land
+ • Palavras-Chave: Rampa-Mana, Proteção, Artefato
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   This land enters tapped.
+   Indestructible
+   {T}: Add {U} or {R}.
+--------------------------------------------------------------------------------
+[073] SOL RING
+ • Quantidade    : 1
+ • Custo de Mana : {1} (CMC: 1.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Rampa-Mana, Artefato, Drop-T1
+ • Papéis Táticos: Ramp Tradicional
+ • Timing de Jogo: Desenvolvimento Proativo Inicial (Turnos 1 a 2) - Quer ser jogada antes do Comandante para acelerar sua chegada.
+ • Texto Oracle  :
+   {T}: Add {C}{C}.
+--------------------------------------------------------------------------------
+[074] SOLAR ARRAY
+ • Quantidade    : 1
+ • Custo de Mana : {3} (CMC: 3.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Charge-Counters, Rampa-Mana, Artefato
+ • Papéis Táticos: Ramp Tradicional, Motor de Contadores de Carga (Charge Counters)
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   {T}: Add one mana of any color. When you next cast an artifact spell this turn, that spell gains sunburst. (If it's a creature, it enters with a +1/+1 counter on it for each color of mana spent to cast it. Otherwise, it enters with that many charge counters on it.)
+--------------------------------------------------------------------------------
+[075] SOUL-GUIDE LANTERN
+ • Quantidade    : 1
+ • Custo de Mana : {1} (CMC: 1.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Sacrifício, Remoção, Compra-Cartas, Artefato, Drop-T1
+ • Papéis Táticos: Remoção Pontual, Compra por Sacrifício / Gatilho
+ • Timing de Jogo: Fundação & Setup Proativo (Turnos 1 a 2) - Deve estar em campo antes do Comandante descer para fornecer combustível imediato.
+ • Texto Oracle  :
+   When this artifact enters, exile target card from a graveyard.
+   {T}, Sacrifice this artifact: Exile each opponent's graveyard.
+   {1}, {T}, Sacrifice this artifact: Draw a card.
+--------------------------------------------------------------------------------
+[076] SPIRE OF INDUSTRY
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   {T}: Add {C}.
+   {T}, Pay 1 life: Add one mana of any color. Activate only if you control an artifact.
+--------------------------------------------------------------------------------
+[077] STEEL OVERSEER
+ • Quantidade    : 1
+ • Custo de Mana : {2} (CMC: 2.0)
+ • Linha de Tipo : Artifact Creature — Construct
+ • Palavras-Chave: Criatura, Drop-T2
+ • Papéis Táticos: 
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 2)
+ • Texto Oracle  :
+   {T}: Put a +1/+1 counter on each artifact creature you control.
+--------------------------------------------------------------------------------
+[078] SULFUR FALLS
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   This land enters tapped unless you control an Island or a Mountain.
+   {T}: Add {U} or {R}.
+--------------------------------------------------------------------------------
+[079] SUPREME VERDICT
+ • Quantidade    : 1
+ • Custo de Mana : {1}{W}{W}{U} (CMC: 4.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Remoção, Feitiço
+ • Papéis Táticos: Remoção Global (Board Wipe)
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   This spell can't be countered.
+   Destroy all creatures.
+--------------------------------------------------------------------------------
+[080] SURGE CONDUCTOR
+ • Quantidade    : 1
+ • Custo de Mana : {3} (CMC: 3.0)
+ • Linha de Tipo : Artifact Creature — Robot
+ • Palavras-Chave: Proliferação, Criatura
+ • Papéis Táticos: Motor de Proliferação
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Whenever another nontoken artifact you control enters, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)
+--------------------------------------------------------------------------------
+[081] SURGE NODE
+ • Quantidade    : 1
+ • Custo de Mana : {1} (CMC: 1.0)
+ • Linha de Tipo : Artifact
+ • Palavras-Chave: Charge-Counters, Artefato, Drop-T1
+ • Papéis Táticos: Motor de Contadores de Carga (Charge Counters)
+ • Timing de Jogo: Fundação & Setup Proativo (Turnos 1 a 2) - Deve estar em campo antes do Comandante descer para fornecer combustível imediato.
+ • Texto Oracle  :
+   This artifact enters with six charge counters on it.
+   {1}, {T}, Remove a charge counter from this artifact: Put a charge counter on target artifact.
+--------------------------------------------------------------------------------
+[082] SWAN SONG
+ • Quantidade    : 1
+ • Custo de Mana : {U} (CMC: 1.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Anulação, Evasão, Instantânea, Drop-T1
+ • Papéis Táticos: Proteção / Anulação
+ • Timing de Jogo: Interação Reativa Situacional (Turnos 2 a 6+) - NÃO é jogada on-curve no T1/T2 sem alvos críticos; deve guardar mana aberta para responder a ameaças dos oponentes.
+ • Texto Oracle  :
+   Counter target enchantment, instant, or sorcery spell. Its controller creates a 2/2 blue Bird creature token with flying.
+--------------------------------------------------------------------------------
+[083] SWORDS TO PLOWSHARES
+ • Quantidade    : 1
+ • Custo de Mana : {W} (CMC: 1.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Remoção, Instantânea, Drop-T1
+ • Papéis Táticos: Remoção Pontual
+ • Timing de Jogo: Interação Reativa Situacional (Turnos 2 a 6+) - NÃO é jogada on-curve no T1/T2 sem alvos críticos; deve guardar mana aberta para responder a ameaças dos oponentes.
+ • Texto Oracle  :
+   Exile target creature. Its controller gains life equal to its power.
+--------------------------------------------------------------------------------
+[084] TEZZERET'S GAMBIT
+ • Quantidade    : 1
+ • Custo de Mana : {3}{U/P} (CMC: 4.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Proliferação, Compra-Cartas, Feitiço
+ • Papéis Táticos: Motor de Proliferação, Compra de Cartas Tradicional
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   ({U/P} can be paid with either {U} or 2 life.)
+   Draw two cards, then proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)
+--------------------------------------------------------------------------------
+[085] THE MYCOSYNTH GARDENS
+ • Quantidade    : 1
+ • Custo de Mana : {0} (CMC: 0.0)
+ • Linha de Tipo : Land — Sphere
+ • Palavras-Chave: Rampa-Mana, Terreno
+ • Papéis Táticos: Terreno Utilitário / Rampa, Terreno
+ • Timing de Jogo: Terreno - Jogado no início de cada turno para progressão de mana.
+ • Texto Oracle  :
+   {T}: Add {C}.
+   {1}, {T}: Add one mana of any color.
+   {X}, {T}: This land becomes a copy of target nontoken artifact you control with mana value X.
+--------------------------------------------------------------------------------
+[086] THIRST FOR KNOWLEDGE
+ • Quantidade    : 1
+ • Custo de Mana : {2}{U} (CMC: 3.0)
+ • Linha de Tipo : Instant
+ • Palavras-Chave: Compra-Cartas, Instantânea
+ • Papéis Táticos: Compra de Cartas Tradicional
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Draw three cards. Then discard two cards unless you discard an artifact card.
+--------------------------------------------------------------------------------
+[087] THOUGHT MONITOR
+ • Quantidade    : 1
+ • Custo de Mana : {6}{U} (CMC: 7.0)
+ • Linha de Tipo : Artifact Creature — Construct
+ • Palavras-Chave: Compra-Cartas, Evasão, Criatura, Bomba-LateGame
+ • Papéis Táticos: Compra de Cartas Tradicional
+ • Timing de Jogo: Fechamento / Linha de Vitória (Turnos 5 a 7+) - Executada quando a mesa estiver estabilizada ou protegida para selar a partida.
+ • Texto Oracle  :
+   Affinity for artifacts (This spell costs {1} less to cast for each artifact you control.)
+   Flying
+   When this creature enters, draw two cards.
+--------------------------------------------------------------------------------
+[088] TIME WIPE
+ • Quantidade    : 1
+ • Custo de Mana : {2}{W}{W}{U} (CMC: 5.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Remoção, Feitiço
+ • Papéis Táticos: Remoção Global (Board Wipe)
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Return a creature you control to its owner's hand, then destroy all creatures.
+--------------------------------------------------------------------------------
+[089] UNIVERSAL SURVEILLANCE
+ • Quantidade    : 1
+ • Custo de Mana : {X}{U}{U}{U} (CMC: 3.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Compra-Cartas, Feitiço
+ • Papéis Táticos: Compra de Cartas Tradicional
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Improvise (Your artifacts can help cast this spell. Each artifact you tap after you're done activating mana abilities pays for {1}.)
+   Draw X cards.
+--------------------------------------------------------------------------------
+[090] UTHROS RESEARCH CRAFT
+ • Quantidade    : 1
+ • Custo de Mana : {2}{U} (CMC: 3.0)
+ • Linha de Tipo : Artifact — Spacecraft
+ • Palavras-Chave: Charge-Counters, Station-Tripulação, Compra-Cartas, Evasão, Artefato
+ • Papéis Táticos: Compra de Cartas Tradicional, Motor de Contadores de Carga (Charge Counters), Mecânica de Station / Tripulação
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 12+.)
+   3+ | Whenever you cast an artifact spell, draw a card. Put a charge counter on this Spacecraft.
+   12+ | Flying
+   This Spacecraft gets +1/+0 for each artifact you control.
+--------------------------------------------------------------------------------
+[091] VIRULENT SILENCER
+ • Quantidade    : 1
+ • Custo de Mana : {3} (CMC: 3.0)
+ • Linha de Tipo : Artifact Creature — Robot Assassin
+ • Palavras-Chave: Criatura
+ • Papéis Táticos: 
+ • Timing de Jogo: Desenvolvimento de Motor e Atrito (Turnos 3 a 5) - Consolidação de presença após a descida do Comandante.
+ • Texto Oracle  :
+   Whenever a nontoken artifact creature you control deals combat damage to a player, that player gets two poison counters. (A player with ten or more poison counters loses the game.)
+--------------------------------------------------------------------------------
+[092] VOYAGE HOME
+ • Quantidade    : 1
+ • Custo de Mana : {5}{W}{U} (CMC: 7.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Compra-Cartas, Feitiço, Bomba-LateGame
+ • Papéis Táticos: Compra de Cartas Tradicional
+ • Timing de Jogo: Fechamento / Linha de Vitória (Turnos 5 a 7+) - Executada quando a mesa estiver estabilizada ou protegida para selar a partida.
+ • Texto Oracle  :
+   Affinity for artifacts (This spell costs {1} less to cast for each artifact you control.)
+   You draw three cards and gain 3 life.
+--------------------------------------------------------------------------------
+[093] WAKE THE PAST
+ • Quantidade    : 1
+ • Custo de Mana : {5}{R}{W} (CMC: 7.0)
+ • Linha de Tipo : Sorcery
+ • Palavras-Chave: Recursão, Feitiço, Bomba-LateGame
+ • Papéis Táticos: Wincon: Reanimação em Massa com Haste, Recursão de Cemitério
+ • Timing de Jogo: Fechamento / Linha de Vitória (Turnos 5 a 7+) - Executada quando a mesa estiver estabilizada ou protegida para selar a partida.
+ • Texto Oracle  :
+   Return all artifact cards from your graveyard to the battlefield. They gain haste until end of turn.
+--------------------------------------------------------------------------------
+[094] WATER WHIP
+ • Quantidade    : 1
+ • Custo de Mana : {U}{U} (CMC: 2.0)
+ • Linha de Tipo : Sorcery — Lesson
+ • Palavras-Chave: Compra-Cartas, Feitiço, Drop-T2
+ • Papéis Táticos: Compra de Cartas Tradicional
+ • Timing de Jogo: Jogada de Curva Flexível (CMC 2)
+ • Texto Oracle  :
+   As an additional cost to cast this spell, waterbend {5}. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)
+   Return up to two target creatures to their owners' hands. Draw two cards.
+--------------------------------------------------------------------------------
+[095] INSPIRIT, FLAGSHIP VESSEL
+ • Quantidade    : 1
+ • Custo de Mana : {U}{R}{W} (CMC: 3.0)
+ • Linha de Tipo : Legendary Artifact — Spacecraft
+ • Palavras-Chave: Charge-Counters, Station-Tripulação, Proteção, Evasão, Artefato
+ • Papéis Táticos: Motor de Contadores de Carga (Charge Counters), Mecânica de Station / Tripulação, Proteção / Anulação
+ • Timing de Jogo: Proteção de Janela Crítica (Turnos 3+) - Mantida na mão com mana aberta para blindar o Comandante ou salvar peças de combo.
+ • Texto Oracle  :
+   Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 8+.)
+   1+ | At the beginning of combat on your turn, put your choice of a +1/+1 counter or two charge counters on up to one other target artifact.
+   8+ | Flying
+   Other artifacts you control have hexproof and indestructible.
+--------------------------------------------------------------------------------

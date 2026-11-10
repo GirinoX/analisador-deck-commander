@@ -1,0 +1,37 @@
+{
+  "gemini_api_keys": [
+    "SUA_CHAVE_GEMINI_AQUI"
+  ],
+  "gemini_modelos_prioridade": [
+    "gemini-3.8-flash",
+    "gemini-3.7-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash"
+  ],
+  "provedores_secundarios": {
+    "groq": {
+      "ativo": true,
+      "api_key": "SUA_CHAVE_GROQ_AQUI",
+      "modelo": "llama-3.3-70b-versatile",
+      "base_url": "https://api.groq.com/openai/v1"
+    },
+    "openrouter": {
+      "ativo": false,
+      "api_key": "",
+      "modelo": "meta-llama/llama-3.3-70b-instruct:free",
+      "base_url": "https://openrouter.ai/api/v1"
+    },
+    "deepseek": {
+      "ativo": false,
+      "api_key": "",
+      "modelo": "deepseek-chat",
+      "base_url": "https://api.deepseek.com"
+    },
+    "openai": {
+      "ativo": false,
+      "api_key": "",
+      "modelo": "gpt-4o-mini",
+      "base_url": "https://api.openai.com/v1"
+    }
+  }
+}

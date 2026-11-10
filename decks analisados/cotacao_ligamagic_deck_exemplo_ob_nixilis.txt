@@ -1,0 +1,121 @@
+================================================================================
+RELATÓRIO FINANCEIRO LIGAMAGIC: deck_exemplo_ob_nixilis.txt
+Data da Cotação: 30/09/2026 22:18:08
+================================================================================
+TOTAL MÍNIMO ESTIMADO (Menores preços de mercado): R$    1207.92
+TOTAL MÉDIO DE MERCADO                           : R$    1464.46
+Total de cartas cotadas                          : 27
+Cartas sem estoque ou não localizadas            : 54
+--------------------------------------------------------------------------------
+
+TOP 15 CARTAS MAIS CARAS DO DECK (PREÇO MÉDIO):
+--------------------------------------------------------------------------------
+Qtd  Carta                                        Menor (R$)   Médio (R$)  Subtotal (R$)
+--------------------------------------------------------------------------------
+1    Deflecting Swat                            R$    399.90 R$    399.90 R$      399.90
+1    Orcish Bowmasters                          R$    327.90 R$    362.43 R$      362.43
+1    Dockside Extortionist                      R$     64.99 R$     86.54 R$       86.54
+1    Ob Nixilis, Captive Kingpin                R$     51.69 R$     84.55 R$       84.55
+1    Imperial Recruiter                         R$     62.99 R$     81.92 R$       81.92
+1    Cabal Ritual                               R$     58.56 R$     78.58 R$       78.58
+1    Screaming Nemesis                          R$     59.10 R$     78.50 R$       78.50
+1    Underworld Breach                          R$     39.90 R$     55.93 R$       55.93
+1    Professional Face-Breaker                  R$     44.90 R$     45.32 R$       45.32
+1    Untimely Malfunction                       R$     31.00 R$     43.22 R$       43.22
+1    Dark Ritual                                R$      0.94 R$     27.13 R$       27.13
+1    Simian Spirit Guide                        R$     10.00 R$     19.08 R$       19.08
+1    Withering Torment                          R$      9.95 R$     15.91 R$       15.91
+1    Blood Artist                               R$     11.43 R$     14.78 R$       14.78
+1    Sol Ring                                   R$      7.10 R$     10.90 R$       10.90
+
+--------------------------------------------------------------------------------
+TODAS AS CARTAS COTADAS (ORDENADAS POR VALOR MÉDIO):
+--------------------------------------------------------------------------------
+1    Deflecting Swat                            R$    399.90 R$    399.90 R$      399.90
+1    Orcish Bowmasters                          R$    327.90 R$    362.43 R$      362.43
+1    Dockside Extortionist                      R$     64.99 R$     86.54 R$       86.54
+1    Ob Nixilis, Captive Kingpin                R$     51.69 R$     84.55 R$       84.55
+1    Imperial Recruiter                         R$     62.99 R$     81.92 R$       81.92
+1    Cabal Ritual                               R$     58.56 R$     78.58 R$       78.58
+1    Screaming Nemesis                          R$     59.10 R$     78.50 R$       78.50
+1    Underworld Breach                          R$     39.90 R$     55.93 R$       55.93
+1    Professional Face-Breaker                  R$     44.90 R$     45.32 R$       45.32
+1    Untimely Malfunction                       R$     31.00 R$     43.22 R$       43.22
+1    Dark Ritual                                R$      0.94 R$     27.13 R$       27.13
+1    Simian Spirit Guide                        R$     10.00 R$     19.08 R$       19.08
+1    Withering Torment                          R$      9.95 R$     15.91 R$       15.91
+1    Blood Artist                               R$     11.43 R$     14.78 R$       14.78
+1    Sol Ring                                   R$      7.10 R$     10.90 R$       10.90
+1    Zulaport Cutthroat                         R$      4.98 R$     10.47 R$       10.47
+1    Magebane Lizard                            R$      3.60 R$      9.29 R$        9.29
+1    Gray Merchant of Asphodel                  R$      3.80 R$      8.23 R$        8.23
+1    Marionette Apprentice                      R$      4.49 R$      6.93 R$        6.93
+1    Syr Konrad, the Grim                       R$      3.33 R$      6.55 R$        6.55
+1    Rug of Smothering                          R$      1.85 R$      3.81 R$        3.81
+1    Morbid Opportunist                         R$      1.99 R$      3.35 R$        3.35
+1    Mayhem Devil                               R$      0.50 R$      3.12 R$        3.12
+1    Terminate                                  R$      1.80 R$      3.08 R$        3.08
+1    Stormfist Crusader                         R$      0.50 R$      1.80 R$        1.80
+1    Judith, the Scourge Diva                   R$      0.40 R$      1.60 R$        1.60
+11   Swamp                                      R$      0.03 R$      0.14 R$        1.54
+
+--------------------------------------------------------------------------------
+CARTAS NÃO LOCALIZADAS OU SEM ESTOQUE ATUAL:
+--------------------------------------------------------------------------------
+1x Chaos Warp
+1x Deadly Rollick
+1x Infernal Grasp
+1x Lightning Bolt
+1x Pyroblast
+1x Red Elemental Blast
+1x Rakdos Charm
+1x Vampiric Tutor
+1x Demonic Tutor
+1x Feed the Swarm
+1x Blasphemous Act
+1x Toxic Deluge
+1x Jeska's Will
+1x Wheel of Misfortune
+1x Faithless Looting
+1x Night's Whisper
+1x Sign in Blood
+1x Read the Bones
+1x Vandalblast
+1x Torment of Hailfire
+1x Arcane Signet
+1x Rakdos Signet
+1x Talisman of Indulgence
+1x Fellwar Stone
+1x Mind Stone
+1x Thought Vessel
+1x Lightning Greaves
+1x Swiftfoot Boots
+1x Whip of Erebos
+1x Skullclamp
+1x Bolas's Citadel
+1x Aetherflux Reservoir
+1x Necropotence
+1x Roiling Vortex
+1x Sulfuric Vortex
+1x Black Market Connections
+1x Phyrexian Arena
+1x Bloodchief Ascension
+1x Manabarbs
+1x Reliquary Tower
+1x Command Tower
+1x Blood Crypt
+1x Dragonskull Summit
+1x Luxury Suite
+1x Smoldering Marsh
+1x Sulfurous Springs
+1x Graven Cairns
+1x Haunted Ridge
+1x Blackcleave Cliffs
+1x Fabled Passage
+1x Prismatic Vista
+1x Bojuka Bog
+1x Urza's Saga
+10x Mountain
+
+================================================================================
+Valores coletados da LigaMagic (ligamagic.com.br). Sujeitos à alteração de mercado.

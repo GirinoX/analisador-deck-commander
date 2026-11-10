@@ -1,0 +1,103 @@
+======================================================================
+       RELATÓRIO ESTRATÉGICO DE COMMANDER (ANÁLISE AVANÇADA)       
+======================================================================
+Arquivo de Origem: deck_exemplo_ob_nixilis.txt
+Comandante       : Ob Nixilis, Captive Kingpin {2}{B}{R} (Legendary Creature — Demon)
+Total no Deck    : 100/100 cartas (Terrenos: 35 | Mágicas: 65)
+Validação Regra  : [OK] Lista completa de 100 cartas do formato Commander.
+
+======================================================================
+   CLASSIFICAÇÃO DE NÍVEL DE PODER: BRACKET 2 - CORE COMMANDER / PRECON OTIMIZADO
+======================================================================
+ • Curva de mana equilibrada (CMC Médio: 2.55).
+ • Plano de jogo focado em sinergia, mas com ritmo mais tradicional e suscetível a turnos de setup.
+ • Equilíbrio clássico entre interação pontual e desenvolvimento de campo.
+
+======================================================================
+   SEQUENCIAMENTO TURNO A TURNO (GAME PHASES & TEMPO CURVE)
+======================================================================
+
+[FASE 1: TURNOS 1 E 2 - SETUP E FUNDAÇÃO]
+ • Densidade de Abertura : 37 cartas jogáveis de CMC <= 2 (37.0% do deck)
+ • Distribuição Inicial  : CMC 0: 0 | CMC 1: 10 | CMC 2: 27
+ • Consistência na Mão Inicial (7 cartas):
+    - Probabilidade de ter 2+ Terrenos     :  77.6%
+    - Probabilidade de jogada no Turno 1   :  53.3%
+    - Probabilidade de 2+ jogadas T1/T2    :  80.8%
+ • Aceleração / Rampa Inicial : 23 cartas (Dockside Extortionist, Dark Ritual, Sol Ring, Arcane Signet, Rakdos Signet...)
+ • Combustível / Fodder Proativo: 2 cartas (Marionette Apprentice, Faithless Looting...)
+
+[FASE 2: TURNOS 3 A 5 - DESENVOLVIMENTO DO MOTOR & COMANDANTE]
+ • Janela de Entrada do Comandante : Turno 3 projetado (CMC 4)
+ • Status de Prontidão da Mesa      : [PRONTA] Mesa abastecida com combustível para ativação imediata no mesmo turno!
+ • Curva de Médio Alcance (CMC 3-5) : 26 cartas (CMC 3: 19 | CMC 4-5: 7)
+
+[FASE 3: TURNOS 6+ - FECHAMENTO, ATRIÇÃO E RESILIÊNCIA]
+ • Condições de Vitória Identificadas: 6 cartas com potencial de fechamento coletivo
+   Destaques: Blood Artist, Zulaport Cutthroat, Marionette Apprentice, Syr Konrad, the Grim, Gray Merchant of Asphodel, Bolas's Citadel
+ • Resiliência contra Remoção / Wipes: 2 peças de recursão/retorno do cemitério
+   Peças-chave: Faithless Looting, Whip of Erebos
+
+======================================================================
+   DESCONSTRUÇÃO TÁTICA E ECONOMIA DE RECURSOS
+======================================================================
+
+[ECONOMIA DE MANA & ACELERAÇÃO]
+ • Aceleração Total no Deck       : 13 fontes ativas
+   - Ramp Tradicional (Pedras)    :  8 (ex: Sol Ring, Signets)
+   - Ramp de Sinergia (Tesouros)  :  3 (ex: Shambling Ghast, Prized Statue, Warren Soultrader)
+   - Mana de Sacrifício & Rituais :  2 (ex: Dark Ritual, Blood Pet, Priest of Forgotten Gods)
+   - Redução de Custo / Fixação   :  0 (ex: Bontu's Monument, Wellsprings)
+
+[ENGRENAGEM DE SACRIFÍCIO & ARISTOCRATAS]
+ • Sacrificadores (Outlets)       : 0 peças (Livres: 0 | Ativados: 0)
+ • Fodder Recorrente do Cemitério : 1 cartas
+ • Fodder com Spawns na Morte     : 1 cartas
+ • Fodder de Artefatos Descartáveis: 0 cartas
+ • Fodder de Encantamentos Leves  : 0 cartas
+ • Payoffs de Drenagem de Vida    : 4 cartas
+ • Controle de Mesa por Éditos    : 0 cartas (Grave Pact, Dictate, etc.)
+
+[VANTAGEM DE CARTAS & INTERAÇÃO]
+ • Compras por Sacrifício / Morte :  2 cartas (Deadly Dispute, Village Rites, etc.)
+ • Compras Tradicionais / Avulsas :  9 cartas
+ • Vantagem Virtual por Recursão  :  1 cartas
+ • Tutores e Seleção de Topo      :  3 cartas
+ • Remoções Pontuais Flexíveis    : 10 cartas
+ • Remoções em Massa (Wipes)      :  0 cartas
+
+======================================================================
+   MATRIZ DE SINERGIA COM O COMANDANTE: Ob Nixilis, Captive Kingpin
+======================================================================
+Arquétipo Central: Pings Contínuos de 1 de Dano, Impulso de Topo e Marcadores +1/+1
+
+ • Fontes de 1 de Dano / Pings Repetidos           : 16 cartas (Rug of Smothering, Mayhem Devil, Blood Artist, Zulaport Cutthroat...)
+
+[DIAGNÓSTICO ESTRATÉGICO DE SINERGIA]
+ ★ Alta Densidade de Pings: 16 fontes disparam o gatilho de Ob Nixilis instantaneamente.
+
+======================================================================
+   CURVA DE MANA & DISTRIBUIÇÃO ESTATÍSTICA
+======================================================================
+CMC Médio (sem terrenos): 2.55
+ CMC 0  |  0 | 
+ CMC 1  | 10 | ###########
+ CMC 2  | 27 | ################################
+ CMC 3  | 19 | ######################
+ CMC 4  |  5 | #####
+ CMC 5  |  2 | ##
+ CMC 6  |  1 | #
+ CMC 7+ |  1 | #
+
+--- COMPOSIÇÃO POR TIPOS ---
+ Terrenos              : 35 (35.0%)
+ Criaturas             : 18 (18.0%)
+ Artefatos             : 14 (14.0%)
+ Mágicas Instantâneas  : 14 (14.0%)
+ Feitiços              : 12 (12.0%)
+ Encantamentos         : 10 (10.0%)
+
+--- SÍMBOLOS DE MANA NECESSÁRIOS (PIPS) ---
+ Preto (B)      : 42 pips
+ Vermelho (R)   : 28 pips
+======================================================================

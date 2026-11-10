@@ -1,0 +1,96 @@
+1 Adaptive Training Post
+1 Adarkar Wastes
+1 Aetheric Amplifier
+1 Alibou, Ancient Witness
+1 Ancient Den
+1 Arcane Signet
+1 Ash Barrens
+1 Astral Cornucopia
+1 Battlefield Forge
+1 Blasphemous Act
+1 Cascade Bluffs
+1 Chimeric Mass
+1 Clifftop Retreat
+1 Command Tower
+1 Contentious Plan
+1 Coretapper
+1 Crystalline Crawler
+1 Cyberdrive Awakener
+1 Darksteel Reactor
+1 Dawn's Truce
+1 Deafening Clarion
+1 Defabricate
+1 Depthshaker Titan
+1 Dismantling Wave
+1 Dispatch
+1 Energy Chamber
+1 Enthusiastic Mechanaut
+1 Everflowing Chalice
+1 Exotic Orchard
+1 Experimental Augury
+1 Fizik, Etherium Mechanic
+1 Fumigate
+1 Gavel of the Righteous
+1 Geistflame Reservoir
+1 Glacial Fortress
+1 Glimmervoid
+1 Glittering Massif
+1 Golem Foundry
+1 Great Furnace
+1 Insight Engine
+1 Irrigated Farmland
+4 Island
+1 Jhoira, Weatherlight Captain
+1 Jwari Disruption
+1 Kappa Cannoneer
+1 Karn's Bastion
+1 Katara, Bending Prodigy
+1 Kilo, Apogee Mind
+1 Lux Cannon
+1 Magistrate's Scepter
+1 Mendicant Core, Guidelight
+1 Mind Stone
+2 Mountain
+1 Moxite Refinery
+1 Mystic Monastery
+1 Organic Extinction
+1 Pentad Prism
+1 Perilous Landscape
+2 Plains
+1 Power Depot
+1 Pull from Tomorrow
+1 Radiant Summit
+1 Razortide Bridge
+1 Ripples of Potential
+1 Rugged Prairie
+1 Rustvale Bridge
+1 Scour for Scrap
+1 Seat of the Synod
+1 Sejiri Shelter
+1 Shimmer Myr
+1 Shivan Reef
+1 Silverbluff Bridge
+1 Sol Ring
+1 Solar Array
+1 Soul-Guide Lantern
+1 Spire of Industry
+1 Steel Overseer
+1 Sulfur Falls
+1 Supreme Verdict
+1 Surge Conductor
+1 Surge Node
+1 Swan Song
+1 Swords to Plowshares
+1 Tezzeret's Gambit
+1 The Mycosynth Gardens
+1 Thirst for Knowledge
+1 Thought Monitor
+1 Time Wipe
+1 Universal Surveillance
+1 Uthros Research Craft
+1 Virulent Silencer
+1 Voyage Home
+1 Wake the Past
+1 Water Whip
+
+1 Inspirit, Flagship Vessel

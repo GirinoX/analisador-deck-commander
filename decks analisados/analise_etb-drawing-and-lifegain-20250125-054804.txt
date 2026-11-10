@@ -1,0 +1,99 @@
+======================================================================
+       RELATÓRIO ESTRATÉGICO DE COMMANDER (ANÁLISE AVANÇADA)       
+======================================================================
+Arquivo de Origem: etb-drawing-and-lifegain-20250125-054804.txt
+Comandante       : Ketramose, the New Dawn {1}{W}{B} (Legendary Creature — God)
+Total no Deck    : 100/100 cartas (Terrenos: 26 | Mágicas: 74)
+Validação Regra  : [OK] Lista completa de 100 cartas do formato Commander.
+
+======================================================================
+   CLASSIFICAÇÃO DE NÍVEL DE PODER: BRACKET 2 - CORE COMMANDER / PRECON OTIMIZADO
+======================================================================
+ • Curva de mana equilibrada (CMC Médio: 2.26).
+ • Plano de jogo focado em sinergia, mas com ritmo mais tradicional e suscetível a turnos de setup.
+ • Equilíbrio clássico entre interação pontual e desenvolvimento de campo.
+
+======================================================================
+   SEQUENCIAMENTO TURNO A TURNO (GAME PHASES & TEMPO CURVE)
+======================================================================
+
+[FASE 1: TURNOS 1 E 2 - SETUP E FUNDAÇÃO]
+ • Densidade de Abertura : 44 mágicas jogáveis de CMC <= 2 (59.5% das mágicas | 44.0% do deck)
+ • Distribuição Inicial  : CMC 0: 0 | CMC 1: 25 | CMC 2: 19
+ • Consistência na Mão Inicial (7 cartas):
+    - Probabilidade de ter 2+ Terrenos     :  58.7%
+    - Probabilidade de jogada no Turno 1   :  87.6%
+    - Probabilidade de 2+ jogadas T1/T2    :  89.6%
+ • Aceleração / Rampa Inicial : 6 cartas (Arcane Signet, Fellwar Stone, Jack-o'-Lantern, Sol Ring, Thought Vessel...)
+ • Combustível / Fodder Proativo: 6 cartas (Animate Dead, Clattering Augur, Coffin Purge, Kaya's Ghostform, Purify the Grave...)
+
+[FASE 2: TURNOS 3 A 5 - DESENVOLVIMENTO DO MOTOR & COMANDANTE]
+ • Janela de Entrada do Comandante : Turno 2 projetado (CMC 3)
+ • Status de Prontidão da Mesa      : [LENTA] Pode faltar combustível para ativação imediata.
+ • Curva de Médio Alcance (CMC 3-5) : 30 cartas (CMC 3: 18 | CMC 4-5: 12)
+
+[FASE 3: TURNOS 6+ - FECHAMENTO, ATRIÇÃO E RESILIÊNCIA]
+ • Condições de Vitória Identificadas: 0 cartas com potencial de fechamento coletivo
+ • Resiliência contra Remoção / Wipes: 8 peças de recursão/retorno do cemitério
+   Peças-chave: Clattering Augur, Coffin Purge, Dewdrop Cure, Purify the Grave, Raise the Past, Rite of Oblivion
+
+======================================================================
+   DESCONSTRUÇÃO TÁTICA E ECONOMIA DE RECURSOS
+======================================================================
+
+[ECONOMIA DE MANA & ACELERAÇÃO]
+ • Aceleração Total no Deck       : 7 fontes ativas
+   - Ramp Tradicional (Pedras)    :  6 (ex: Sol Ring, Signets)
+   - Ramp de Sinergia (Tesouros)  :  0 (ex: Shambling Ghast, Prized Statue, Warren Soultrader)
+   - Mana de Sacrifício & Rituais :  0 (ex: Dark Ritual, Blood Pet, Priest of Forgotten Gods)
+   - Redução de Custo / Fixação   :  1 (ex: Bontu's Monument, Wellsprings)
+
+[ENGRENAGEM DE SACRIFÍCIO & ARISTOCRATAS]
+ • Sacrificadores (Outlets)       : 0 peças (Livres: 0 | Ativados: 0)
+ • Fodder Recorrente do Cemitério : 5 cartas
+ • Fodder com Spawns na Morte     : 0 cartas
+ • Fodder de Artefatos Descartáveis: 0 cartas
+ • Fodder de Encantamentos Leves  : 3 cartas
+ • Payoffs de Drenagem de Vida    : 0 cartas
+ • Controle de Mesa por Éditos    : 0 cartas (Grave Pact, Dictate, etc.)
+
+[VANTAGEM DE CARTAS & INTERAÇÃO]
+ • Compras por Sacrifício / Morte :  3 cartas (Deadly Dispute, Village Rites, etc.)
+ • Compras Tradicionais / Avulsas : 14 cartas
+ • Vantagem Virtual por Recursão  :  3 cartas
+ • Tutores e Seleção de Topo      :  2 cartas
+ • Remoções Pontuais Flexíveis    : 26 cartas
+ • Remoções em Massa (Wipes)      :  3 cartas
+
+======================================================================
+   MATRIZ DE SINERGIA COM O COMANDANTE: Ketramose, the New Dawn
+======================================================================
+Arquétipo Central: Comandante Geral / Arquétipo Temático
+
+ • Cartas com Palavras-Chave Compartilhadas com o Comandante: 59 cartas (Abdel Adrian, Gorion's Ward, Acrobatic Maneuver, Ajani's Welcome, Anguished Unmaking...)
+
+======================================================================
+   CURVA DE MANA & DISTRIBUIÇÃO ESTATÍSTICA
+======================================================================
+CMC Médio (sem terrenos): 2.26
+ CMC 0  |  0 | 
+ CMC 1  | 25 | ################################
+ CMC 2  | 19 | ########################
+ CMC 3  | 18 | #######################
+ CMC 4  | 10 | ############
+ CMC 5  |  2 | ##
+ CMC 6  |  0 | 
+ CMC 7+ |  0 | 
+
+--- COMPOSIÇÃO POR TIPOS ---
+ Criaturas             : 29 (29.0%)
+ Terrenos              : 26 (26.0%)
+ Mágicas Instantâneas  : 22 (22.0%)
+ Artefatos             : 12 (12.0%)
+ Encantamentos         : 11 (11.0%)
+ Feitiços              :  8 ( 8.0%)
+
+--- SÍMBOLOS DE MANA NECESSÁRIOS (PIPS) ---
+ Branco (W)     : 43 pips
+ Preto (B)      : 32 pips
+======================================================================

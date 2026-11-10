@@ -1,0 +1,94 @@
+// Commander
+1 Ob Nixilis, Captive Kingpin
+
+// Creatures
+1 Magebane Lizard
+1 Rug of Smothering
+1 Screaming Nemesis
+1 Mayhem Devil
+1 Blood Artist
+1 Zulaport Cutthroat
+1 Marionette Apprentice
+1 Orcish Bowmasters
+1 Morbid Opportunist
+1 Professional Face-Breaker
+1 Stormfist Crusader
+1 Judith, the Scourge Diva
+1 Syr Konrad, the Grim
+1 Gray Merchant of Asphodel
+1 Dockside Extortionist
+1 Imperial Recruiter
+1 Simian Spirit Guide
+
+// Instants
+1 Withering Torment
+1 Untimely Malfunction
+1 Dark Ritual
+1 Cabal Ritual
+1 Terminate
+1 Chaos Warp
+1 Deflecting Swat
+1 Deadly Rollick
+1 Infernal Grasp
+1 Lightning Bolt
+1 Pyroblast
+1 Red Elemental Blast
+1 Rakdos Charm
+1 Vampiric Tutor
+
+// Sorceries
+1 Demonic Tutor
+1 Feed the Swarm
+1 Blasphemous Act
+1 Toxic Deluge
+1 Jeska's Will
+1 Wheel of Misfortune
+1 Faithless Looting
+1 Night's Whisper
+1 Sign in Blood
+1 Read the Bones
+1 Vandalblast
+1 Torment of Hailfire
+
+// Artifacts
+1 Sol Ring
+1 Arcane Signet
+1 Rakdos Signet
+1 Talisman of Indulgence
+1 Fellwar Stone
+1 Mind Stone
+1 Thought Vessel
+1 Lightning Greaves
+1 Swiftfoot Boots
+1 Whip of Erebos
+1 Skullclamp
+1 Bolas's Citadel
+1 Aetherflux Reservoir
+
+// Enchantments
+1 Necropotence
+1 Underworld Breach
+1 Roiling Vortex
+1 Sulfuric Vortex
+1 Black Market Connections
+1 Phyrexian Arena
+1 Bloodchief Ascension
+1 Manabarbs
+
+// Lands
+1 Reliquary Tower
+1 Command Tower
+1 Blood Crypt
+1 Dragonskull Summit
+1 Luxury Suite
+1 Smoldering Marsh
+1 Sulfurous Springs
+1 Graven Cairns
+1 Haunted Ridge
+1 Blackcleave Cliffs
+1 Fabled Passage
+1 Prismatic Vista
+1 Bojuka Bog
+1 Urza's Saga
+11 Swamp
+10 Mountain

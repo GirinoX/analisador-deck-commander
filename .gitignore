@@ -1,0 +1,8 @@
+# Ignorar arquivos com chaves de API e artefatos de build pesados
+config_ia.json
+__pycache__/
+*.pyc
+build/
+dist/
+cache_imagens/
+.DS_Store

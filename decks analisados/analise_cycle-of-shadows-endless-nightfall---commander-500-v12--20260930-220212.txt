@@ -1,0 +1,188 @@
+======================================================================
+       RELATÓRIO ESTRATÉGICO DE COMMANDER (ANÁLISE AVANÇADA)       
+======================================================================
+Arquivo de Origem: cycle-of-shadows-endless-nightfall---commander-500-v12--20260930-220212.txt
+Comandante       : Braids, Arisen Nightmare {1}{B}{B} (Legendary Creature — Nightmare)
+Total no Deck    : 100/100 cartas (Terrenos: 30 | Mágicas: 70)
+Validação Regra  : [OK] Lista completa de 100 cartas do formato Commander.
+
+======================================================================
+   CLASSIFICAÇÃO DE NÍVEL DE PODER: BRACKET 2 - CORE COMMANDER / PRECON OTIMIZADO
+======================================================================
+ • Curva de mana equilibrada (CMC Médio: 2.19).
+ • Plano de jogo focado em sinergia, mas com ritmo mais tradicional e suscetível a turnos de setup.
+ • Equilíbrio clássico entre interação pontual e desenvolvimento de campo.
+
+======================================================================
+   LINHAS DE VITÓRIA & FECHAMENTO DO JOGO (WIN CONDITIONS)
+======================================================================
+ ★ [DRENAGEM DE VIDA EM MASSA] Bolas's Citadel
+ ★ [DRENAGEM DE VIDA EM MASSA] Gray Merchant of Asphodel
+
+======================================================================
+   SEQUENCIAMENTO TURNO A TURNO (GAME PHASES & TEMPO CURVE)
+======================================================================
+
+[FASE 1: TURNOS 1 E 2 - SETUP E FUNDAÇÃO]
+ • Densidade de Abertura : 50 mágicas de CMC <= 2 (71.4% das mágicas | 50.0% do deck)
+ • Distribuição Inicial  : CMC 0: 1 | CMC 1: 20 | CMC 2: 29
+ • Consistência na Mão Inicial (7 cartas):
+    - Probabilidade de ter 2+ Terrenos     :  67.9%
+    - Probabilidade de jogada no Turno 1   :  80.2%
+    - Probabilidade de 2+ jogadas T1/T2    :  94.4% [HIPERCONSISTENTE]
+ • Aceleração / Rampa Inicial : 16 cartas (Blood Pet, Carrier Thrall, Dark Ritual, Deadly Dispute, Dire Fleet Hoarder...)
+ • Combustível / Motores Iniciais: 27 cartas (Beamsaw Prospector, Bloodghast, Carrier Thrall, Case of the Stashed Skeleton, Clattering Augur...)
+
+[FASE 2: TURNOS 3 A 5 - DESENVOLVIMENTO DO MOTOR & COMANDANTE]
+ • Janela de Entrada do Comandante : Turno 2 projetado (CMC 3)
+ • Status de Prontidão da Mesa      : [PRONTA] Mesa abastecida com combustível para ativação imediata no mesmo turno!
+ • Curva de Médio Alcance (CMC 3-5) : 18 cartas (CMC 3: 12 | CMC 4-5: 6)
+
+[FASE 3: TURNOS 6+ - FECHAMENTO, ATRIÇÃO E RESILIÊNCIA]
+ • Resiliência contra Remoção / Wipes: 11 peças de recursão/retorno do cemitério
+   Peças-chave: Bloodghast, Clattering Augur, Cult Conscript, Emergency Weld, Gravecrawler, Reassembling Skeleton
+
+======================================================================
+   MATRIZ DE SINERGIA COM O COMANDANTE: Braids, Arisen Nightmare
+======================================================================
+Arquétipo Central: Aristocrats de Sacrifício Assimétrico & Motor de Compra no Command Zone
+
+ • Criaturas Fodder / Recorrentes                  : 17 cartas (Beamsaw Prospector, Bloodghast, Carrier Thrall, Clattering Augur...)
+ • Artefatos Descartáveis (Wellsprings/Baubles)    :  8 cartas (Fountainport Bell, Ichor Wellspring, Mephitic Draught, Mishra's Bauble...)
+ • Encantamentos Descartáveis (Casos/Sagas/Auras)  :  5 cartas (Bastion of Remembrance, Case of the Stashed Skeleton, Kaya's Ghostform, Momentum Breaker...)
+ • Fontes de Tokens de Tesouro (Combustível Flexível):  9 cartas (Deadly Dispute, Dire Fleet Hoarder, Fake Your Own Death, Gleaming Barrier...)
+ • Payoffs de Morte & Drenagem (Aristocrats)       :  8 cartas (Ayara, First of Locthwain, Bastion of Remembrance, Blood Artist, Falkenrath Noble...)
+ • Motores de Éditos / Punição Simétrica           :  7 cartas (Accursed Marauder, Butcher of Malakir, Dictate of Erebos, Grave Pact...)
+
+[DIAGNÓSTICO ESTRATÉGICO DE SINERGIA]
+ ★ Assimetria Absoluta de Tipos: O deck possui alta densidade de artefatos e encantamentos descartáveis. Na maioria das mesas de Commander, os oponentes NÃO possuem artefatos ou encantamentos descartáveis nos turnos 3-4, garantindo que o gatilho de Braids no End Step resulte em compra de até 3 cartas extras e 6 de dano relógio a cada turno!
+ ★ Economia Orgânica de Mana: O deck não perde tempo com pedras de mana estáticas lentas; toda a aceleração é baseada em sacrifício e tesouros (Shambling Ghast, Prized Statue, Warren Soultrader, Dark Ritual), gerando rampa enquanto abastece a própria Braids.
+
+[MANUAL DE PILOTAGEM]
+ ➔ Turno 1-2: Baixar combustível descartável (Gravecrawler, Shambling Ghast, Mishra's Bauble, Ichor Wellspring).
+ ➔ Turno 3: Descer Braids ({1}{B}{B}) e sacrificar uma permanente de tipo difícil de espelhar (artefato/encantamento) no End Step para comprar 3 cartas imediatas.
+ ➔ Turnos 4-5: Estabelecer drenos de Aristocrats (Blood Artist, Marionette) e travar a mesa com Grave Pact / Dictate of Erebos.
+ ➔ Turnos 6+: Finalizar a mesa com Gray Merchant de alta devoção, Bolas's Citadel ou loops com Warren Soultrader.
+
+======================================================================
+   DESCONSTRUÇÃO TÁTICA E ECONOMIA DE RECURSOS
+======================================================================
+ • Aceleração Total no Deck       : 28 fontes ativas
+   - Ramp Tradicional (Pedras)    :  0
+   - Ramp de Sinergia (Tesouros)  :  9
+   - Mana de Sacrifício & Rituais : 14
+   - Redução de Custo / Fixação   :  5
+
+======================================================================
+   CURVA DE MANA & DISTRIBUIÇÃO ESTATÍSTICA
+======================================================================
+CMC Médio (sem terrenos): 2.19
+ CMC 0  |  1 | #
+ CMC 1  | 20 | ######################
+ CMC 2  | 29 | ################################
+ CMC 3  | 12 | #############
+ CMC 4  |  4 | ####
+ CMC 5  |  2 | ##
+ CMC 6  |  1 | #
+ CMC 7+ |  1 | #
+
+--- COMPOSIÇÃO POR TIPOS ---
+ Criaturas             : 38 (38.0%)
+ Terrenos              : 30 (30.0%)
+ Encantamentos         : 12 (12.0%)
+ Artefatos             : 12 (12.0%)
+ Feitiços              :  7 ( 7.0%)
+ Mágicas Instantâneas  :  5 ( 5.0%)
+======================================================================
+
+
+======================================================================
+   CONSULTORIA ESTRATÉGICA & OTIMIZAÇÃO VIA IA (MODELO: gemini-3.8-flash)
+======================================================================
+
+Aqui está o parecer técnico e estratégico sobre a sua lista de **Braids, Arisen Nightmare**.
+
+---
+
+### 1. GUIA DE PILOTAGEM TURNO A TURNO
+
+Braids não é um comandante de *voltron* nem puramente de combo; ela opera como um **motor assimétrico de atrito e recursos**. Seu plano é esgotar os recursos dos oponentes enquanto você mantém a mão cheia.
+
+* **A Mão Inicial e a Realidade dos 30 Terrenos:**
+  Com apenas 30 terrenos, o deck exige uma disciplina de *mulligan* severa. Sua mão ideal DEVE conter entre 2 e 3 fontes de mana preta, 1 "bucha de canhão" de custo 1 ou 2 (*Ichor Wellspring*, *Bloodghast*, *Cult Conscript*, *Greedy Freebooter*) e preferencialmente uma aceleração (*Dark Ritual*, *Blood Pet*) ou proteção preventiva (*Kaya’s Ghostform*). Mãos com apenas 1 terreno sem mana positiva imediata são *mulligans* automáticos.
+* **Turno 1 a Turno 2 (Desenvolvimento Criptografado):**
+  Evite colocar alvos fáceis que chamem remoção prematura. Priorize jogar permanentes que deixam valor para trás ao serem sacrificadas (fichas de Sangue/Tesouro, criaturas com gatilhos de morte como *Doomed Dissenter* ou artefatos que compram cartas ao morrer).
+* **Turno 3 (O Momento de Conjurar Braids):**
+  **Regra de Ouro:** *Nunca conjure Braids se você não puder sacrificar algo no mesmo turno na sua Etapa Final.* 
+  Ao conjurá-la no T3, a escolha do tipo de permanente dita o jogo:
+  * *Sacrificar Artefatos ou Encantamentos no Early Game:* É a jogada ótima. Quase nenhum oponente tem encantamentos descartáveis nos primeiros turnos. Isso garante que ninguém acompanhará o sacrifício, gerando **3 compras de cartas e 6 de dano direto aos oponentes** imediatamente.
+  * *Sacrificar Criaturas:* Use apenas se você precisar limpar uma criatura-chave de um oponente com apenas um bicho na mesa, ou se tiver apenas essa opção.
+* **Transição para o Mid/Late Game (Vitória sem Exposição):**
+  Não lote a mesa com seus "drenadores" (*Blood Artist*, *Ayara*) antes da hora, pois você atrairá remoções globais. Deixe os oponentes sangrarem pela própria Braids. Quando os totais de vida estiverem reduzidos (~15-20 de vida), engate os motores pesados de sacrifício contínuo com *Grave Pact* para travar a mesa de criaturas dos adversários e fechar o jogo em um único turno com recursões em massa ou a Cidadela.
+
+---
+
+### 2. CONEXÃO DAS PEÇAS E LINHAS DE VITÓRIA (WIN CONDITIONS)
+
+O deck não depende de combates tradicionais. Suas peças convergem em três eixos letais:
+
+1. **Trava de Mesa e Assimetria de Aristocrats (Controle Absoluto):**
+   * *A Engrenagem:* *Braids* + *Grave Pact* / *Dictate of Erebos* + Criaturas Recorrentes (*Gravecrawler*, *Bloodghast*, *Cult Conscript*).
+   * *Execução:* A cada turno, você sacrifica uma criatura na etapa final. Cada oponente deve sacrificar uma criatura por causa do *Grave Pact*, e se não tiverem outra para igualar o tipo da Braids, ainda tomam dano e você compra cartas. Isso mantém a mesa limpa de ameaças adversárias sem gastar remoções pontuais.
+2. **A Linha Terminal da *Bolas's Citadel*:**
+   * Com o CMC médio do deck extremamente baixo (2.19 sem terrenos), a Cidadela permite que você conjure múltiplos feitiços diretamente do topo do deck em sequência.
+   * Ao encontrar peças como *Ayara*, *Bastion of Remembrance* ou *Marionette Apprentice*, você recupera a vida gasta para conjurar o topo.
+   * A habilidade ativada da Cidadela (virar 10 permanentes não-terreno para drenar 10 de vida de cada oponente) serve como golpe de misericórdia após encher o campo com fichas geradas por *Ghoulish Procession*, *Case of the Stashed Skeleton* e criaturas baratas.
+3. **Explosão de Devoção com *Gray Merchant of Asphodel* (Gary):**
+   * O deck acumula permanente com custo preto intensivo (*Braids* {1}{B}{B}, *Ayara* {B}{B}{B}, *Grave Pact* {1}{B}{B}{B}, *Bastion of Remembrance* {2}{B}).
+   * Gary entrando com devoção 8+ drena pelo menos 24 de vida da mesa (8 de cada oponente) e ganha 24 de vida. Se sacrificado para a Braids e reanimado (*Emergency Weld* ou feitiços similares), a linha se torna letal em turnos consecutivos.
+
+---
+
+### 3. CARTAS SOBRANDO (DEAD WEIGHT / CORTES RECOMENDADOS)
+
+Para afunilar a lista e torná-la mais consistente, os seguintes cortes são indicados:
+
+1. **Butcher of Malakir (7 Manas):**
+   * *Motivo:* Um deck com **30 terrenos** não sustenta uma mágica de custo 7 sem reanimação massiva. Você já tem *Grave Pact* (4 manas) e *Dictate of Erebos* (5 manas com Lampejo). O Butcher é redundante, lento e ficará preso na sua mão.
+2. **Deathgreeter (1 Mana):**
+   * *Motivo:* Apenas ganha vida de forma passiva. Em um deck aristocrats, slots de 1-2 manas precisam **causar dano** (*Blood Artist*, *Marionette Apprentice*) ou **gerar fichas/compras**. Ganho puro de vida não avança seu plano de vitória.
+3. **Falkenrath Noble (4 Manas):**
+   * *Motivo:* 4 manas para um efeito de *Blood Artist* (que custa 2) é ineficiente para a curva enxuta que o deck propõe. A relação custo-benefício de mana é fraca no Commander moderno.
+4. **Hour of Victory / Beamsaw Prospector:**
+   * *Motivo:* Efeitos lentos, situacionais ou de impacto marginal no campo. Precisam dar lugar para terrenos adicionais ou compras mais explosivas.
+
+---
+
+### 4. UPGRADES ESTRATÉGICOS POR BRACKET
+
+#### Rumo ao BRACKET 3 (High-Power Otimizado)
+Neste nível, o deck precisa de redundância de combo, consistência de mana e motores de compra implacáveis:
+* **Sensei's Divining Top (Trompo de Adivinhação do Sensei):** Fecha combo instantâneo com *Bolas's Citadel* + qualquer dreno (*Aetherflux Reservoir* ou *Blood Artist*): você compra o topo com o Trompo, conjura-o do topo pagando 1 de vida com a Cidadela, repetindo o loop para drenar a mesa toda.
+* **Skullclamp (Grampo de Crânio):** A melhor carta de compra em decks aristocrats. Transforma seus zumbis recorrentes e fichas 1/1 em 2 compras por apenas {1}.
+* **Phyrexian Tower / Nykthos, Shrine to Nyx:** Essenciais para sanar a base com 30 terrenos, acelerando a descida do *Grave Pact* ou da *Bolas's Citadel* sem perder tempo.
+* **Reanimate / Animate Dead:** Custos mínimos ({B} ou {1}{B}) para resgatar *Gray Merchant of Asphodel* do cemitério no mesmo turno em que foi sacrificado.
+
+#### Rumo ao BRACKET 4 (cEDH / Máxima Potência)
+No Bracket 4, Braids joga como um motor de atrito rápido em uma casca *Turbo Naus* ou *Stax Proativo*. Decks Mono-Black sofrem pela ausência do Azul/Vermelho para anulações gratuitas (*Force of Will*, *Fierce Guardianship*, *Deflecting Swat*), exigindo interação de mesa e velocidade absoluta:
+* **Fast Mana Extrema:** *Mana Crypt*, *Mox Diamond*, *Chrome Mox*, *Lotus Petal*, *Grim Monolith* e *Cabal Ritual*. Sem isso, é impossível competir na velocidade de T1–T3 do Bracket 4.
+* **Tutores Incondicionais:** *Demonic Tutor*, *Vampiric Tutor*, *Imperial Seal* e *Wishclaw Talisman* para encontrar as peças de vitória na hora exata.
+* **Interação e Proteção Mono-Black:**
+  * *Imp's Mischief* (a única "redirecionadora" viável em mono black para combater anulações ou remoções pontuais).
+  * *Deadly Rollick* (remoção gratuita exilando criaturas).
+  * *Opposition Agent* e *Dauthi Voidwalker* (Stax assimétrico de alto nível que fecha buscas e estratégias de cemitério de oponentes).
+* **Linhas de Vitória de cEDH:** Substituição do dano incremental por vitórias em 1 turno, como *Professor Onyx* + *Chain of Smog* (dreno infinito sem precisar atacar) ou *Ad Nauseam* com a curva em torno de 1.2 CMC.
+
+---
+
+### 5. SUGESTÕES ORÇAMENTÁRIAS (BUDGET ALTERNATIVES)
+
+Se a meta é elevar a eficiência sem gastar muito:
+
+| Carta Cara / Ineficiente | Substituição Budget Ideal | Por que funciona? |
+| :--- | :--- | :--- |
+| **Butcher of Malakir** ({7}) | **Syr Konrad, the Grim** (~R$ 5) | Custa menos ({3}{B}{B}), engatilha com criaturas morrendo, indo pro cemitério do deck ou da mão, punindo a mesa drasticamente. |
+| **Deathgreeter** ({1}) | **Zulaport Cutthroat** (~R$ 3) | Drena cada oponente em vez de apenas ganhar vida, fechando o jogo junto com seus sacrifícios. |
+| **Falkenrath Noble** ({4}) | **Morbid Opportunist** (~R$ 1) | Garante uma compra extra em quase todo turno de jogador de forma orgânica à mesa. |
+| **Hour of Victory / Truques caros** | **Village Rites** / **Corrupted Conviction** (~R$ 1 cada) | Compras instantâneas de 2 cartas por apenas {B}, usando o bicho que seria alvo de remoção. |
+| **Terrenos Faltantes** | **Pântanos Básicos / Witch's Cottage** | Suba a contagem para **33 ou 34 terrenos** cortando as cartas de custo alto citadas na seção 3; isso estabilizará suas mãos iniciais imediatamente. |
