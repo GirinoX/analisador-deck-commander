@@ -1,0 +1,2596 @@
+{
+  "ob nixilis, captive kingpin": {
+    "name": "Ob Nixilis, Captive Kingpin",
+    "usd": 14.87,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 4537,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "magebane lizard": {
+    "name": "Magebane Lizard",
+    "usd": 0.54,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 5628,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "rug of smothering": {
+    "name": "Rug of Smothering",
+    "usd": 0.57,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 4086,
+    "color_identity": []
+  },
+  "screaming nemesis": {
+    "name": "Screaming Nemesis",
+    "usd": 7.61,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 3714,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "mayhem devil": {
+    "name": "Mayhem Devil",
+    "usd": 0.37,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 569,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "blood artist": {
+    "name": "Blood Artist",
+    "usd": 3.52,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 147,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "zulaport cutthroat": {
+    "name": "Zulaport Cutthroat",
+    "usd": 1.59,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 235,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "marionette apprentice": {
+    "name": "Marionette Apprentice",
+    "usd": 1.65,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 570,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "orcish bowmasters": {
+    "name": "Orcish Bowmasters",
+    "usd": 40.87,
+    "commander_legality": "legal",
+    "game_changer": true,
+    "produced_mana": [],
+    "edhrec_rank": 268,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "morbid opportunist": {
+    "name": "Morbid Opportunist",
+    "usd": 0.37,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 241,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "professional face-breaker": {
+    "name": "Professional Face-Breaker",
+    "usd": 2.44,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 201,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "stormfist crusader": {
+    "name": "Stormfist Crusader",
+    "usd": 0.78,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 2030,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "judith, the scourge diva": {
+    "name": "Judith, the Scourge Diva",
+    "usd": 0.26,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 6875,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "syr konrad, the grim": {
+    "name": "Syr Konrad, the Grim",
+    "usd": 1.68,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 270,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "gray merchant of asphodel": {
+    "name": "Gray Merchant of Asphodel",
+    "usd": 3.35,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 239,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "dockside extortionist": {
+    "name": "Dockside Extortionist",
+    "usd": 9.32,
+    "commander_legality": "banned",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "edhrec_rank": null,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "imperial recruiter": {
+    "name": "Imperial Recruiter",
+    "usd": 11.72,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 726,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "simian spirit guide": {
+    "name": "Simian Spirit Guide",
+    "usd": 2.24,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "R"
+    ],
+    "edhrec_rank": 440,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "withering torment": {
+    "name": "Withering Torment",
+    "usd": 1.87,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 267,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "untimely malfunction": {
+    "name": "Untimely Malfunction",
+    "usd": 7.9,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 266,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "dark ritual": {
+    "name": "Dark Ritual",
+    "usd": 10.86,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B"
+    ],
+    "edhrec_rank": 34,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "cabal ritual": {
+    "name": "Cabal Ritual",
+    "usd": null,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B"
+    ],
+    "edhrec_rank": 431,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "terminate": {
+    "name": "Terminate",
+    "usd": 0.34,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 228,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "chaos warp": {
+    "name": "Chaos Warp",
+    "usd": 1.02,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 28,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "deflecting swat": {
+    "name": "Deflecting Swat",
+    "usd": 83.36,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 74,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "deadly rollick": {
+    "name": "Deadly Rollick",
+    "usd": 28.01,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 105,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "infernal grasp": {
+    "name": "Infernal Grasp",
+    "usd": 0.33,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 263,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "lightning bolt": {
+    "name": "Lightning Bolt",
+    "usd": 0.86,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 161,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "pyroblast": {
+    "name": "Pyroblast",
+    "usd": 10.62,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 484,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "red elemental blast": {
+    "name": "Red Elemental Blast",
+    "usd": 7.57,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 460,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "rakdos charm": {
+    "name": "Rakdos Charm",
+    "usd": 0.46,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 322,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "vampiric tutor": {
+    "name": "Vampiric Tutor",
+    "usd": 52.58,
+    "commander_legality": "legal",
+    "game_changer": true,
+    "produced_mana": [],
+    "edhrec_rank": 117,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "demonic tutor": {
+    "name": "Demonic Tutor",
+    "usd": 68.8,
+    "commander_legality": "legal",
+    "game_changer": true,
+    "produced_mana": [],
+    "edhrec_rank": 67,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "feed the swarm": {
+    "name": "Feed the Swarm",
+    "usd": 0.25,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 94,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "blasphemous act": {
+    "name": "Blasphemous Act",
+    "usd": 1.1,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 22,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "toxic deluge": {
+    "name": "Toxic Deluge",
+    "usd": 4.72,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 64,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "jeska's will": {
+    "name": "Jeska's Will",
+    "usd": 40.9,
+    "commander_legality": "legal",
+    "game_changer": true,
+    "produced_mana": [
+      "R"
+    ],
+    "edhrec_rank": 108,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "wheel of misfortune": {
+    "name": "Wheel of Misfortune",
+    "usd": 6.45,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 1249,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "faithless looting": {
+    "name": "Faithless Looting",
+    "usd": 0.39,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 100,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "night's whisper": {
+    "name": "Night's Whisper",
+    "usd": 0.34,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 173,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "sign in blood": {
+    "name": "Sign in Blood",
+    "usd": 2.0,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 234,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "read the bones": {
+    "name": "Read the Bones",
+    "usd": 0.36,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 503,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "vandalblast": {
+    "name": "Vandalblast",
+    "usd": 2.2,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 102,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "torment of hailfire": {
+    "name": "Torment of Hailfire",
+    "usd": 31.87,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 632,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "sol ring": {
+    "name": "Sol Ring",
+    "usd": 1.47,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "C"
+    ],
+    "edhrec_rank": 1,
+    "color_identity": []
+  },
+  "arcane signet": {
+    "name": "Arcane Signet",
+    "usd": 0.49,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "edhrec_rank": 3,
+    "color_identity": []
+  },
+  "rakdos signet": {
+    "name": "Rakdos Signet",
+    "usd": 0.48,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "R"
+    ],
+    "edhrec_rank": 172,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "talisman of indulgence": {
+    "name": "Talisman of Indulgence",
+    "usd": 0.47,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "C",
+      "R"
+    ],
+    "edhrec_rank": 126,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "fellwar stone": {
+    "name": "Fellwar Stone",
+    "usd": 3.34,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "edhrec_rank": 17,
+    "color_identity": []
+  },
+  "mind stone": {
+    "name": "Mind Stone",
+    "usd": 0.31,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "C"
+    ],
+    "edhrec_rank": 31,
+    "color_identity": []
+  },
+  "thought vessel": {
+    "name": "Thought Vessel",
+    "usd": 2.0,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "C"
+    ],
+    "edhrec_rank": 21,
+    "color_identity": []
+  },
+  "lightning greaves": {
+    "name": "Lightning Greaves",
+    "usd": 3.28,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 13,
+    "color_identity": []
+  },
+  "swiftfoot boots": {
+    "name": "Swiftfoot Boots",
+    "usd": 1.87,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 12,
+    "color_identity": []
+  },
+  "whip of erebos": {
+    "name": "Whip of Erebos",
+    "usd": 9.56,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 720,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "skullclamp": {
+    "name": "Skullclamp",
+    "usd": 4.71,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 39,
+    "color_identity": []
+  },
+  "bolas's citadel": {
+    "name": "Bolas's Citadel",
+    "usd": 16.22,
+    "commander_legality": "legal",
+    "game_changer": true,
+    "produced_mana": [],
+    "edhrec_rank": 280,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "aetherflux reservoir": {
+    "name": "Aetherflux Reservoir",
+    "usd": 19.77,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 363,
+    "color_identity": []
+  },
+  "necropotence": {
+    "name": "Necropotence",
+    "usd": 33.52,
+    "commander_legality": "legal",
+    "game_changer": true,
+    "produced_mana": [],
+    "edhrec_rank": 528,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "underworld breach": {
+    "name": "Underworld Breach",
+    "usd": 10.37,
+    "commander_legality": "legal",
+    "game_changer": true,
+    "produced_mana": [],
+    "edhrec_rank": 385,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "roiling vortex": {
+    "name": "Roiling Vortex",
+    "usd": 1.34,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 2654,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "sulfuric vortex": {
+    "name": "Sulfuric Vortex",
+    "usd": 1.48,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 2926,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "black market connections": {
+    "name": "Black Market Connections",
+    "usd": 14.3,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 127,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "phyrexian arena": {
+    "name": "Phyrexian Arena",
+    "usd": 3.21,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 106,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "bloodchief ascension": {
+    "name": "Bloodchief Ascension",
+    "usd": 22.57,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 772,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "manabarbs": {
+    "name": "Manabarbs",
+    "usd": 5.14,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 2353,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "reliquary tower": {
+    "name": "Reliquary Tower",
+    "usd": 2.67,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "C"
+    ],
+    "edhrec_rank": 10,
+    "color_identity": []
+  },
+  "command tower": {
+    "name": "Command Tower",
+    "usd": 0.37,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "edhrec_rank": 2,
+    "color_identity": []
+  },
+  "blood crypt": {
+    "name": "Blood Crypt",
+    "usd": 6.92,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "R"
+    ],
+    "edhrec_rank": 65,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "dragonskull summit": {
+    "name": "Dragonskull Summit",
+    "usd": 0.39,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "R"
+    ],
+    "edhrec_rank": 82,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "luxury suite": {
+    "name": "Luxury Suite",
+    "usd": 9.51,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "R"
+    ],
+    "edhrec_rank": 160,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "smoldering marsh": {
+    "name": "Smoldering Marsh",
+    "usd": 0.34,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "R"
+    ],
+    "edhrec_rank": 95,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "sulfurous springs": {
+    "name": "Sulfurous Springs",
+    "usd": 0.46,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "C",
+      "R"
+    ],
+    "edhrec_rank": 141,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "graven cairns": {
+    "name": "Graven Cairns",
+    "usd": 6.37,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "C",
+      "R"
+    ],
+    "edhrec_rank": 552,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "haunted ridge": {
+    "name": "Haunted Ridge",
+    "usd": 1.96,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "R"
+    ],
+    "edhrec_rank": 260,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "blackcleave cliffs": {
+    "name": "Blackcleave Cliffs",
+    "usd": 2.64,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "R"
+    ],
+    "edhrec_rank": 1074,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "fabled passage": {
+    "name": "Fabled Passage",
+    "usd": 0.63,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 37,
+    "color_identity": []
+  },
+  "prismatic vista": {
+    "name": "Prismatic Vista",
+    "usd": 31.8,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 190,
+    "color_identity": []
+  },
+  "bojuka bog": {
+    "name": "Bojuka Bog",
+    "usd": 2.18,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B"
+    ],
+    "edhrec_rank": 24,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "urza's saga": {
+    "name": "Urza's Saga",
+    "usd": 39.64,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "C"
+    ],
+    "edhrec_rank": 116,
+    "color_identity": []
+  },
+  "swamp": {
+    "name": "Swamp",
+    "usd": null,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B"
+    ],
+    "edhrec_rank": null,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "mountain": {
+    "name": "Mountain",
+    "usd": null,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "R"
+    ],
+    "edhrec_rank": null,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "hargilde, kindly runechanter": {
+    "name": "Hargilde, Kindly Runechanter",
+    "usd": 0.34,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "C"
+    ],
+    "edhrec_rank": 17362,
+    "color_identity": [
+      "U",
+      "W"
+    ]
+  },
+  "elmar, ulvenwald informant": {
+    "name": "Elmar, Ulvenwald Informant",
+    "usd": 0.4,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 13382,
+    "color_identity": [
+      "G",
+      "R"
+    ]
+  },
+  "island": {
+    "name": "Island",
+    "usd": null,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "U"
+    ],
+    "edhrec_rank": null,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "plains": {
+    "name": "Plains",
+    "usd": null,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "W"
+    ],
+    "edhrec_rank": null,
+    "color_identity": [
+      "W"
+    ]
+  },
+  "forest": {
+    "name": "Forest",
+    "usd": null,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "G"
+    ],
+    "edhrec_rank": null,
+    "color_identity": [
+      "G"
+    ]
+  },
+  "temple of enlightenment": {
+    "name": "Temple of Enlightenment",
+    "usd": 0.29,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "U",
+      "W"
+    ],
+    "edhrec_rank": 323,
+    "color_identity": [
+      "U",
+      "W"
+    ]
+  },
+  "witching well": {
+    "name": "Witching Well",
+    "usd": 0.28,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 11623,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "aether spellbomb": {
+    "name": "Aether Spellbomb",
+    "usd": 0.34,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 2633,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "ash barrens": {
+    "name": "Ash Barrens",
+    "usd": 0.34,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "C"
+    ],
+    "edhrec_rank": 214,
+    "color_identity": []
+  },
+  "chromatic star": {
+    "name": "Chromatic Star",
+    "usd": 0.29,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "edhrec_rank": 2845,
+    "color_identity": []
+  },
+  "frontier bivouac": {
+    "name": "Frontier Bivouac",
+    "usd": 0.35,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "G",
+      "R",
+      "U"
+    ],
+    "edhrec_rank": 409,
+    "color_identity": [
+      "G",
+      "R",
+      "U"
+    ]
+  },
+  "jungle shrine": {
+    "name": "Jungle Shrine",
+    "usd": 0.38,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "G",
+      "R",
+      "W"
+    ],
+    "edhrec_rank": 329,
+    "color_identity": [
+      "G",
+      "R",
+      "W"
+    ]
+  },
+  "krosan verge": {
+    "name": "Krosan Verge",
+    "usd": 0.31,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "C"
+    ],
+    "edhrec_rank": 1060,
+    "color_identity": []
+  },
+  "palladium myr": {
+    "name": "Palladium Myr",
+    "usd": 1.09,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "C"
+    ],
+    "edhrec_rank": 721,
+    "color_identity": []
+  },
+  "unclaimed territory": {
+    "name": "Unclaimed Territory",
+    "usd": 0.35,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "C",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "edhrec_rank": 254,
+    "color_identity": []
+  },
+  "temple of triumph": {
+    "name": "Temple of Triumph",
+    "usd": 0.3,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "R",
+      "W"
+    ],
+    "edhrec_rank": 330,
+    "color_identity": [
+      "R",
+      "W"
+    ]
+  },
+  "dramatic reversal": {
+    "name": "Dramatic Reversal",
+    "usd": 0.43,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 678,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "manifold key": {
+    "name": "Manifold Key",
+    "usd": 1.3,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 1002,
+    "color_identity": []
+  },
+  "exotic orchard": {
+    "name": "Exotic Orchard",
+    "usd": 0.31,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "edhrec_rank": 9,
+    "color_identity": []
+  },
+  "opal palace": {
+    "name": "Opal Palace",
+    "usd": 0.34,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "C",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "edhrec_rank": 704,
+    "color_identity": []
+  },
+  "seaside citadel": {
+    "name": "Seaside Citadel",
+    "usd": 0.31,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "G",
+      "U",
+      "W"
+    ],
+    "edhrec_rank": 413,
+    "color_identity": [
+      "G",
+      "U",
+      "W"
+    ]
+  },
+  "sungrass prairie": {
+    "name": "Sungrass Prairie",
+    "usd": 0.29,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "G",
+      "W"
+    ],
+    "edhrec_rank": 437,
+    "color_identity": [
+      "G",
+      "W"
+    ]
+  },
+  "path of ancestry": {
+    "name": "Path of Ancestry",
+    "usd": 0.34,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "edhrec_rank": 15,
+    "color_identity": []
+  },
+  "empowered autogenerator": {
+    "name": "Empowered Autogenerator",
+    "usd": 0.37,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "edhrec_rank": 3959,
+    "color_identity": []
+  },
+  "mystic monastery": {
+    "name": "Mystic Monastery",
+    "usd": 0.3,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "R",
+      "U",
+      "W"
+    ],
+    "edhrec_rank": 370,
+    "color_identity": [
+      "R",
+      "U",
+      "W"
+    ]
+  },
+  "prairie stream": {
+    "name": "Prairie Stream",
+    "usd": 0.29,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "U",
+      "W"
+    ],
+    "edhrec_rank": 101,
+    "color_identity": [
+      "U",
+      "W"
+    ]
+  },
+  "skycloud expanse": {
+    "name": "Skycloud Expanse",
+    "usd": 0.27,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "U",
+      "W"
+    ],
+    "edhrec_rank": 341,
+    "color_identity": [
+      "U",
+      "W"
+    ]
+  },
+  "battered golem": {
+    "name": "Battered Golem",
+    "usd": 0.35,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 8940,
+    "color_identity": []
+  },
+  "clock of omens": {
+    "name": "Clock of Omens",
+    "usd": 3.87,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 1679,
+    "color_identity": []
+  },
+  "etherium sculptor": {
+    "name": "Etherium Sculptor",
+    "usd": 0.81,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 398,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "wanderer's twig": {
+    "name": "Wanderer's Twig",
+    "usd": 0.31,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 15988,
+    "color_identity": []
+  },
+  "breeding pool": {
+    "name": "Breeding Pool",
+    "usd": 7.44,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "G",
+      "U"
+    ],
+    "edhrec_rank": 61,
+    "color_identity": [
+      "G",
+      "U"
+    ]
+  },
+  "canopy vista": {
+    "name": "Canopy Vista",
+    "usd": 0.33,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "G",
+      "W"
+    ],
+    "edhrec_rank": 107,
+    "color_identity": [
+      "G",
+      "W"
+    ]
+  },
+  "fortified village": {
+    "name": "Fortified Village",
+    "usd": 0.34,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "G",
+      "W"
+    ],
+    "edhrec_rank": 343,
+    "color_identity": [
+      "G",
+      "W"
+    ]
+  },
+  "efficient construction": {
+    "name": "Efficient Construction",
+    "usd": 0.44,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 2566,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "mechanized production": {
+    "name": "Mechanized Production",
+    "usd": 3.81,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 977,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "gold myr": {
+    "name": "Gold Myr",
+    "usd": 1.0,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "W"
+    ],
+    "edhrec_rank": 1389,
+    "color_identity": [
+      "W"
+    ]
+  },
+  "silver myr": {
+    "name": "Silver Myr",
+    "usd": 0.56,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "U"
+    ],
+    "edhrec_rank": 1245,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "copper myr": {
+    "name": "Copper Myr",
+    "usd": 0.3,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "G"
+    ],
+    "edhrec_rank": 3663,
+    "color_identity": [
+      "G"
+    ]
+  },
+  "iron myr": {
+    "name": "Iron Myr",
+    "usd": 0.59,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "R"
+    ],
+    "edhrec_rank": 1288,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "myr galvanizer": {
+    "name": "Myr Galvanizer",
+    "usd": 1.36,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 6647,
+    "color_identity": []
+  },
+  "firemind vessel": {
+    "name": "Firemind Vessel",
+    "usd": 0.28,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "edhrec_rank": 4299,
+    "color_identity": []
+  },
+  "mirrodin besieged": {
+    "name": "Mirrodin Besieged",
+    "usd": 4.54,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 2497,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "turnabout": {
+    "name": "Turnabout",
+    "usd": 0.32,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 4236,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "filigree sages": {
+    "name": "Filigree Sages",
+    "usd": 0.56,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 13049,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "springleaf drum": {
+    "name": "Springleaf Drum",
+    "usd": 0.33,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "edhrec_rank": 556,
+    "color_identity": []
+  },
+  "soul-guide lantern": {
+    "name": "Soul-Guide Lantern",
+    "usd": 0.36,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 1317,
+    "color_identity": []
+  },
+  "ancestral statue": {
+    "name": "Ancestral Statue",
+    "usd": 0.26,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 7062,
+    "color_identity": []
+  },
+  "sai, master thopterist": {
+    "name": "Sai, Master Thopterist",
+    "usd": 0.36,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 791,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "alibou, ancient witness": {
+    "name": "Alibou, Ancient Witness",
+    "usd": 0.44,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 2314,
+    "color_identity": [
+      "R",
+      "W"
+    ]
+  },
+  "angel of the ruins": {
+    "name": "Angel of the Ruins",
+    "usd": 0.27,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 978,
+    "color_identity": [
+      "W"
+    ]
+  },
+  "wake the past": {
+    "name": "Wake the Past",
+    "usd": 0.35,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 2000,
+    "color_identity": [
+      "R",
+      "W"
+    ]
+  },
+  "brainstone": {
+    "name": "Brainstone",
+    "usd": 0.32,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 4739,
+    "color_identity": []
+  },
+  "kappa cannoneer": {
+    "name": "Kappa Cannoneer",
+    "usd": 0.41,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 880,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "organic extinction": {
+    "name": "Organic Extinction",
+    "usd": 0.41,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 1261,
+    "color_identity": [
+      "W"
+    ]
+  },
+  "patriar's seal": {
+    "name": "Patriar's Seal",
+    "usd": 3.9,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "edhrec_rank": 1262,
+    "color_identity": []
+  },
+  "meria, scholar of antiquity": {
+    "name": "Meria, Scholar of Antiquity",
+    "usd": 0.33,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "G"
+    ],
+    "edhrec_rank": 10496,
+    "color_identity": [
+      "G",
+      "R"
+    ]
+  },
+  "goblin firebomb": {
+    "name": "Goblin Firebomb",
+    "usd": 0.13,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 18780,
+    "color_identity": []
+  },
+  "combat courier": {
+    "name": "Combat Courier",
+    "usd": 0.07,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 13434,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "malcator, purity overseer": {
+    "name": "Malcator, Purity Overseer",
+    "usd": 0.28,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 9766,
+    "color_identity": [
+      "U",
+      "W"
+    ]
+  },
+  "encroaching mycosynth": {
+    "name": "Encroaching Mycosynth",
+    "usd": 0.39,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 4058,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "transplant theorist": {
+    "name": "Transplant Theorist",
+    "usd": 0.25,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 10039,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "surgical skullbomb": {
+    "name": "Surgical Skullbomb",
+    "usd": 0.2,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 13882,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "ioreth of the healing house": {
+    "name": "Ioreth of the Healing House",
+    "usd": 0.33,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 2354,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "sting, the glinting dagger": {
+    "name": "Sting, the Glinting Dagger",
+    "usd": 2.95,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 1637,
+    "color_identity": []
+  },
+  "candy trail": {
+    "name": "Candy Trail",
+    "usd": 0.6,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 6907,
+    "color_identity": []
+  },
+  "forensic gadgeteer": {
+    "name": "Forensic Gadgeteer",
+    "usd": 2.77,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 1421,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "james, wandering dad // follow him": {
+    "name": "James, Wandering Dad // Follow Him",
+    "usd": 0.3,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "C"
+    ],
+    "edhrec_rank": 8837,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "james, wandering dad": {
+    "name": "James, Wandering Dad // Follow Him",
+    "usd": 0.3,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "C"
+    ],
+    "edhrec_rank": 8837,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "transmutation font": {
+    "name": "Transmutation Font",
+    "usd": 2.05,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 3451,
+    "color_identity": []
+  },
+  "tranquil landscape": {
+    "name": "Tranquil Landscape",
+    "usd": 0.28,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "C"
+    ],
+    "edhrec_rank": 2196,
+    "color_identity": [
+      "G",
+      "U",
+      "W"
+    ]
+  },
+  "bumbleflower's sharepot": {
+    "name": "Bumbleflower's Sharepot",
+    "usd": 0.26,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 8974,
+    "color_identity": []
+  },
+  "fountainport bell": {
+    "name": "Fountainport Bell",
+    "usd": 0.26,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 5576,
+    "color_identity": []
+  },
+  "marvin, murderous mimic": {
+    "name": "Marvin, Murderous Mimic",
+    "usd": 4.93,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 1101,
+    "color_identity": []
+  },
+  "dazzling theater // prop room": {
+    "name": "Dazzling Theater // Prop Room",
+    "usd": 0.87,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 2038,
+    "color_identity": [
+      "W"
+    ]
+  },
+  "dazzling theater": {
+    "name": "Dazzling Theater // Prop Room",
+    "usd": 0.87,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 2038,
+    "color_identity": [
+      "W"
+    ]
+  },
+  "guidelight optimizer": {
+    "name": "Guidelight Optimizer",
+    "usd": 0.16,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "U"
+    ],
+    "edhrec_rank": 10881,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "command bridge": {
+    "name": "Command Bridge",
+    "usd": 0.27,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "edhrec_rank": 3289,
+    "color_identity": []
+  },
+  "steelswarm operator": {
+    "name": "Steelswarm Operator",
+    "usd": 0.24,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "U"
+    ],
+    "edhrec_rank": 8738,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "nanoform sentinel": {
+    "name": "Nanoform Sentinel",
+    "usd": 0.15,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 11936,
+    "color_identity": [
+      "U"
+    ]
+  },
+  "katara, water tribe's hope": {
+    "name": "Katara, Water Tribe's Hope",
+    "usd": 0.42,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 4391,
+    "color_identity": [
+      "U",
+      "W"
+    ]
+  },
+  "barrels of blasting jelly": {
+    "name": "Barrels of Blasting Jelly",
+    "usd": 0.2,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "edhrec_rank": 10897,
+    "color_identity": []
+  },
+  "bagel and schmear": {
+    "name": "Bagel and Schmear",
+    "usd": 0.18,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 11374,
+    "color_identity": [
+      "W"
+    ]
+  },
+  "kirol, attentive first-year": {
+    "name": "Kirol, Attentive First-Year",
+    "usd": 0.28,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 7097,
+    "color_identity": [
+      "R",
+      "W"
+    ]
+  },
+  "raiding schemes": {
+    "name": "Raiding Schemes",
+    "usd": 0.22,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 12881,
+    "color_identity": [
+      "G",
+      "R"
+    ]
+  },
+  "valgavoth, harrower of souls": {
+    "name": "Valgavoth, Harrower of Souls",
+    "usd": 26.82,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 2379,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "torbran, thane of red fell": {
+    "name": "Torbran, Thane of Red Fell",
+    "usd": 3.23,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 1008,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "guttersnipe": {
+    "name": "Guttersnipe",
+    "usd": 0.89,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 415,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "massacre wurm": {
+    "name": "Massacre Wurm",
+    "usd": 2.97,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 516,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "mogis, god of slaughter": {
+    "name": "Mogis, God of Slaughter",
+    "usd": 5.13,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 2602,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "wayfarer's bauble": {
+    "name": "Wayfarer's Bauble",
+    "usd": 0.34,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 130,
+    "color_identity": []
+  },
+  "myriad landscape": {
+    "name": "Myriad Landscape",
+    "usd": 0.31,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "C"
+    ],
+    "edhrec_rank": 32,
+    "color_identity": []
+  },
+  "underworld dreams": {
+    "name": "Underworld Dreams",
+    "usd": 2.48,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 1475,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "tainted peak": {
+    "name": "Tainted Peak",
+    "usd": 1.9,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "C",
+      "R"
+    ],
+    "edhrec_rank": 504,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "shadowblood ridge": {
+    "name": "Shadowblood Ridge",
+    "usd": 0.47,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "R"
+    ],
+    "edhrec_rank": 448,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "seizan, perverter of truth": {
+    "name": "Seizan, Perverter of Truth",
+    "usd": 1.71,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 3747,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "kederekt parasite": {
+    "name": "Kederekt Parasite",
+    "usd": 8.52,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 2156,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "molten slagheap": {
+    "name": "Molten Slagheap",
+    "usd": 0.15,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "C",
+      "R"
+    ],
+    "edhrec_rank": 8916,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "spiteful visions": {
+    "name": "Spiteful Visions",
+    "usd": 1.55,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 2461,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "foreboding ruins": {
+    "name": "Foreboding Ruins",
+    "usd": 0.28,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "R"
+    ],
+    "edhrec_rank": 315,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "bedevil": {
+    "name": "Bedevil",
+    "usd": 0.35,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 495,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "spear spewer": {
+    "name": "Spear Spewer",
+    "usd": 0.23,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 5291,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "abrade": {
+    "name": "Abrade",
+    "usd": 0.29,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 144,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "traveler's amulet": {
+    "name": "Traveler's Amulet",
+    "usd": 0.28,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 4885,
+    "color_identity": []
+  },
+  "psychosis crawler": {
+    "name": "Psychosis Crawler",
+    "usd": 2.73,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 427,
+    "color_identity": []
+  },
+  "canyon slough": {
+    "name": "Canyon Slough",
+    "usd": 0.32,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "R"
+    ],
+    "edhrec_rank": 681,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "harsh mentor": {
+    "name": "Harsh Mentor",
+    "usd": 0.34,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 2583,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "ultimate price": {
+    "name": "Ultimate Price",
+    "usd": 0.21,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 15230,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "blood seeker": {
+    "name": "Blood Seeker",
+    "usd": 0.43,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 2787,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "charcoal diamond": {
+    "name": "Charcoal Diamond",
+    "usd": 0.28,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B"
+    ],
+    "edhrec_rank": 705,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "obosh, the preypiercer": {
+    "name": "Obosh, the Preypiercer",
+    "usd": 0.21,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 10474,
+    "color_identity": [
+      "B",
+      "R"
+    ]
+  },
+  "fate unraveler": {
+    "name": "Fate Unraveler",
+    "usd": 3.56,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 1808,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "rampaging ferocidon": {
+    "name": "Rampaging Ferocidon",
+    "usd": 2.53,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 2736,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "imp's mischief": {
+    "name": "Imp's Mischief",
+    "usd": 9.21,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 638,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "power word kill": {
+    "name": "Power Word Kill",
+    "usd": 0.25,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 8590,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "ornithopter of paradise": {
+    "name": "Ornithopter of Paradise",
+    "usd": 0.59,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "edhrec_rank": 219,
+    "color_identity": []
+  },
+  "cathartic pyre": {
+    "name": "Cathartic Pyre",
+    "usd": 0.28,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 4212,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "blood pact": {
+    "name": "Blood Pact",
+    "usd": 0.36,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 3637,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "wyll's reversal": {
+    "name": "Wyll's Reversal",
+    "usd": 2.96,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 2982,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "fell the profane // fell mire": {
+    "name": "Fell the Profane // Fell Mire",
+    "usd": 4.81,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B"
+    ],
+    "edhrec_rank": 197,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "fell the profane": {
+    "name": "Fell the Profane // Fell Mire",
+    "usd": 4.81,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [
+      "B"
+    ],
+    "edhrec_rank": 197,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "the creation of avacyn": {
+    "name": "The Creation of Avacyn",
+    "usd": 0.27,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 8870,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "accursed marauder": {
+    "name": "Accursed Marauder",
+    "usd": 0.31,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 476,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "coruscation mage": {
+    "name": "Coruscation Mage",
+    "usd": 1.68,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 816,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "hearthborn battler": {
+    "name": "Hearthborn Battler",
+    "usd": 0.29,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 7401,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "demonic counsel": {
+    "name": "Demonic Counsel",
+    "usd": 2.33,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 1857,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "razorkin needlehead": {
+    "name": "Razorkin Needlehead",
+    "usd": 5.83,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 1037,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "meathook massacre ii": {
+    "name": "Meathook Massacre II",
+    "usd": 2.7,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 3371,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "fear of burning alive": {
+    "name": "Fear of Burning Alive",
+    "usd": 0.23,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 7310,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "gleeful arsonist": {
+    "name": "Gleeful Arsonist",
+    "usd": 7.78,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 2882,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "persistent constrictor": {
+    "name": "Persistent Constrictor",
+    "usd": 11.79,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 2932,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "sadistic shell game": {
+    "name": "Sadistic Shell Game",
+    "usd": 0.68,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 5726,
+    "color_identity": [
+      "B"
+    ]
+  },
+  "spiked corridor // torture pit": {
+    "name": "Spiked Corridor // Torture Pit",
+    "usd": 9.44,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 4587,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "spiked corridor": {
+    "name": "Spiked Corridor // Torture Pit",
+    "usd": 9.44,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 4587,
+    "color_identity": [
+      "R"
+    ]
+  },
+  "scrawling crawler": {
+    "name": "Scrawling Crawler",
+    "usd": 6.07,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 563,
+    "color_identity": []
+  },
+  "fiery annihilation": {
+    "name": "Fiery Annihilation",
+    "usd": 0.14,
+    "commander_legality": "legal",
+    "game_changer": false,
+    "produced_mana": [],
+    "edhrec_rank": 12092,
+    "color_identity": [
+      "R"
+    ]
+  }
+}

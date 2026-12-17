@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lorem Commander — Wireframes Interativos MVP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Barra de Controle do Wireframe (para reunião de alinhamento + teste) -->
+  <header class="wf-toolbar">
+    <div class="wf-brand">
+      <div class="wf-logo-mark" aria-hidden="true">LC</div>
+      <div class="wf-brand-text">
+        <span class="wf-eyebrow">LOREM STUDIO · WIREFRAME INTERATIVO</span>
+        <strong>Lorem Commander MVP</strong>
+      </div>
+    </div>
+
+    <nav class="wf-screen-tabs" aria-label="Telas do Wireframe">
+      <button class="wf-tab is-active" data-screen="entrada">1. Entrada</button>
+      <button class="wf-tab" data-screen="visao-geral">2. Visão Geral</button>
+      <button class="wf-tab" data-screen="notas">3. Cartas por Nota</button>
+      <button class="wf-tab" data-screen="trocas">4. Budget &amp; Upgrades</button>
+      <button class="wf-tab" data-screen="mana">5. Análise de Mana</button>
+      <button class="wf-tab wf-tab-pos" data-screen="pos-mvp">6. Mesa 4 Decks <span class="pill-pos">Pós-MVP</span></button>
+    </nav>
+
+    <div class="wf-controls">
+      <div class="viewport-switch" role="group" aria-label="Modo de visualização">
+        <button class="vp-btn is-active" data-viewport="desktop">Desktop</button>
+        <button class="vp-btn" data-viewport="mobile">Mobile 390px</button>
+      </div>
+      <button class="notes-toggle" id="toggleProductNotes" aria-pressed="true">
+        Notas de Produto: <strong>ON</strong>
+      </button>
+    </div>
+  </header>
+
+  <!-- Palco Principal (alterna entre Desktop fluido e Moldura Mobile 390px) -->
+  <main class="wf-stage" id="wfStage" data-viewport="desktop" data-show-notes="true">
+    <div class="app-shell" id="appShell">
+      <!-- Cabeçalho Interno do App (identidade Lorem Studio + ergonomia limpa) -->
+      <div class="app-topbar">
+        <div class="app-topbar-left">
+          <span class="app-logo-pill">LOREM COMMANDER</span>
+          <span class="app-deck-crumb" id="appDeckCrumb">Novo deck · Sem login obrigatório</span>
+        </div>
+        <div class="app-topbar-right">
+          <button class="app-mini-btn" id="btnFeedbackQuick" title="Campo de feedback do teste">Dar Feedback</button>
+          <button class="app-mini-btn app-mini-accent" data-go-screen="entrada">Analisar Outro Deck</button>
+        </div>
+      </div>
+
+      <!-- Navegação interna (desktop) -->
+      <div class="app-subnav" id="appSubnav">
+        <button class="subnav-link is-active" data-screen="entrada">Entrada</button>
+        <button class="subnav-link" data-screen="visao-geral">Visão Geral</button>
+        <button class="subnav-link" data-screen="notas">Cartas por Nota <span class="count-chip">100</span></button>
+        <button class="subnav-link" data-screen="trocas">Budget &amp; Upgrades</button>
+        <button class="subnav-link" data-screen="mana">Análise de Mana</button>
+        <button class="subnav-link" data-screen="pos-mvp">Mesa 4 Decks (Pós-MVP)</button>
+      </div>
+
+      <!-- Conteúdo dinâmico das telas -->
+      <div class="app-content" id="appContent"></div>
+
+      <!-- Barra inferior fixa quando em modo Mobile -->
+      <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Navegação Mobile">
+        <button class="mob-nav-btn is-active" data-screen="entrada">
+          <span class="mob-ico">+</span><span>Entrada</span>
+        </button>
+        <button class="mob-nav-btn" data-screen="visao-geral">
+          <span class="mob-ico">◈</span><span>Resumo</span>
+        </button>
+        <button class="mob-nav-btn" data-screen="notas">
+          <span class="mob-ico">★</span><span>Notas</span>
+        </button>
+        <button class="mob-nav-btn" data-screen="trocas">
+          <span class="mob-ico">⇄</span><span>Trocas</span>
+        </button>
+        <button class="mob-nav-btn" data-screen="mana">
+          <span class="mob-ico">◆</span><span>Mana</span>
+        </button>
+      </nav>
+
+      <footer class="app-footer">
+        <p>Wireframe funcional com dados reais de exemplo (<em>Ob Nixilis, Captive Kingpin</em>). Preços em R$ são estimativas (Scryfall × PTAX) com link de conferência para LigaMagic.</p>
+        <p class="legal-note">Lorem Commander é conteúdo não oficial de fã sob a Wizards of the Coast Fan Content Policy. Sem vínculo com a Wizards of the Coast.</p>
+      </footer>
+    </div>
+  </main>
+
+  <!-- Drawer lateral / modal de detalhe da carta (Tela 3) -->
+  <div class="drawer-backdrop" id="cardDrawerBackdrop" hidden>
+    <aside class="card-drawer" id="cardDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerCardTitle">
+      <div class="drawer-header">
+        <div>
+          <span class="drawer-eyebrow" id="drawerTierLabel">Núcleo do Deck</span>
+          <h3 id="drawerCardTitle">Nome da Carta</h3>
+        </div>
+        <button class="drawer-close" id="closeCardDrawer" aria-label="Fechar detalhes">✕</button>
+      </div>
+      <div class="drawer-body" id="drawerBody"></div>
+    </aside>
+  </div>
+
+  <!-- Modal simples de Feedback (para validar coleta durante os testes) -->
+  <div class="drawer-backdrop" id="feedbackModalBackdrop" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="feedbackTitle">
+      <div class="drawer-header">
+        <div>
+          <span class="drawer-eyebrow">VALIDAÇÃO COM TESTADORES</span>
+          <h3 id="feedbackTitle">O que achou dessa análise?</h3>
+        </div>
+        <button class="drawer-close" id="closeFeedbackModal" aria-label="Fechar feedback">✕</button>
+      </div>
+      <div class="modal-body">
+        <label class="field-label" for="fbScore">O bracket e as notas das cartas fizeram sentido?</label>
+        <select id="fbScore" class="wf-input">
+          <option>Sim, acertou quase tudo</option>
+          <option>Parcialmente, discordo de algumas cartas</option>
+          <option>Não refletiu o nível real do meu deck</option>
+        </select>
+        <label class="field-label" for="fbText" style="margin-top: 12px;">Qual sugestão você cortaria ou trocaria?</label>
+        <textarea id="fbText" class="wf-textarea" rows="3" placeholder="Ex.: A nota do Blood Artist faz sentido, mas queria ver mais lands duplas baratas..."></textarea>
+        <div class="modal-actions">
+          <button class="btn-secondary" id="cancelFeedbackBtn">Cancelar</button>
+          <button class="btn-primary" id="submitFeedbackBtn">Registrar Feedback (Mock)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast de confirmação -->
+  <div class="wf-toast" id="wfToast" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
